@@ -1,0 +1,107 @@
+{
+  "os": "macOS-27.0.1-arm64-arm-64bit",
+  "archive_sha256": "d07ead3e3b15a9523252ba123e448729dd001f98e76d169d2ffcdd196654c17c",
+  "tests": [
+    {
+      "test": "first",
+      "removed": null,
+      "passed": true,
+      "code": 0,
+      "elapsed_s": 134.964,
+      "peak_rss_bytes": 656850944,
+      "largest_child_rss_bytes": 4221222912,
+      "start_to_index_s": 6.731,
+      "audit_denials": 0
+    },
+    {
+      "test": "llm",
+      "removed": "models/llm/qwen3-4b.gguf",
+      "passed": true,
+      "code": 1,
+      "elapsed_s": 0.735,
+      "peak_rss_bytes": null,
+      "largest_child_rss_bytes": null,
+      "start_to_index_s": null,
+      "audit_denials": 0
+    },
+    {
+      "test": "voice",
+      "removed": "models/tts-kk/kk_KZ-issai-high.onnx",
+      "passed": true,
+      "code": 1,
+      "elapsed_s": 2.812,
+      "peak_rss_bytes": null,
+      "largest_child_rss_bytes": null,
+      "start_to_index_s": null,
+      "audit_denials": 0
+    },
+    {
+      "test": "voice-ru",
+      "removed": "models/tts-ru/ru_RU-denis-medium.onnx",
+      "passed": true,
+      "code": 1,
+      "elapsed_s": 3.786,
+      "peak_rss_bytes": null,
+      "largest_child_rss_bytes": null,
+      "start_to_index_s": null,
+      "audit_denials": 0
+    },
+    {
+      "test": "asr",
+      "removed": "models/vosk-ru/am/final.mdl",
+      "passed": true,
+      "code": 1,
+      "elapsed_s": 4.447,
+      "peak_rss_bytes": null,
+      "largest_child_rss_bytes": null,
+      "start_to_index_s": null,
+      "audit_denials": 0
+    },
+    {
+      "test": "asr-kk",
+      "removed": "models/vosk-kk/am/final.mdl",
+      "passed": true,
+      "code": 1,
+      "elapsed_s": 4.15,
+      "peak_rss_bytes": null,
+      "largest_child_rss_bytes": null,
+      "start_to_index_s": null,
+      "audit_denials": 0
+    },
+    {
+      "test": "corrupt-index",
+      "removed": "demo.sqlite",
+      "passed": true,
+      "code": 1,
+      "elapsed_s": 5.257,
+      "peak_rss_bytes": null,
+      "largest_child_rss_bytes": null,
+      "start_to_index_s": null,
+      "audit_denials": 0
+    },
+    {
+      "test": "index",
+      "removed": "demo.sqlite",
+      "passed": true,
+      "code": 1,
+      "elapsed_s": 2.901,
+      "peak_rss_bytes": null,
+      "largest_child_rss_bytes": null,
+      "start_to_index_s": null,
+      "audit_denials": 0
+    },
+    {
+      "test": "restart",
+      "removed": null,
+      "passed": true,
+      "code": 0,
+      "elapsed_s": 67.08,
+      "peak_rss_bytes": 671760384,
+      "largest_child_rss_bytes": 5224005632,
+      "start_to_index_s": 3.173,
+      "audit_denials": 0
+    }
+  ],
+  "physical_playback": false,
+  "network": "Managed shell sandbox, Python audit. Native process egress monitoring not confirmed."
+}

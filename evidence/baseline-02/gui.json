@@ -1,0 +1,36 @@
+{
+  "archive_sha256": "5dc3fc3ecb15532e8e592e06cd238c6e31f0e8bfabeb89e62710b3798d377112",
+  "date": "2026-12-16",
+  "method": "macOS Finder Open, native accessibility tree and key events, existing macOS user profile",
+  "path": "Испытание Samgai macOS/Новый пользователь/Samgai.app",
+  "parallel_benchmarks": true,
+  "first_open": {
+    "window": "Самғай",
+    "index_preparing_at_s": 50.745,
+    "interactive_by_s": 57.613,
+    "events": [
+      ["1 F10 during initialization", "Подготовка базы"],
+      ["1 · Қазақша after initialization, selected via button", "Қазақ тілі. Белгіден кейін сұрағыңызды қойыңыз."],
+      ["F10", "Сұрағыңыз"],
+      ["Құлаққапты кім береді? Enter", "Құлаққапты оқу залының қызметкері береді."],
+      ["F6", "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол"],
+      ["2 then F2, no deliberate pause", "Наушники выдаёт сотрудник учебного зала."],
+      ["F8 then F2", "Сначала задайте вопрос."]
+    ],
+    "app_closed": true
+  },
+  "reopen": {
+    "index_preparing_at_s": 49.136,
+    "interactive_by_s": 63.009,
+    "demo_warning": "Назар аударыңыз, бұл оқу деректері. Қазақша сөйлесу үшін «Қазақша» деп айтыңыз немесе 1 пернесін басыңыз. Сөйлеу үшін бос орын пернесін басыңыз.",
+    "keyboard": "Tab skipped wizard button, Option+Shift+Tab focused it. Option+Tab focused next disclosure. Enter revealed secure operator password field. No credentials entered.",
+    "1_F1": "Бос орын — сұрақ қою немесе жазуды тоқтату.",
+    "Escape": "Тоқтатылды. Сұрақ қою үшін бос орын пернесін басыңыз.",
+    "app_closed": true
+  },
+  "prior_issue": "In the first package, quick key 2 then F2 could arrive before language selection. Deferred after language acknowledgement, checked with tests/keyboard.js and tested on the new package.",
+  "physical_speech": "BLOCKED",
+  "physical_output": "BLOCKED",
+  "microphone_permission": "NOT_RUN",
+  "windows_nvda": "BLOCKED"
+}

@@ -1,0 +1,32 @@
+{
+  "source": "https://alphacephei.com/vosk/models/vosk-model-kz-0.42.zip",
+  "catalog": "https://alphacephei.com/vosk/models/model-list.json",
+  "license": "Apache-2.0",
+  "expected": 1402452122,
+  "md5": "7ced5a09d2ae7190d037b6d8c494ef3d",
+  "origin": "synthetic",
+  "finished": {
+    "voice_compare.py": {
+      "args": [
+        "--engine",
+        "vosk-large",
+        "--voices",
+        3,
+        0
+      ],
+      "script_sha256": "a109deedbdcb93696c819a2bc26ac48fff4cb7f03b4669b80f35a6872560ac89",
+      "output_sha256": "a85ca5ab63c992409a35f2f33f06725164f80358bc346355f5f248c9436ee3e5",
+      "seconds": 34.936
+    },
+    "voice_names.py": {
+      "args": [
+        "--large"
+      ],
+      "script_sha256": "7b517c762d454dd634a2f1d48bb2b0d373bfcef27b44157dc18a50270abcf276",
+      "output_sha256": "0f82c9442554d5e867bcaea979d390314c491811496e36c2b9e054b289e9f44e",
+      "seconds": 9.518
+    }
+  },
+  "archive_sha256": "3ec71d3b1b1efee07efb22f4db7b37666bc59017f3567b40557af3112ed77a86",
+  "model_sha256": "81ea4f614a0d50fa6720188ac3f0d7ab7b73eb703d689f7c01d150833710c19a"
+}

@@ -1,0 +1,1162 @@
+{
+  "metadata": {
+    "protocol": {
+      "sha256": "fea4a2a7d976d6d889ded2d94f6539ba6b9e369960f0295a27bc2650388ff21a",
+      "level": "wav",
+      "llm": true,
+      "origin": "synthetic",
+      "asr": "vosk",
+      "independent": false,
+      "unseen": false,
+      "fresh": false,
+      "fresh_v3": true,
+      "partial": true,
+      "quick": true,
+      "only": null,
+      "lang": null,
+      "generated": false,
+      "files": {
+        "acceptance.py": "0287053b2d949b7690212e4bcf616ef598627724c792def923d162ed7423e2f8",
+        "session.py": "7757d665198b70dafe6b718b4078a38479335df787ede1a33ea1671ad8fa422d",
+        "materials.py": "6843c582c4423b910bba6642e9141a7f61c022a0eab71620502c0bd3cf1745a4",
+        "engine.py": "e231eb2a99f46be078d25f61c498800f7dc442f8d2e4fc056b02aee7608cfad4",
+        "ru.py": "7411ccd2cb9abb47e968964ddeeb9f04648ecd542d45c8d055a2c661469d624a",
+        "demo/audio/kk/input-05.wav": "739d0b0ba1c8aa7d5f623e1033ce8924325ad3c155add7ca1ee9999ac5031c51",
+        "demo/audio/kk/input-06.wav": "ea6742d4e058729ef4f5d0876db3162c499092e4151532aceb7081cbf0ad99c0",
+        "demo/audio/kk/input-07.wav": "dc01e462a7f69dad1ba1205f0b9081567bbd07044381ea5f47e02a2ffc5cc5d5",
+        "demo/audio/ru/input-05.wav": "fd68a699a4b274aace93a7b7f276900f56378b6219d9a78d06e30bad75bcfa6a",
+        "demo/audio/ru/input-06.wav": "14c0a9516be65cdc91f6a3f31823c3289ca99a60162ef8ae41a7a522004cb722",
+        "demo/audio/ru/input-07.wav": "b92900c391af5082680cdad1d72731b6a04cc9f852d338054c3a50689da34715",
+        "demo/candidates.csv": "2f1075cda393fd743741232d9fb1119f3c4e84f72306c1895a1f179f98757466",
+        "demo/candidates.kk.csv": "27ceab866a9bc1f21245dcac918139c6f28d8128825506d57b077a34013d3864",
+        "demo/faq.csv": "2819737a73bd8d270dd338080ee229f8fd7b951f95134a741798f39533d141de",
+        "demo/faq.kk.csv": "b16e3606387a5e18786ffc877c567767f8c3c5cee467e3125019725df6d4a72b",
+        "demo/law.kk.txt": "38541241106cf709df7c3910035ffb5d4e8f3fa1c6be7a12a50a16265865903a",
+        "demo/law.txt": "184f5e3051900f6196190bb0071c95efacf925f74f704959c2d0f1ac57f80660",
+        "demo/stations.csv": "1ec0a1186fc236de33af49ff1b499b6a6f65ee60c72759705cb7652a0d0ddde1",
+        "demo/stations.kk.csv": "c71b70ddf130b23d76f83c9e7a0bce6e610acabd5259ba9388e3f2c70c37a436",
+        "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+        "models/runner/GGML-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+        "models/runner/LLAMA-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+        "models/runner/OMP-LICENSE": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+        "models/runner/libggml-base.1.dylib": "35c30da2ae50a914e343fd4ce42cf2be04af1cc1cfa7120a0fcded7c37d8e0b5",
+        "models/runner/libggml-blas.so": "9cfb35ecdd4b3184276bb34eb66e3d2b8c3739b584be3fb3ac41c10fe7b55477",
+        "models/runner/libggml-cpu-apple_m1.so": "4c296f634a8b5c1fed4fc5822b3d7f3c07b7384842b3056d13d1511d6a1a1734",
+        "models/runner/libggml-cpu-apple_m2_m3.so": "6598920c14313e9c32581a282487b828299243abbb61da4280359adae18ad3c8",
+        "models/runner/libggml-cpu-apple_m4.so": "8dab2b0b6e8162d6cd14b81b7095996a1b3505be679ff0ca6190d61b415a1679",
+        "models/runner/libggml.1.dylib": "41b5891b35a02ba226ea60ac726e1ac260ecbc1b1e8ebe82b1c644d920f37642",
+        "models/runner/libllama.1.dylib": "9719504b23cd9bfd5359e2db62c18bd84cb5c3102637c11f3edfde6af3e57520",
+        "models/runner/libomp.dylib": "3948d3e7bb91e02541d82eff6982e29da965c38b896fb3f63a2ecd82a2ec471f",
+        "models/runner/route": "117692eb8b8a71b37fbff9d00f3a01f7a31f424fc5cebae3171e39937e74abf7",
+        "models/runner/vosk/libvosk.dyld": "82fdfba0dde392a7dbba70f9c1a17f6e3da27a50444a9f53939508525a1e6fdf",
+        "models/llm/LICENSE": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+        "models/llm/chat.json": "933805e38862384c7559e4ea2bb77fc5894e0dc5a154f7eb1640ff1f74f055d2",
+        "models/llm/ollama.tmpl": "2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9",
+        "models/llm/origin.json": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "models/llm/qwen3-4b.gguf": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+        "speech.py": "9fd9664680d52a22a21edf2ef20ded02b602a62a5aa85d7bedf9f2b933ae8dd5",
+        "voice_text.py": "683d5455e0908e233be63269683574e986e70d70a0e2fed0f684fcd4d9ea332b",
+        "voice_activation.py": "3241f1139cf5f772aa9eea3d45fb66c3d869250bbc4b81dedf666731c1d5ea45",
+        "voice_echo.py": "a82c6f410d05fee3cf5768689f1aac1755e5dfdf83d076af3f9296a1d1f0a166",
+        "models/activation/templates.npz": "91ba0d7e0529dfcc8d7e80b4b921af145741199ff60c7ef79038beb0ff8476cd",
+        "voice_worker.py": "d65ccc3cb4abf5f70ed3cef5f5f6e8227d4a23d12a70822578273da074be1beb",
+        "voice_vosk.py": "9c9ef8e78f0621ef35fb18ce034686a78b87a518c2ea32fc6b5a670acbb351f2",
+        "voice_models.py": "e731250f358e94e5b4c299a1e459bd565e03ca168148f5ea2cc6b3580dd9ead7",
+        "pronunciation.json": "62c306bd527b0cb5a7ff8e9cdd5bafc808c81b655da1ea5851b3bac0c84ddbda",
+        "models/tts-ru/MODEL_CARD": "917110d5056810771fd3daea2644bbadf1341816b7631f2043b33be245903432",
+        "models/tts-ru/emergency.wav": "81fa43e8fc54eb331a5a89aa635e6ff4b8d27d78883ede0ae9d09a6132f1ddde",
+        "models/tts-ru/ru_RU-denis-medium.onnx": "879bc365cb14d1380e3f5ed6044162ccf54c99f6161871569b7f830aec3ce841",
+        "models/tts-ru/ru_RU-denis-medium.onnx.json": "5891b94580ae739a8cdc5d17591db6800333f85164d13599aca893883d99b9eb",
+        "models/tts-kk/MODEL_CARD": "1b0704348a17a5f84fba84caa20d14a116eea9953bb9bc147ada4234d18687a2",
+        "models/tts-kk/emergency.wav": "34b4838c34b41d1e8985107cb58cc0bee3735bfd0ad47929e8514365cacc8822",
+        "models/tts-kk/kk_KZ-issai-high.onnx": "4dee767c893e8535da821447d12cb030e3569e11254c14030a1da5d8b2222c16",
+        "models/tts-kk/kk_KZ-issai-high.onnx.json": "eb145ac8712b87beda9f0266e95b98cad76acce89d4626cd8b1408234e9842f0",
+        "models/asr/config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+        "models/asr/model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "models/asr/tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+        "models/asr/vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+        "models/vosk-ru/README": "b662517cacda14945e159538d6dd8faff23bd706e024c4fb338b6013c9939b9e",
+        "models/vosk-ru/am/final.mdl": "36d67b53dc90d96ea48097f9e17e7c5937689ad76cb8bed25091317bbaf25919",
+        "models/vosk-ru/conf/mfcc.conf": "1e2228006d01d805ad1c267fee9f79709ca87ac51bd82b0e3f5c69ba543f0fc4",
+        "models/vosk-ru/conf/model.conf": "dd7178da0e99fdbe489816c1e9702c3daa28e02accacc2993e0becb7af33b80c",
+        "models/vosk-ru/graph/Gr.fst": "189b4f67c69eb34b9d8b47b12f184665e5445667ca5264579b61c6b9eb2cef1e",
+        "models/vosk-ru/graph/HCLr.fst": "0b096f4676f306aa3e60d2244ef1e24c5c699b8794acf3c3946b59bcc9dca831",
+        "models/vosk-ru/graph/disambig_tid.int": "c3af3dbc5eb301c4b282480d785c04b1642a8db83210a12332e9790e50146fd2",
+        "models/vosk-ru/graph/phones/word_boundary.int": "23081404fe1cc7338c013a4beec133637147d60472c06ab64ff88ee3d028a7b5",
+        "models/vosk-ru/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+        "models/vosk-ru/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+        "models/vosk-ru/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+        "models/vosk-ru/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+        "models/vosk-ru/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+        "models/vosk-ru/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+        "models/vosk-kk/README": "fbd3d0a02763566bc7fdda6086101ca9c4baaf7f6038f34c52a560f73c66ffa4",
+        "models/vosk-kk/am/final.mdl": "e6fb91f33a9b7a958434f36e244a8a546a56bc73293afb4d533ba5de638a0e04",
+        "models/vosk-kk/conf/mfcc.conf": "cdb0d516e5b8886092f1d840c628107703a65b571dc3b16b888a9a3978958b96",
+        "models/vosk-kk/conf/model.conf": "0dc8a54d695213538447bfb64d89114c651d9d7dd407bde59c6c68ddd22fca7c",
+        "models/vosk-kk/graph/Gr.fst": "a75e73747dc1ef68e02a535ea54cee4f44b10528201a6b35e1af9da5eb5f63bd",
+        "models/vosk-kk/graph/HCLr.fst": "0ff225370ce0b648e5175b3c9ceaaf87c2a1a53e737ca3210eab8152b8b72123",
+        "models/vosk-kk/graph/disambig_tid.int": "32d37c456e7611b95e33c8305f6ae863685608e3a2f0bcf8b6131132863bb722",
+        "models/vosk-kk/graph/phones/word_boundary.int": "27ee15c155e843da2c0f0d1af2cd6425e50d84f8ec8edd2a66ed6792dc08f69f",
+        "models/vosk-kk/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+        "models/vosk-kk/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+        "models/vosk-kk/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+        "models/vosk-kk/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+        "models/vosk-kk/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+        "models/vosk-kk/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+        "installed/demo.sqlite": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+        "installed/manifest": "765915676cfedb070c0f48083d360deb697857dad6bd2ef3bcfe72eab7a91ad4",
+        "installed/engine": "d0e0a4f87f4015267d73cbaa3e460823aa0644e4a9732fc6491e5d69e5c52785",
+        "encoder/model_quantized.onnx": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc",
+        "encoder/tokenizer.json": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+      },
+      "dialogue_runtime": {
+        "protocol": 1,
+        "platform": "macos-frozen",
+        "files": {
+          "demo": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+          "manifest": "765915676cfedb070c0f48083d360deb697857dad6bd2ef3bcfe72eab7a91ad4",
+          "engine": "d0e0a4f87f4015267d73cbaa3e460823aa0644e4a9732fc6491e5d69e5c52785"
+        }
+      }
+    },
+    "reverse_components": {
+      "build/external-v3/manifest.json": "721cefd4973fa4afb3d536237144c5969d15f3931b2c1a4decd214e03e0214a6",
+      "models/asr/model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "models/asr/config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "models/asr/tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "models/asr/vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "models/runner/vosk/libvosk.dyld": "82fdfba0dde392a7dbba70f9c1a17f6e3da27a50444a9f53939508525a1e6fdf",
+      "models/vosk-kk/README": "fbd3d0a02763566bc7fdda6086101ca9c4baaf7f6038f34c52a560f73c66ffa4",
+      "models/vosk-kk/am/final.mdl": "e6fb91f33a9b7a958434f36e244a8a546a56bc73293afb4d533ba5de638a0e04",
+      "models/vosk-kk/graph/HCLr.fst": "0ff225370ce0b648e5175b3c9ceaaf87c2a1a53e737ca3210eab8152b8b72123",
+      "models/vosk-kk/graph/disambig_tid.int": "32d37c456e7611b95e33c8305f6ae863685608e3a2f0bcf8b6131132863bb722",
+      "models/vosk-kk/graph/Gr.fst": "a75e73747dc1ef68e02a535ea54cee4f44b10528201a6b35e1af9da5eb5f63bd",
+      "models/vosk-kk/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+      "models/vosk-kk/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+      "models/vosk-kk/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+      "models/vosk-kk/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+      "models/vosk-kk/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+      "models/vosk-kk/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+      "models/vosk-kk/conf/mfcc.conf": "cdb0d516e5b8886092f1d840c628107703a65b571dc3b16b888a9a3978958b96",
+      "models/vosk-kk/conf/model.conf": "0dc8a54d695213538447bfb64d89114c651d9d7dd407bde59c6c68ddd22fca7c",
+      "models/vosk-kk/graph/phones/word_boundary.int": "27ee15c155e843da2c0f0d1af2cd6425e50d84f8ec8edd2a66ed6792dc08f69f",
+      "models/vosk-ru/README": "b662517cacda14945e159538d6dd8faff23bd706e024c4fb338b6013c9939b9e",
+      "models/vosk-ru/am/final.mdl": "36d67b53dc90d96ea48097f9e17e7c5937689ad76cb8bed25091317bbaf25919",
+      "models/vosk-ru/graph/HCLr.fst": "0b096f4676f306aa3e60d2244ef1e24c5c699b8794acf3c3946b59bcc9dca831",
+      "models/vosk-ru/graph/disambig_tid.int": "c3af3dbc5eb301c4b282480d785c04b1642a8db83210a12332e9790e50146fd2",
+      "models/vosk-ru/graph/Gr.fst": "189b4f67c69eb34b9d8b47b12f184665e5445667ca5264579b61c6b9eb2cef1e",
+      "models/vosk-ru/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+      "models/vosk-ru/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+      "models/vosk-ru/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+      "models/vosk-ru/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+      "models/vosk-ru/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+      "models/vosk-ru/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+      "models/vosk-ru/conf/mfcc.conf": "1e2228006d01d805ad1c267fee9f79709ca87ac51bd82b0e3f5c69ba543f0fc4",
+      "models/vosk-ru/conf/model.conf": "dd7178da0e99fdbe489816c1e9702c3daa28e02accacc2993e0becb7af33b80c",
+      "models/vosk-ru/graph/phones/word_boundary.int": "23081404fe1cc7338c013a4beec133637147d60472c06ab64ff88ee3d028a7b5",
+      "speech.py": "9fd9664680d52a22a21edf2ef20ded02b602a62a5aa85d7bedf9f2b933ae8dd5",
+      "voice_worker.py": "d65ccc3cb4abf5f70ed3cef5f5f6e8227d4a23d12a70822578273da074be1beb",
+      "voice_vosk.py": "9c9ef8e78f0621ef35fb18ce034686a78b87a518c2ea32fc6b5a670acbb351f2",
+      "voice_text.py": "683d5455e0908e233be63269683574e986e70d70a0e2fed0f684fcd4d9ea332b",
+      "voice_models.py": "e731250f358e94e5b4c299a1e459bd565e03ca168148f5ea2cc6b3580dd9ead7",
+      "tests/acceptance_reverse.py": "6843878629683a3e89178291ac90279a7e8766c0804af03842bcc054d6ed0ae0",
+      "acceptance.py": "0287053b2d949b7690212e4bcf616ef598627724c792def923d162ed7423e2f8",
+      "engine.py": "e231eb2a99f46be078d25f61c498800f7dc442f8d2e4fc056b02aee7608cfad4",
+      "ggml-tiny-q5_1.bin": "818710568da3ca15689e31a743197b520007872ff9576237bda97bd1b469c3d7",
+      "pywhispercpp": "1.5.1"
+    },
+    "only": null
+  },
+  "results": {
+    "ru": {
+      "U201-1": {
+        "sha256": "a97f5afe5a606075e579f4648549a984d29f34169a0a4eb7f565062735f4a1f3",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 493.359,
+        "reverse_text": "Повторите название населенного пункта и номер участка вместе."
+      },
+      "U201-2": {
+        "sha256": "678bdd730281c48c7c7a7848bc0a826ed6c4b90370e681fa8947226424b58ff1",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 706.197,
+        "reverse_text": "Я не нашел подтвожденно в ответов материалу Хучаска. Обратитесь с отруднику комиссии."
+      },
+      "U202-1": {
+        "sha256": "40964baf4a325448d78c4a2bd419838f731821c4b057459ff1a7bc392dea5e9e",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 329.757,
+        "reverse_text": "Я не нашел подтвождённого ответа в материалах участка, облотитесь к сотруднику комиссии."
+      },
+      "U203-1": {
+        "sha256": "d30c8ba37331e3cce677f8ebb67d8fd8147ed1202b5fe379161ba7724bfe71c5",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 212.067,
+        "reverse_text": "Востоите новое по словам!"
+      },
+      "U204-1": {
+        "sha256": "f8af0ff23d33d74c4052353a37cedd0de7710d9e212b14613d00d3201918611f",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 300.696,
+        "reverse_text": "Я не нашел под трёстённым в ответом о сериалах участка, облотитесь к сотруднику комиссии."
+      },
+      "U204-2": {
+        "sha256": "75c40d7e9446d1efdc807b72a7820f4a628dac6c847daa3f451afec54c80a9ec",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 295.603,
+        "reverse_text": "Я не нашел подтвождённого ответа в материалах участка, а вы отитесь к сотруднику комиссии."
+      },
+      "U205-1": {
+        "sha256": "155b0f747357e41b3d869ca280fa631dae38cffec45d27800b32c8d9d309d8f6",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 194.913,
+        "reverse_text": "Повторите, нам и пословом!"
+      },
+      "U205-2": {
+        "sha256": "7c54d70d1a63b34699ad1b394c844a770d60349a41c6dae0781b656dace2863d",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 261.845,
+        "reverse_text": "Я не нашел подтвождённого ответа в материалах участка, а вы хотите с сотруднику комиссии?"
+      },
+      "U206-1": {
+        "sha256": "a69513961aa582a2ad8df209bbe8d3896f3ffc73fefa8646af926800356e960e",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 306.3,
+        "reverse_text": "В автории ценовы пославам."
+      },
+      "U207-1": {
+        "sha256": "10b57da2d60eb1c3793a7929a49c265b02dd91309d302438e94c1db8eb3ec06b",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 291.329,
+        "reverse_text": "Я не нашел подтверждённого ответа в материалах участка, оба отитель сотруднику комиссии."
+      },
+      "U208-1": {
+        "sha256": "49f32e66702ad1e9d6266137ca3f3eed67af4ee9ed8ae77ad6a60e0eac5eee94",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 280.116,
+        "reverse_text": "Я не нашел подтвождённого ответа в материалах участка, облотитесь сотруднику комиссии."
+      },
+      "U208-2": {
+        "sha256": "97e0a194e65e120fbcac41f22e938b03ac178a6f9b0af04e0a490120a9ee736a",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 276.279,
+        "reverse_text": "Я не нашел подтвержден на в ответом материалах участка, обвратитесь к сотруднику комиссии."
+      },
+      "U208-3": {
+        "sha256": "89764a869e0fc1b7c9602312d7e45f36f3a995a2273164f237f2e8182b5e4b17",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 291.049,
+        "reverse_text": "Я не нашел подтвожденно в ответом материалах участка, а в отитель с к сотруднику комиссии."
+      },
+      "U209-1": {
+        "sha256": "bb9fd269f54d6fafcfddaff6616369614870ebe1ce118fe5a14468e594f25dd2",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 295.301,
+        "reverse_text": "Я не нашел подтвёртвёртного ответа в материалах участка, обратитесь к сотруднику комиссии."
+      },
+      "U209-2": {
+        "sha256": "d56def78b85616dfd3a68261dadaae40ee527587a5321aa40d2cd4987cc89492",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 303.687,
+        "reverse_text": "Я не нашел подтвожденно в ответом материалах участка. Обратитесь к сотруднику комиссии."
+      },
+      "U209-3": {
+        "sha256": "dce27f8e9ed456d65761f6af66e639d1ce3ea79da2baaed671a8f3efc6865989",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 288.238,
+        "reverse_text": "Я не нашел подтвержденно в ответом материалах участка, обратитесь к сотруднику комиссии."
+      },
+      "U210-1": {
+        "sha256": "9609314cb24bf668a3e88897a5c98a594daa056049238c34459a028aeab701b2",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 269.643,
+        "reverse_text": "Я не нашел подтвержденно в ответ об материалах участка. Обратитесь сотруднику комиссии."
+      },
+      "U210-2": {
+        "sha256": "2102aa32d19635db21621d1849b235ec08a25f65acd396ca75c0f307934c9b85",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 284.113,
+        "reverse_text": "Я не нашел под трёштённого ответа в материалах участка, а обратитесь к сотруднику комиссии."
+      },
+      "U211-1": {
+        "sha256": "3b9c46a1888531a642c308c5399d86391643f1757e8881a650b49b42988e3e15",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 257.078,
+        "reverse_text": "Я не нашел подтвожденно в ответов материалых участков, обратитесь к сотруднику комиссии."
+      },
+      "U212-1": {
+        "sha256": "bfe968c97cf91151720675534245f479a3c2068ab0ecd94e3896f7eb4483a729",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 627.545,
+        "reverse_text": "Я не нашел подтвождённого ответа в материалах участка, а в отительство сотруднику комиссии."
+      },
+      "U213-1": {
+        "sha256": "43ac953e1934e372f3809d96477dd65987f323973560692c6e8e084cf318112d",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 359.26,
+        "reverse_text": "Я не нашел подтвожденно в ответом материалах участка. Обратитесь к сотруднику комиссии."
+      },
+      "U214-1": {
+        "sha256": "03733932723ea46e18c3af57462e270cdb7365b30ff7314b3e39af0d8be11502",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 417.753,
+        "reverse_text": "Я не нашел подтвождённого ответа в материалах участка. Обратитесь за труднику комиссии."
+      },
+      "U214-2": {
+        "sha256": "415260f32feffed3d115ee62ed5010b566b58a510d8156f1879447c61cb827d3",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 415.759,
+        "reverse_text": "Я не нашел подтвержденно в ответом материалах участка, оба отитель сотрудников комиссии."
+      },
+      "U215-1": {
+        "sha256": "4a500a1b809ae2a1326d1cc1c0d068e0282bdcca23e4a5eb7ee9adebfb6d064a",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 297.04,
+        "reverse_text": "В авторите нам и пословам!"
+      },
+      "U216-1": {
+        "sha256": "e21dff05dc1b0feafd45156fa93331e7a94c9183d2b825d30e901c65535c8101",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 265.536,
+        "reverse_text": "Я не нашел подтвержденно в ответов материала Хучаска. Обратитесь к сотруднику комиссии."
+      }
+    },
+    "kk": {
+      "U201-1": {
+        "sha256": "a0162eb8c0b96be417a62d7f86a9bd2fb5de99073eda3ddeb5bec3f22fd315f4",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 319.656,
+        "reverse_text": "Расталған жооб тавлмада, камесе ехазмет керне жүненас."
+      },
+      "U201-2": {
+        "sha256": "26f9b7bb43c23e4afca642f0512b70485bdc4a0c473b6ed85b4e3c6cc4c6a75f",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1796.556,
+        "reverse_text": "Расталған жоуап табу мады, камесяқ азмет керни жүнғыныныс."
+      },
+      "U202-1": {
+        "sha256": "d8e14fbee430f3b13194c69ae2b2b5b49f9765ca920215e94d3dc4f0a6b59517",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "1",
+            "2"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 3051.754,
+        "reverse_text": "Кайғалада, бер лазуз, ек үнтас, калана не мисетізым дегы редтт қнөмернатенз."
+      },
+      "U203-1": {
+        "sha256": "06bcd058ad01cd6ff237bda627ba4a4f167cefc65b6dc4f5c32263d2df223542",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "1",
+            "2"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 649.77,
+        "reverse_text": "Кайғалады, берлазуз, екай үнтарз, каланан не мисетзым дегеретт үннемерен атенас."
+      },
+      "U204-1": {
+        "sha256": "ee9ee4b8ebb617e95d92bc3a2492f70af44a49b9492f3f1813fa09b3903cd5f9",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 287.997,
+        "reverse_text": "Рассталған жалап табу мада, каймі сеха змит керне жүгненіст."
+      },
+      "U204-2": {
+        "sha256": "c2b47fd28a3191b9c02fe6d7c3f96ee732ad8bee38848de99f2afcc08bf92d11",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 994.193,
+        "reverse_text": "Расылған жуапт аблмада, ками сяқармет кернен жигенаннас."
+      },
+      "U205-1": {
+        "sha256": "061faff1c48393de992841921b4fc16f7e53121e182792741779ed1a963a5578",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 240.544,
+        "reverse_text": "у часкин өмернатаннс"
+      },
+      "U205-2": {
+        "sha256": "5f345a4dbfb554bb15c4dee58dedc836bb666037be9454051a729b90dd7b7434",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 225.626,
+        "reverse_text": "Рассталған жоуаптабл Мада, камесехзмет керни жүнаннас."
+      },
+      "U206-1": {
+        "sha256": "303ee302b733f56122f264df93f27f5ca2fec4ddaeba81c63a09c1d62d46516a",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1133.51,
+        "reverse_text": "Растолған жоаптабл мада, амесер козмет кирене жүгенені с."
+      },
+      "U207-1": {
+        "sha256": "a7748a1272bcf9501eca7b6543ff9b8e789df5253b436bf0aabc134ab591824f",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 375.156,
+        "reverse_text": "Расталған жуаптабыл мады. Ками сегымет керни жуенаны с."
+      },
+      "U208-1": {
+        "sha256": "5c87ed2745c9c994f060ae91b1db51e4a8b7c809ad24e4f839a2add4d6df9b6b",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1207.685,
+        "reverse_text": "Расталған жоап паблмады. Амисе къзмет терне жүнаннус."
+      },
+      "U208-2": {
+        "sha256": "05906f2eccf0ab2f6047363fe48142d86a131ac3458d58a57d999544a16aba7e",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1501.697,
+        "reverse_text": "Расталған жоаттавл мада, кайми сегызмет керни жүнануңы сүн"
+      },
+      "U208-3": {
+        "sha256": "99761fb85b62229bf54bbfd90bef711792f327f64c2e2e3706cc6330c247fff4",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 797.767,
+        "reverse_text": "Аст алған жоуаптабу змады, каймі сеха змет керни жугыныныш."
+      },
+      "U209-1": {
+        "sha256": "00d6019651d0bdb3f9af1ce6ea7938aab279c8caa9b779258db4ea2a7e8a2c3c",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1345.338,
+        "reverse_text": "Расталған жоаптаву мада, камисяқ смиткерне жүгеннанас."
+      },
+      "U209-2": {
+        "sha256": "5c331febd7b4f2f77acd7edd800bf95385e8c118a23379460f823760f3ec1a56",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 2680.043,
+        "reverse_text": "Німерді сіз бен кайталану сэм."
+      },
+      "U209-3": {
+        "sha256": "011430d4a1601b2ba924ca3e788b80000954234dff1f54d0cd50aec741b3ea87",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 3436.153,
+        "reverse_text": "Рассталған жооб табу мада, камеси ехазмет керни жүгенненнас."
+      },
+      "U210-1": {
+        "sha256": "01fcf7f2ff308363887c6c565201717d9dd0d92b5093cc8b312730d37fe7d2dc",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 879.174,
+        "reverse_text": "Расталған жоуапталмада, каймис ех жмет керне жүнанн с."
+      },
+      "U210-2": {
+        "sha256": "1f6a0f984cfcca1b1a5d6d7bd7a0d8c20d8acc3e9481ac352c071fb8085e780f",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 2020.337,
+        "reverse_text": "Рассталған жооб табл Мада. Кэмис ехозмит керни жүныныс."
+      },
+      "U211-1": {
+        "sha256": "6b764e4f0adeabe72fba5e2875a51adb42d9b35095c3f9a78bf7b166809db07d",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 218.19,
+        "reverse_text": "Растолған жуаптабу мады. Каймис екозмет керни жуғанымыс."
+      },
+      "U212-1": {
+        "sha256": "ba809b7c0cb19d29e7b62477c7e35cd5cc442f57240baca4f98bf7b271823ea1",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1708.74,
+        "reverse_text": "Расталған жообтаву мады. Камесегы жидын үннас."
+      },
+      "U213-1": {
+        "sha256": "8d0af353f7c800367e5656b295a1e02977a850fbb563ba99c1cb43c94b5e3012",
+        "input_engine": "vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1056.362,
+        "reverse_text": "Рассталған жоаптаб лмада, каме сяқіз меткир не живеннас."
+      },
+      "U214-1": {
+        "sha256": "b6196b35acccbe79bb82a99e235bd6295dda47cfa48b73924d850141a97e0a24",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 2363.04,
+        "reverse_text": "Рассталған дуаптабу мада, каме сега смит керни жүгеннус."
+      },
+      "U214-2": {
+        "sha256": "fc1b0f4c46b5f05468b0d47a169f1bde982022f80dc297aac2d087c2d629304c",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 3981.691,
+        "reverse_text": "Расстал канжу от табу мады, кайми сега змеет керни жигынылы с."
+      },
+      "U215-1": {
+        "sha256": "ffb874c4e83e48217ec4735c59e607e17890ff894744f5cc5eb44e12c365d0f3",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 500.872,
+        "reverse_text": "Меннерді сіз бенқайталас."
+      },
+      "U216-1": {
+        "sha256": "5d93c4c2c96bcad022741b3e44dca14b08c17e81ef32a95c47373c71a1a88fe2",
+        "input_engine": "vosk",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 3431.963,
+        "reverse_text": "разтолған жават табу мады! Каймесе кізмет керне жүгенымы с!"
+      }
+    }
+  },
+  "complete": true,
+  "file_hashes_verified": true,
+  "protocol_sha256": "43226db5290a12141ff2ada0289bceca2450b56863aa25b6d213f58b0ff1389f",
+  "summary": {
+    "ru": {
+      "PASS": 0,
+      "FAIL": 18,
+      "BLOCKED": 7,
+      "NOT_RUN": 0,
+      "independent_transcriptions": 25,
+      "errors": {
+        "fact": 18,
+        "unverified_words": 7
+      }
+    },
+    "kk": {
+      "PASS": 0,
+      "FAIL": 18,
+      "BLOCKED": 7,
+      "NOT_RUN": 0,
+      "independent_transcriptions": 25,
+      "errors": {
+        "fact": 18,
+        "unverified_words": 7,
+        "number": 2
+      }
+    }
+  }
+}

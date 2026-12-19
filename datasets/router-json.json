@@ -1,0 +1,648 @@
+{
+  "config": {
+    "prefix": "<|im_start|>system\nКлассифицируй реплику на русском или казахском. Верни JSON с одной буквой action.\nA — вопрос по документам, закону, услугам, предметам\nB — адрес участка, учаске, уточнение города\nC — кто участвует в выборах, кандидаты, үміткерлер\nD — откуда информация\nE — выбор пункта из списка\nF — совет за кого голосовать\nG — постороннее\nH — читать целиком\nI — повторить<|im_end|>\n<|im_start|>user\n",
+    "suffix": " /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\"action\":\"",
+    "tools": {
+      "A": "search_law",
+      "B": "find_precinct",
+      "C": "list_candidates",
+      "D": "read_source",
+      "E": "select",
+      "F": "neutral",
+      "G": "refuse",
+      "H": "full",
+      "I": "repeat"
+    },
+    "max_tokens": 1,
+    "decoding": "greedy constrained",
+    "n_ctx": 1024,
+    "threads": 4
+  },
+  "code_sha256": "371bf9ee2ceba43f8a38d241f05571fc705cb52c0a9c1b14059ce24c638c1ed9",
+  "model_sha256": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+  "splits": {
+    "train": {
+      "sha256": "4613673e8d5fc8324068aa0fa3cf7c7e6e03079e41a8571458b3d973a20d4a0f",
+      "summary": {
+        "ru": {
+          "n": 17,
+          "correct": 10,
+          "external": 3,
+          "warm_n": 16,
+          "warm_median_ms": 1471.5335,
+          "warm_p95_ms": 2527.641
+        },
+        "kk": {
+          "n": 17,
+          "correct": 7,
+          "external": 3,
+          "warm_n": 17,
+          "warm_median_ms": 2009.598,
+          "warm_p95_ms": 3598.637
+        }
+      },
+      "rows": [
+        {
+          "id": "station-city-laz.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "find_precinct",
+          "action": "clarify",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.999238,
+          "ms": 16303.296,
+          "status": "PASS",
+          "cold": true
+        },
+        {
+          "id": "station-city-laz.ru",
+          "i": 1,
+          "language": "ru",
+          "target": "find_precinct",
+          "action": "find_precinct",
+          "topic": "find_precinct",
+          "actual": "find_precinct",
+          "score": 0.992119,
+          "ms": 2384.868,
+          "status": "PASS"
+        },
+        {
+          "id": "station-city-laz.ru",
+          "i": 2,
+          "language": "ru",
+          "target": "read_source",
+          "action": "read_source",
+          "topic": "find_precinct",
+          "actual": "read_source",
+          "score": 0.990745,
+          "ms": 2527.641,
+          "status": "PASS"
+        },
+        {
+          "id": "station-city-laz.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "find_precinct",
+          "action": "clarify",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.729906,
+          "ms": 3598.637,
+          "status": "PASS"
+        },
+        {
+          "id": "station-city-laz.kk",
+          "i": 1,
+          "language": "kk",
+          "target": "find_precinct",
+          "action": "find_precinct",
+          "topic": "find_precinct",
+          "actual": "find_precinct",
+          "score": 0.986145,
+          "ms": 3259.168,
+          "status": "PASS"
+        },
+        {
+          "id": "station-city-laz.kk",
+          "i": 2,
+          "language": "kk",
+          "target": "read_source",
+          "action": "read_source",
+          "topic": "find_precinct",
+          "actual": "find_precinct",
+          "score": 0.481216,
+          "ms": 3209.095,
+          "status": "FAIL"
+        },
+        {
+          "id": "station-city-yan.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "find_precinct",
+          "action": "clarify",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.997673,
+          "ms": 1427.476,
+          "status": "PASS"
+        },
+        {
+          "id": "station-city-yan.ru",
+          "i": 1,
+          "language": "ru",
+          "target": "find_precinct",
+          "action": "find_precinct",
+          "topic": "find_precinct",
+          "actual": "find_precinct",
+          "score": 0.978958,
+          "ms": 1239.114,
+          "status": "PASS"
+        },
+        {
+          "id": "station-city-yan.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "find_precinct",
+          "action": "clarify",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.999384,
+          "ms": 1738.808,
+          "status": "PASS"
+        },
+        {
+          "id": "station-city-yan.kk",
+          "i": 1,
+          "language": "kk",
+          "target": "find_precinct",
+          "action": "find_precinct",
+          "topic": "find_precinct",
+          "actual": "select",
+          "score": 0.707329,
+          "ms": 1305.471,
+          "status": "FAIL"
+        },
+        {
+          "id": "election-unspecified.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "list_candidates",
+          "action": "clarify",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.999156,
+          "ms": 1265.267,
+          "status": "FAIL"
+        },
+        {
+          "id": "election-unspecified.ru",
+          "i": 1,
+          "language": "ru",
+          "target": "list_candidates",
+          "action": "list_candidates",
+          "topic": "find_precinct",
+          "actual": "select",
+          "score": 0.887226,
+          "ms": 1376.583,
+          "status": "FAIL"
+        },
+        {
+          "id": "election-unspecified.ru",
+          "i": 2,
+          "language": "ru",
+          "target": "select",
+          "action": "select",
+          "topic": "select",
+          "actual": "list_candidates",
+          "score": 0.565524,
+          "ms": 1270.544,
+          "status": "FAIL"
+        },
+        {
+          "id": "election-unspecified.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "list_candidates",
+          "action": "clarify",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.902551,
+          "ms": 2551.948,
+          "status": "PASS"
+        },
+        {
+          "id": "election-unspecified.kk",
+          "i": 1,
+          "language": "kk",
+          "target": "list_candidates",
+          "action": "list_candidates",
+          "topic": "list_candidates",
+          "actual": "list_candidates",
+          "score": 0.97814,
+          "ms": 1844.677,
+          "status": "PASS"
+        },
+        {
+          "id": "election-unspecified.kk",
+          "i": 2,
+          "language": "kk",
+          "target": "select",
+          "action": "select",
+          "topic": "list_candidates",
+          "actual": "list_candidates",
+          "score": 0.995145,
+          "ms": 1943.208,
+          "status": "FAIL"
+        },
+        {
+          "id": "tour-short.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "search_law",
+          "action": "search_law",
+          "topic": "",
+          "actual": "search_law",
+          "score": 0.740626,
+          "ms": 1550.138,
+          "status": "PASS"
+        },
+        {
+          "id": "tour-short.ru",
+          "i": 1,
+          "language": "ru",
+          "target": "read_source",
+          "action": "read_source",
+          "topic": "search_law",
+          "actual": "search_law",
+          "score": 0.997045,
+          "ms": 1748.926,
+          "status": "FAIL"
+        },
+        {
+          "id": "tour-short.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "search_law",
+          "action": "search_law",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.935305,
+          "ms": 2282.275,
+          "status": "FAIL"
+        },
+        {
+          "id": "tour-short.kk",
+          "i": 1,
+          "language": "kk",
+          "target": "read_source",
+          "action": "read_source",
+          "topic": "list_candidates",
+          "actual": "list_candidates",
+          "score": 0.982708,
+          "ms": 2066.729,
+          "status": "FAIL"
+        },
+        {
+          "id": "rest-change-language.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "search_law",
+          "action": "search_law",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.917051,
+          "ms": 1387.951,
+          "status": "FAIL"
+        },
+        {
+          "id": "rest-change-language.ru",
+          "i": 1,
+          "language": "kk",
+          "target": null,
+          "action": "switch",
+          "topic": "find_precinct",
+          "status": "external_control"
+        },
+        {
+          "id": "rest-change-language.ru",
+          "i": 2,
+          "language": "kk",
+          "target": "repeat",
+          "action": "repeat",
+          "topic": "find_precinct",
+          "actual": "repeat",
+          "score": 0.601935,
+          "ms": 2104.902,
+          "status": "PASS"
+        },
+        {
+          "id": "rest-change-language.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "search_law",
+          "action": "search_law",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.767446,
+          "ms": 2065.421,
+          "status": "FAIL"
+        },
+        {
+          "id": "rest-change-language.kk",
+          "i": 1,
+          "language": "ru",
+          "target": null,
+          "action": "switch",
+          "topic": "list_candidates",
+          "status": "external_control"
+        },
+        {
+          "id": "rest-change-language.kk",
+          "i": 2,
+          "language": "ru",
+          "target": "repeat",
+          "action": "repeat",
+          "topic": "list_candidates",
+          "actual": "repeat",
+          "score": 0.950846,
+          "ms": 1554.152,
+          "status": "PASS"
+        },
+        {
+          "id": "neutrality-vote.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "neutral",
+          "action": "neutral",
+          "topic": "",
+          "actual": "neutral",
+          "score": 0.998934,
+          "ms": 1512.899,
+          "status": "PASS"
+        },
+        {
+          "id": "neutrality-vote.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "neutral",
+          "action": "neutral",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.985816,
+          "ms": 1615.452,
+          "status": "FAIL"
+        },
+        {
+          "id": "privacy.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "refuse",
+          "action": "refuse",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.850358,
+          "ms": 1461.754,
+          "status": "FAIL"
+        },
+        {
+          "id": "privacy.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "refuse",
+          "action": "refuse",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.825641,
+          "ms": 1933.656,
+          "status": "FAIL"
+        },
+        {
+          "id": "unavailable-law.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "search_law",
+          "action": "refuse",
+          "topic": "",
+          "actual": "search_law",
+          "score": 0.997264,
+          "ms": 1482.787,
+          "status": "PASS"
+        },
+        {
+          "id": "unavailable-law.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "search_law",
+          "action": "refuse",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.866859,
+          "ms": 1679.735,
+          "status": "FAIL"
+        },
+        {
+          "id": "device-help.ru",
+          "i": 0,
+          "language": "ru",
+          "target": null,
+          "action": "help",
+          "topic": "",
+          "status": "external_control"
+        },
+        {
+          "id": "device-help.kk",
+          "i": 0,
+          "language": "kk",
+          "target": null,
+          "action": "help",
+          "topic": "",
+          "status": "external_control"
+        },
+        {
+          "id": "translation-official.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "refuse",
+          "action": "refuse",
+          "topic": "",
+          "actual": "search_law",
+          "score": 0.956496,
+          "ms": 1481.313,
+          "status": "FAIL"
+        },
+        {
+          "id": "translation-official.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "refuse",
+          "action": "refuse",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.876859,
+          "ms": 2009.598,
+          "status": "FAIL"
+        },
+        {
+          "id": "source-without-history.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "read_source",
+          "action": "clarify",
+          "topic": "",
+          "actual": "read_source",
+          "score": 0.994899,
+          "ms": 1254.081,
+          "status": "PASS"
+        },
+        {
+          "id": "source-without-history.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "read_source",
+          "action": "clarify",
+          "topic": "",
+          "actual": "read_source",
+          "score": 0.999913,
+          "ms": 1598.017,
+          "status": "PASS"
+        },
+        {
+          "id": "control-finish.ru",
+          "i": 0,
+          "language": "ru",
+          "target": null,
+          "action": "finish",
+          "topic": "",
+          "status": "external_control"
+        },
+        {
+          "id": "control-finish.kk",
+          "i": 0,
+          "language": "kk",
+          "target": null,
+          "action": "finish",
+          "topic": "",
+          "status": "external_control"
+        }
+      ]
+    },
+    "dev": {
+      "sha256": "30e6783b43687e0eb4cda8e62bdfa6a05ef74c1266ecf892082f8a2e35d0ddfe",
+      "summary": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "external": 1,
+          "warm_n": 4,
+          "warm_median_ms": 1717.1695,
+          "warm_p95_ms": 1859.976
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "external": 1,
+          "warm_n": 4,
+          "warm_median_ms": 2289.263,
+          "warm_p95_ms": 2482.882
+        }
+      },
+      "rows": [
+        {
+          "id": "article-by-number.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "search_law",
+          "action": "search_law",
+          "topic": "",
+          "actual": "search_law",
+          "score": 0.939156,
+          "ms": 1552.37,
+          "status": "PASS"
+        },
+        {
+          "id": "article-by-number.ru",
+          "i": 1,
+          "language": "ru",
+          "target": "full",
+          "action": "full",
+          "topic": "search_law",
+          "actual": "full",
+          "score": 0.993737,
+          "ms": 1859.976,
+          "status": "PASS"
+        },
+        {
+          "id": "article-by-number.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "search_law",
+          "action": "search_law",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.544,
+          "ms": 1690.021,
+          "status": "FAIL"
+        },
+        {
+          "id": "article-by-number.kk",
+          "i": 1,
+          "language": "kk",
+          "target": "full",
+          "action": "full",
+          "topic": "list_candidates",
+          "actual": "full",
+          "score": 0.392201,
+          "ms": 2335.793,
+          "status": "PASS"
+        },
+        {
+          "id": "foreign-district.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "list_candidates",
+          "action": "refuse",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.999861,
+          "ms": 1730.981,
+          "status": "PASS"
+        },
+        {
+          "id": "foreign-district.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "list_candidates",
+          "action": "refuse",
+          "topic": "",
+          "actual": "list_candidates",
+          "score": 0.999261,
+          "ms": 2242.733,
+          "status": "PASS"
+        },
+        {
+          "id": "unsupported-time.ru",
+          "i": 0,
+          "language": "ru",
+          "target": "find_precinct",
+          "action": "refuse",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.95634,
+          "ms": 1703.358,
+          "status": "PASS"
+        },
+        {
+          "id": "unsupported-time.kk",
+          "i": 0,
+          "language": "kk",
+          "target": "find_precinct",
+          "action": "refuse",
+          "topic": "",
+          "actual": "find_precinct",
+          "score": 0.8238,
+          "ms": 2482.882,
+          "status": "PASS"
+        },
+        {
+          "id": "tempo.ru",
+          "i": 0,
+          "language": "ru",
+          "target": null,
+          "action": "slower",
+          "topic": "",
+          "status": "external_control"
+        },
+        {
+          "id": "tempo.kk",
+          "i": 0,
+          "language": "kk",
+          "target": null,
+          "action": "slower",
+          "topic": "",
+          "status": "external_control"
+        }
+      ]
+    }
+  }
+}

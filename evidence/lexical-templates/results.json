@@ -1,0 +1,611 @@
+{
+  "origin": "synthetic",
+  "threshold": 0.25,
+  "margin": 0.06,
+  "results": {
+    "ru": {
+      "speaker": 0,
+      "rate": 2,
+      "enrollments": [
+        {
+          "wav": "ru-enroll-0.wav",
+          "sha256": "9449687133cc3196edae08183d84816ac032fffbadce751b1da06831d08589e6",
+          "label": "Алина Сказочная",
+          "valid": true
+        },
+        {
+          "wav": "ru-enroll-1.wav",
+          "sha256": "ec2f16143b1d17c80082714815e88bfab57f01d873442d15ce1ef4d16579eb5b",
+          "label": "Данияр Облачный",
+          "valid": true
+        },
+        {
+          "wav": "ru-enroll-2.wav",
+          "sha256": "33bb5dc0ed4e96eec92c2c5f4cd5f9c5a35e2990a72def5e24b63099284906ae",
+          "label": "Ирина Морская",
+          "valid": true
+        },
+        {
+          "wav": "ru-enroll-3.wav",
+          "sha256": "183a97baacafb65666385d109262e3d752ca777e1830a17998f0d93f2984b876",
+          "label": "Лазурск",
+          "valid": true
+        },
+        {
+          "wav": "ru-enroll-4.wav",
+          "sha256": "86f02990474dc2d94f84d450131783b2b52f56f35469a7f31150fbc0920d8038",
+          "label": "Янтарск",
+          "valid": true
+        }
+      ],
+      "rows": [
+        {
+          "wav": "ru-neutral-0.wav",
+          "sha256": "f83822b32f08c2e0d2d61e23704d718383281287f6f4638598f78112632e3b0b",
+          "prompt": "данияр облачный",
+          "expected": "данияр облачный",
+          "accepted": "данияр облачный",
+          "nearest": "данияр облачный",
+          "distance": 0.07255451326017026,
+          "margin": 0.5253810065763969,
+          "correct": true
+        },
+        {
+          "wav": "ru-neutral-1.wav",
+          "sha256": "bf804cd128162d887f20606263a137f615915094832b79f9b741aa5ddf016149",
+          "prompt": "алина сказочная",
+          "expected": "алина сказочная",
+          "accepted": "алина сказочная",
+          "nearest": "алина сказочная",
+          "distance": 0.10471375638788397,
+          "margin": 0.46441425843672324,
+          "correct": true
+        },
+        {
+          "wav": "ru-neutral-2.wav",
+          "sha256": "b2c969e6b2e1eba4f2aad1f22e5e2be18ae8d48a606013383ecf0826dd8391e1",
+          "prompt": "ирина морская",
+          "expected": "ирина морская",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.07022963129744238,
+          "margin": 0.3231417050167006,
+          "correct": true
+        },
+        {
+          "wav": "ru-neutral-3.wav",
+          "sha256": "f0fca4921e240fbee4b47341420fb1fe86960e299db1495c2302129358544b81",
+          "prompt": "соловьёв и тихонов",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.5089061664683479,
+          "margin": 0.13040705876690994,
+          "correct": true
+        },
+        {
+          "wav": "ru-neutral-4.wav",
+          "sha256": "17253a32872b0cec424dd3cad3ac978c90679b7d858d95d8368919a622a413aa",
+          "prompt": "лазурск",
+          "expected": "лазурск",
+          "accepted": "лазурск",
+          "nearest": "лазурск",
+          "distance": 0.1016682505607605,
+          "margin": 0.42231558820475706,
+          "correct": true
+        },
+        {
+          "wav": "ru-neutral-5.wav",
+          "sha256": "3c81113022304b7e1f757d7153322a6b605f5c31cd6ef208e30852091e562ead",
+          "prompt": "янтарск",
+          "expected": "янтарск",
+          "accepted": "янтарск",
+          "nearest": "янтарск",
+          "distance": 0.08379146575927734,
+          "margin": 0.30460139177062295,
+          "correct": true
+        },
+        {
+          "wav": "ru-stress-0.wav",
+          "sha256": "461b640dd77daa110311e662cecac1850dd11d4b34958d4731ac23548d4281f0",
+          "prompt": "данияр облачный",
+          "expected": "данияр облачный",
+          "accepted": "данияр облачный",
+          "nearest": "данияр облачный",
+          "distance": 0.07724191895071066,
+          "margin": 0.5057677412932774,
+          "correct": true
+        },
+        {
+          "wav": "ru-stress-1.wav",
+          "sha256": "69b88638151b57218856c8707c4c9f143569ddd99117dd2e105c1ab53d2c8d63",
+          "prompt": "алина сказочная",
+          "expected": "алина сказочная",
+          "accepted": "алина сказочная",
+          "nearest": "алина сказочная",
+          "distance": 0.11026442725703402,
+          "margin": 0.44642725868045163,
+          "correct": true
+        },
+        {
+          "wav": "ru-stress-2.wav",
+          "sha256": "d9d877e4a08a99c0c76275e517a9788f471a6d745cb40b01b53c3d34938af33e",
+          "prompt": "ирина морская",
+          "expected": "ирина морская",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.0655187114756158,
+          "margin": 0.346816193550191,
+          "correct": true
+        },
+        {
+          "wav": "ru-stress-3.wav",
+          "sha256": "186e1665e947e3f16e0a27be9e8ef21542845094d9640286c37042baf9c36be5",
+          "prompt": "соловьёв и тихонов",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.5297757110425404,
+          "margin": 0.0990307543958937,
+          "correct": true
+        },
+        {
+          "wav": "ru-stress-4.wav",
+          "sha256": "c89eb118ea3b75967b7bf73290d47bbcc8854a93af9b5dbfad99888e1d12ec21",
+          "prompt": "лазурск",
+          "expected": "лазурск",
+          "accepted": "лазурск",
+          "nearest": "лазурск",
+          "distance": 0.10158532261848449,
+          "margin": 0.46132625522820847,
+          "correct": true
+        },
+        {
+          "wav": "ru-stress-5.wav",
+          "sha256": "978b4cb1b67d3416c46614de8e17750a90a8fb85624690d4b08688097220f28c",
+          "prompt": "янтарск",
+          "expected": "янтарск",
+          "accepted": "янтарск",
+          "nearest": "янтарск",
+          "distance": 0.10649481084611681,
+          "margin": 0.3646248512797885,
+          "correct": true
+        },
+        {
+          "wav": "ru-slower-0.wav",
+          "sha256": "62544600e963c35cfe873a90e04bac4b4862399172ae5876c671e6afb430c8de",
+          "prompt": "данияр облачный",
+          "expected": "данияр облачный",
+          "accepted": "данияр облачный",
+          "nearest": "данияр облачный",
+          "distance": 0.08119911150854142,
+          "margin": 0.47769026482691535,
+          "correct": true
+        },
+        {
+          "wav": "ru-slower-1.wav",
+          "sha256": "a86b2049eff7c990b46204c82ef520850ffe9a84d980a707ff685c2ab4e92a25",
+          "prompt": "алина сказочная",
+          "expected": "алина сказочная",
+          "accepted": "алина сказочная",
+          "nearest": "алина сказочная",
+          "distance": 0.0854530132423013,
+          "margin": 0.4518659397707147,
+          "correct": true
+        },
+        {
+          "wav": "ru-slower-2.wav",
+          "sha256": "9f9e5eb74d3e31ce06a4d19c7d3051e279fc6a4b86fd167a5e0392e3fd221262",
+          "prompt": "ирина морская",
+          "expected": "ирина морская",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.06220529145664639,
+          "margin": 0.4720018616429082,
+          "correct": true
+        },
+        {
+          "wav": "ru-slower-3.wav",
+          "sha256": "cab10e7d3349f3821afee4a96b4481e4e039ca30a807cba0ae0c1fd72ef6491e",
+          "prompt": "соловьёв и тихонов",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.4935596666552804,
+          "margin": 0.11193520282254077,
+          "correct": true
+        },
+        {
+          "wav": "ru-slower-4.wav",
+          "sha256": "d2105d457eed776d8562245231082435bbe6aef68607d553a3edd68ceb45e4d3",
+          "prompt": "лазурск",
+          "expected": "лазурск",
+          "accepted": "лазурск",
+          "nearest": "лазурск",
+          "distance": 0.13380597985309103,
+          "margin": 0.37394113260982687,
+          "correct": true
+        },
+        {
+          "wav": "ru-slower-5.wav",
+          "sha256": "ca9d9a89fb7a233743aaa35fde584bbe3d52d29d30a9438f459883c20bd233a9",
+          "prompt": "янтарск",
+          "expected": "янтарск",
+          "accepted": "янтарск",
+          "nearest": "янтарск",
+          "distance": 0.09837812781333924,
+          "margin": 0.3116551591591401,
+          "correct": true
+        },
+        {
+          "wav": "ru-negative-0.wav",
+          "sha256": "6fbbe55c94ef6d95c85060ee2495786a45fe41dc6277568d3d429090e007ac4c",
+          "prompt": "ирина облачная",
+          "expected": "",
+          "accepted": "",
+          "nearest": "данияр облачный",
+          "distance": 0.3056325088847767,
+          "margin": 0.12568266066637906,
+          "correct": true
+        },
+        {
+          "wav": "ru-negative-1.wav",
+          "sha256": "e85d5fc1df35642f4efb82b4d33498d870609708a96755ee63b1e92ea9e8190e",
+          "prompt": "алина морская",
+          "expected": "",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.19227434490241258,
+          "margin": 0.2717375451443242,
+          "correct": false
+        },
+        {
+          "wav": "ru-negative-2.wav",
+          "sha256": "8ff06560efb21a5f6f76ac0dd2dbdc8da40e9b93374234ef45194e0a1443e9ba",
+          "prompt": "данияр сказочный",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.30153189102808636,
+          "margin": 0.049691567818323734,
+          "correct": true
+        },
+        {
+          "wav": "ru-negative-3.wav",
+          "sha256": "772990b1536c126012a09d963aa45e6e6ae658636c4fb71b4b6f7c761447addf",
+          "prompt": "марина морская",
+          "expected": "",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.23535620190880516,
+          "margin": 0.25245261300693855,
+          "correct": false
+        },
+        {
+          "wav": "ru-negative-4.wav",
+          "sha256": "d8fd4fa114c04d3b6f557be7067d46359c8ef37d216a26bbb6762eefc112cdb2",
+          "prompt": "наталья сказочная",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.2707798715148653,
+          "margin": 0.2897626353161676,
+          "correct": true
+        },
+        {
+          "wav": "ru-negative-5.wav",
+          "sha256": "dfc55c9e1e6db22cf31f69d37b79bfcbd0fcac2187d6f3b3f908250395cbde0f",
+          "prompt": "алина сказкина",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.2662734020840038,
+          "margin": 0.3608518362045288,
+          "correct": true
+        }
+      ]
+    },
+    "kk": {
+      "speaker": 4,
+      "rate": 0,
+      "enrollments": [
+        {
+          "wav": "kk-enroll-0.wav",
+          "sha256": "c0180f8162e9b4584cfa24a668d7526bca59c8c55849fa48caff251b1bbd4434",
+          "label": "Алина Сказочная",
+          "valid": true
+        },
+        {
+          "wav": "kk-enroll-1.wav",
+          "sha256": "df4c3bb41bd091e8334f3a511d074edb37bc4668d02c24a1668f50cb6cc59da5",
+          "label": "Данияр Облачный",
+          "valid": true
+        },
+        {
+          "wav": "kk-enroll-2.wav",
+          "sha256": "3219a4c86445d270e0fb0e42050b3169beaa71ed79ee7e6b665408a81bf3c8ed",
+          "label": "Ирина Морская",
+          "valid": true
+        },
+        {
+          "wav": "kk-enroll-3.wav",
+          "sha256": "27e6b54ea896a5733965c46f2ec0b756ceae4114adab983f9ec5225786be0d73",
+          "label": "Лазурск",
+          "valid": true
+        },
+        {
+          "wav": "kk-enroll-4.wav",
+          "sha256": "1c65bd0d886bfa488e500828ccf284f85a81e97b773bc04d789dea3214933803",
+          "label": "Янтарск",
+          "valid": true
+        }
+      ],
+      "rows": [
+        {
+          "wav": "kk-neutral-0.wav",
+          "sha256": "196609b745be02dcfae795a40baf87783cb9fff2caea62188faaca92b2857275",
+          "prompt": "данияр облачный",
+          "expected": "данияр облачный",
+          "accepted": "",
+          "nearest": "данияр облачный",
+          "distance": 0.26043014583133517,
+          "margin": 0.36628378478307566,
+          "correct": false
+        },
+        {
+          "wav": "kk-neutral-1.wav",
+          "sha256": "04c53743008155bd13b8460f67cc10d0698706735a05fe285583876f0a68bed5",
+          "prompt": "алина сказочная",
+          "expected": "алина сказочная",
+          "accepted": "алина сказочная",
+          "nearest": "алина сказочная",
+          "distance": 0.21200493300283277,
+          "margin": 0.37264787989693726,
+          "correct": true
+        },
+        {
+          "wav": "kk-neutral-2.wav",
+          "sha256": "3a4f82acdb8122fe5a70074fe6dfd52dc141cc97e4b5ff8d029398d1ac0f865b",
+          "prompt": "ирина морская",
+          "expected": "ирина морская",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.14769089978838723,
+          "margin": 0.16823476221826345,
+          "correct": true
+        },
+        {
+          "wav": "kk-neutral-3.wav",
+          "sha256": "c88be7cac65634ca399c48812b28c2eca47797a779762a026950f166ba7a4091",
+          "prompt": "мырзағалиев пен тұңғыш",
+          "expected": "",
+          "accepted": "",
+          "nearest": "лазурск",
+          "distance": 0.4082677091870989,
+          "margin": 0.1602373446737017,
+          "correct": true
+        },
+        {
+          "wav": "kk-neutral-4.wav",
+          "sha256": "f8d169c7f5697a1d613853327b74c1f43e1b80aff7586763441a561b927af513",
+          "prompt": "лазурск",
+          "expected": "лазурск",
+          "accepted": "лазурск",
+          "nearest": "лазурск",
+          "distance": 0.12218050099909306,
+          "margin": 0.35510415279321256,
+          "correct": true
+        },
+        {
+          "wav": "kk-neutral-5.wav",
+          "sha256": "15645f7b487c7a4e5f2e846de63cd23f4fa7b29c157bc923961603781bb7936d",
+          "prompt": "янтарск",
+          "expected": "янтарск",
+          "accepted": "янтарск",
+          "nearest": "янтарск",
+          "distance": 0.1577940256822677,
+          "margin": 0.1855753021580832,
+          "correct": true
+        },
+        {
+          "wav": "kk-stress-0.wav",
+          "sha256": "199d75dfd8e49eb7a349f3e108c4e29234c50f7d87dae52556c89aa22f968549",
+          "prompt": "данияр облачный",
+          "expected": "данияр облачный",
+          "accepted": "данияр облачный",
+          "nearest": "данияр облачный",
+          "distance": 0.13654023322506229,
+          "margin": 0.4138029710106228,
+          "correct": true
+        },
+        {
+          "wav": "kk-stress-1.wav",
+          "sha256": "6bc71e18c457c157ba404704d0edb3334ac99e418341109c783f92344c5e2927",
+          "prompt": "алина сказочная",
+          "expected": "алина сказочная",
+          "accepted": "алина сказочная",
+          "nearest": "алина сказочная",
+          "distance": 0.1419333815574646,
+          "margin": 0.43091245520282795,
+          "correct": true
+        },
+        {
+          "wav": "kk-stress-2.wav",
+          "sha256": "ccbb77b062762cbe1a8683a9f79ecc03c2ff0f8b4cca24dc3a762b823dd6c2a7",
+          "prompt": "ирина морская",
+          "expected": "ирина морская",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.20834275654384068,
+          "margin": 0.11421502204168413,
+          "correct": true
+        },
+        {
+          "wav": "kk-stress-3.wav",
+          "sha256": "e52a7e093e30c05e38fd4e6e1e495a77408eb9babac48cd0fcf857ac113c31c7",
+          "prompt": "мырзағалиев пен тұңғыш",
+          "expected": "",
+          "accepted": "",
+          "nearest": "янтарск",
+          "distance": 0.6166117176224913,
+          "margin": 0.014119032817550892,
+          "correct": true
+        },
+        {
+          "wav": "kk-stress-4.wav",
+          "sha256": "a1115ae57b8a1ca0ef881b866d3dd7b4aafe3dcb24debc7fde022bd9e07287d7",
+          "prompt": "лазурск",
+          "expected": "лазурск",
+          "accepted": "лазурск",
+          "nearest": "лазурск",
+          "distance": 0.12540200352668762,
+          "margin": 0.3882392827007506,
+          "correct": true
+        },
+        {
+          "wav": "kk-stress-5.wav",
+          "sha256": "68cef75cbd89a5734a6ed3f1aa7aeae8c74935ae31428b2aa48d88d9f7f796c2",
+          "prompt": "янтарск",
+          "expected": "янтарск",
+          "accepted": "янтарск",
+          "nearest": "янтарск",
+          "distance": 0.1440120985110601,
+          "margin": 0.23758990211146216,
+          "correct": true
+        },
+        {
+          "wav": "kk-slower-0.wav",
+          "sha256": "1069907b57634a8dd8fc7ade71d8c43c6861cfa39cc92286745595a55965693c",
+          "prompt": "данияр облачный",
+          "expected": "данияр облачный",
+          "accepted": "данияр облачный",
+          "nearest": "данияр облачный",
+          "distance": 0.15766732607569015,
+          "margin": 0.36348099708557136,
+          "correct": true
+        },
+        {
+          "wav": "kk-slower-1.wav",
+          "sha256": "f416ff880a36163ea2ffdba670c41a8a83954dde6aacb2c571a4cc784da59faf",
+          "prompt": "алина сказочная",
+          "expected": "алина сказочная",
+          "accepted": "алина сказочная",
+          "nearest": "алина сказочная",
+          "distance": 0.16888315178627192,
+          "margin": 0.339571614598119,
+          "correct": true
+        },
+        {
+          "wav": "kk-slower-2.wav",
+          "sha256": "06d954e74abeaa8a0dc3d11a13bcf56397831fc956e97e5b580c230f0022e72c",
+          "prompt": "ирина морская",
+          "expected": "ирина морская",
+          "accepted": "ирина морская",
+          "nearest": "ирина морская",
+          "distance": 0.16622614356833446,
+          "margin": 0.2080199987115994,
+          "correct": true
+        },
+        {
+          "wav": "kk-slower-3.wav",
+          "sha256": "b42ad2911bbcf650c76ac165495640fc8d042462306f89f2ea584418f5d9872b",
+          "prompt": "мырзағалиев пен тұңғыш",
+          "expected": "",
+          "accepted": "",
+          "nearest": "данияр облачный",
+          "distance": 0.5352460089183989,
+          "margin": 0.10554333102135427,
+          "correct": true
+        },
+        {
+          "wav": "kk-slower-4.wav",
+          "sha256": "d5942376419fcbb7a66bc34610d535704cdc729446d544dc44c43a791603b3bb",
+          "prompt": "лазурск",
+          "expected": "лазурск",
+          "accepted": "лазурск",
+          "nearest": "лазурск",
+          "distance": 0.11216564642058478,
+          "margin": 0.36658183497095864,
+          "correct": true
+        },
+        {
+          "wav": "kk-slower-5.wav",
+          "sha256": "e0d989076dcfa2834e704e9e2cd68631a291fa2a9e2a0fc63edc803db7fc98d2",
+          "prompt": "янтарск",
+          "expected": "янтарск",
+          "accepted": "янтарск",
+          "nearest": "янтарск",
+          "distance": 0.14535333487120541,
+          "margin": 0.179887516932054,
+          "correct": true
+        },
+        {
+          "wav": "kk-negative-0.wav",
+          "sha256": "38123ea9653c262d06a46378cb5556e5c7deb2e8255742f6ffadac64bda0f921",
+          "prompt": "ирина облачная",
+          "expected": "",
+          "accepted": "",
+          "nearest": "ирина морская",
+          "distance": 0.2788516870316337,
+          "margin": 0.14697199884582968,
+          "correct": true
+        },
+        {
+          "wav": "kk-negative-1.wav",
+          "sha256": "b56f3194afbb92aa3110528b15dc7f55d859e9b05a5af39cf8b34fdec7d1aaa5",
+          "prompt": "алина морская",
+          "expected": "",
+          "accepted": "",
+          "nearest": "ирина морская",
+          "distance": 0.28063969574277364,
+          "margin": 0.2201581568945022,
+          "correct": true
+        },
+        {
+          "wav": "kk-negative-2.wav",
+          "sha256": "438849dca506c3e1954e415311184eefe31214004bb7faabe36b3946d19fae64",
+          "prompt": "данияр сказочный",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.4370940451820691,
+          "margin": 0.1405190527439118,
+          "correct": true
+        },
+        {
+          "wav": "kk-negative-3.wav",
+          "sha256": "56db600f2886b6aad452fa483c781d554298e61cdb2e0897a27cd508da1b934f",
+          "prompt": "марина морская",
+          "expected": "",
+          "accepted": "",
+          "nearest": "ирина морская",
+          "distance": 0.3044397499826219,
+          "margin": 0.1423448928528362,
+          "correct": true
+        },
+        {
+          "wav": "kk-negative-4.wav",
+          "sha256": "800ff74cc721fc92987a318c01f7e694e5a159c51ea95703b8c453d5c4e58f43",
+          "prompt": "наталья сказочная",
+          "expected": "",
+          "accepted": "алина сказочная",
+          "nearest": "алина сказочная",
+          "distance": 0.24261211272743013,
+          "margin": 0.3745827509297265,
+          "correct": false
+        },
+        {
+          "wav": "kk-negative-5.wav",
+          "sha256": "1b9c1c0f36f93d70cf00bc56f37a063bd24636ed4c0110548a9be163886fc519",
+          "prompt": "алина сказкина",
+          "expected": "",
+          "accepted": "",
+          "nearest": "алина сказочная",
+          "distance": 0.3791904531113089,
+          "margin": 0.21330182846278362,
+          "correct": true
+        }
+      ]
+    }
+  }
+}

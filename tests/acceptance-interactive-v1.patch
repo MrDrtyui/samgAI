@@ -1,0 +1,165 @@
+--- tests/interactive.py
++++ tests/interactive-v1.py
+@@ -152,13 +152,8 @@
+ 
+     def OutputStream(self, *, callback, finished_callback, **kwargs):
+         require(kwargs["samplerate"] == RATE, "PCM rate")
+-        context = self.speaking.copy() if self.speaking else None
+-        armed = (
+-            self.trigger is not None
+-            and context
+-            and context.get("planned_frames", 0) > 9 * BLOCK
+-            and self.trigger(context)
+-        )
++        context = self.speaking
++        armed = self.trigger is not None and context and self.trigger(context)
+         if armed:
+             self.trigger = None
+ 
+@@ -225,12 +220,6 @@
+ class TraceVoice(speech.Voice):
+     """Record the real worker calls without changing the inputs, outputs or cancellation."""
+ 
+-    def _play(self, samples, sr, cancel, listen=None, spoken=""):
+-        if self.device.speaking is not None:
+-            # CallbackStop on the final frame leaves no time for an interruption.
+-            self.device.speaking["planned_frames"] = round(len(samples) * RATE / sr)
+-        return super()._play(samples, sr, cancel, listen, spoken)
+-
+     def speak(self, s, rate, cancel, out=None, lang="ru", speaker=None):
+         if out is not None:
+             return super().speak(s, rate, cancel, out, lang, speaker)
+@@ -257,24 +246,16 @@
+             {"labels": sorted(labels), "label": label, "distance": float(score)}
+         )
+         return label, score
+-
+-    def _recover_stop(self, backup):
+-        label = super()._recover_stop(backup)
+-        self.detections[-1].update(
+-            path="echo-stop", lost=backup.lost, accepted=bool(label)
+-        )
+-        return label
+ 
+ 
+ class Trial:
+-    def __init__(self, case, lang, index, voice, router, out, recordings=None):
++    def __init__(self, case, lang, index, voice, router, out):
+         self.case, self.lang, self.id = case, lang, case["id"]
+         self.steps = case[lang]
+         self.events = []
+         self.issues = []
+         self.inputs = []
+         self.out = out
+-        self.recordings = recordings or {}
+         self.voice = voice
+         self.device = bus = Device(out, self.id)
+         d = session.Dialogue(index, demo=True, router=router)
+@@ -301,17 +282,7 @@
+                 continue
+             code = step.get("input_lang", step["voice"])
+             path = self.out / f"{self.id}-in-{i + 1}.wav"
+-            reused = a.reuse_recording(
+-                self.recordings.get(path.name),
+-                path,
+-                text,
+-                self.voice.tts_engine(code),
+-                0,
+-            )
+-            if not reused:
+-                self.voice.speak(
+-                    text, 0, threading.Event(), out=path, lang=code, speaker=0
+-                )
++            self.voice.speak(text, 0, threading.Event(), out=path, lang=code, speaker=0)
+             speech.check_audio(path)
+             self.pcm[i] = speech.load_wav(path)
+             self.inputs.append(
+@@ -322,7 +293,6 @@
+                     "input": text,
+                     "tts": self.voice.tts_engine(code),
+                     "speaker": 0,
+-                    "reused": reused,
+                 }
+             )
+ 
+@@ -457,11 +427,7 @@
+                 bus.release.set()
+             require(bus.echo_sent and bus.command_sent, "interrupted by own playback")
+             stop_words = {"стоп", "тоқта", "тоқтаңыз", "пауза", "кідіріс", "остановись"}
+-            recognized = {
+-                a.compact(r["label"])
+-                for r in self.voice.detections
+-                if r.get("accepted", True)
+-            }
++            recognized = {a.compact(r["label"]) for r in self.voice.detections}
+             recognized.update(a.compact(r["text"]) for r in self.voice.heard)
+             require(stop_words & recognized, "stop command not recognized")
+         elif self.id == "S077":
+@@ -633,7 +599,6 @@
+     p.add_argument("--only")
+     p.add_argument("--lang", choices=("ru", "kk"))
+     p.add_argument("--resume", action="store_true")
+-    p.add_argument("--reuse-inputs", type=Path)
+     args = p.parse_args()
+     digest, cases = a.load_cases()
+     selected = {case["id"]: case for case in cases if case["layer"] == "interactive"}
+@@ -651,8 +616,6 @@
+     )
+     files["tests/interactive.py"] = a.hash_file(Path(__file__))
+     files["voice_activation.py"] = a.hash_file(a.ROOT / "voice_activation.py")
+-    if (a.ROOT / "voice_echo.py").is_file():
+-        files["voice_echo.py"] = a.hash_file(a.ROOT / "voice_echo.py")
+     files["models/activation/templates.npz"] = a.hash_file(
+         a.ROOT / "models/activation/templates.npz"
+     )
+@@ -666,39 +629,6 @@
+         "subset": subset,
+         "langs": langs,
+     }
+-    recordings = {lang: {} for lang in langs}
+-    if args.reuse_inputs:
+-        source = args.reuse_inputs
+-        require(source.resolve() != dest.resolve(), "Different input protocol required")
+-        old = json.loads(source.read_bytes())
+-        before = old["metadata"]
+-        require(
+-            before["sha256"] == digest
+-            and before["origin"] == "synthetic"
+-            and before["level"] == meta["level"],
+-            "Only controlled S079 inputs",
+-        )
+-        require(
+-            all(
+-                before["files"].get(k) == v
+-                for k, v in files.items()
+-                if k.startswith("models/tts-") or k == "pronunciation.json"
+-            ),
+-            "Changed TTS",
+-        )
+-        meta["fixture_protocol_sha256"] = a.hash_file(source)
+-        for lang in langs:
+-            for entry in old["results"].get(lang, []):
+-                for row in entry["inputs"]:
+-                    f = row["file"]
+-                    require(Path(f).name == f, "Invalid WAV name")
+-                    recordings[lang][f] = (
+-                        source.with_suffix(".audio") / lang / f,
+-                        row["input"],
+-                        row["tts"],
+-                        row["speaker"],
+-                        row["sha256"],
+-                    )
+     report = {"metadata": meta, "results": {l: [] for l in langs}, "summary": {}}
+     if dest.exists():
+         report = json.loads(dest.read_bytes())
+@@ -736,9 +666,7 @@
+                     continue
+                 with tempfile.TemporaryDirectory() as td:
+                     ix = a.fixture("demo", Path(td), enc, snapshots)
+-                    trial = Trial(
+-                        selected[key], l, ix, voice, router, out, recordings[l]
+-                    )
++                    trial = Trial(selected[key], l, ix, voice, router, out)
+                     sys.modules["sounddevice"] = trial.device
+                     result = trial.run()
+                     print(l, key, result["status"], result["errors"], flush=True)

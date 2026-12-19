@@ -1,0 +1,1091 @@
+{
+  "protocol_sha256": "1b81ac8415b957d6ca5964fb648716ee085ff4f504e75868d5149d7f58eaf90f",
+  "comparison_sha256": "b1cd91cc3b1a606757a9d5d451513e0b32accfdd5eb2e7053ecf3a3c2353b7d3",
+  "manifest_sha256": "bbdc1903ad3775146bdeb092da9741ff4cee2a2b82cb6911cd125923d02b0b2d",
+  "checker_sha256": "04b36c0de3f54ea80f42f2003232cd64fd46c11968847717666a13f5fea2530c",
+  "driver_sha256": "2e70c4f8dbb6d2c93bd08795ca50a57e568e92d6e7d04c3ef894da6d9516243b",
+  "results": {
+    "ru": {
+      "U701-1": {
+        "sha256": "06c430d3dea95436566df9eab8e1feba1fd714f6a020310f9513e1e3969ec7f9",
+        "input_engine": "giga-vosk/agreement",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "1",
+            "2"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "1",
+            "2"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 409.608,
+        "reverse_text": "В каком голове? Один, лазуз, к два отментаск. Назовите город или его порядковой номер в списке."
+      },
+      "U701-2": {
+        "sha256": "0ffdb4108703a006b1698995b0b048ca22ce44086d46944528aebdfcaec321fc",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 403.566,
+        "reverse_text": "Не удалось разобрать речь. Выворите после сигнала в тихом месте. Постойите, нажав пробед."
+      },
+      "U701-3": {
+        "sha256": "c9aa000d970bb2c0226cce2b66c2fa75d9517913ecc2887f1ebfe7d69f145519",
+        "input_engine": "giga-vosk/conflict",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 439.533,
+        "reverse_text": "Не удалось разобрать речь. Выварите после сигналов в тихом месте. Постоярите, нажат пробер."
+      },
+      "U702-1": {
+        "sha256": "e541c08112f6103461cabb4b6eb9509025ca081be2d4ff98066b8ed4924582e6",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 319.65,
+        "reverse_text": "Повторите весь вопрос и утешните, что означает номер или нажмите в 10-лого до вопроса."
+      },
+      "U703-1": {
+        "sha256": "951a5868562c919b382fbdc5575cfe4406431156847bf61ed41f36f0cfa0a93f",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 282.217,
+        "reverse_text": "повторите весь вопрос и уточните, что означает номер или нажмите и в 10 для вода вопроса."
+      },
+      "U703-2": {
+        "sha256": "cdfa87d49aac92ea65bd9a3c899be7636b25e98a04ef587f720d07d472e989e8",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 286.896,
+        "reverse_text": "Не удалось разобрать речь. Выворите после сигналов тихом месте. Постойите, нажат пробел."
+      },
+      "U704-1": {
+        "sha256": "1f6aeefc005f195006805ecc402c83175324a5c77fadf7ffd3943e056e7390ac",
+        "input_engine": "giga-vosk/conflict",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 292.191,
+        "reverse_text": "Повторите вейслопрос и уточните, что означает номер или нажмите f/10 для вода вопроса."
+      },
+      "U705-1": {
+        "sha256": "cdd321266dd9d105ec35c5c76452d4cedf00052dfc6008b502025489c6ace419",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 275.983,
+        "reverse_text": "Повторите весь вопрос и уточните, что означает номер или нажмите f10 для вода вопроса."
+      },
+      "U705-2": {
+        "sha256": "bebccb2d31cf9eaf47f01d5c5b2c5ba5ac200615227df8376c0bd1c50a847a1b",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 275.192,
+        "reverse_text": "Я не нашел подтрустённого ответа в материалах участка. Обратитесь за труднику комиссии."
+      },
+      "U706-1": {
+        "sha256": "a1de322fb17a17bb9b1ea2a88601514477c6ca31b078c07e2c9f5fff9206f4ae",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 275.186,
+        "reverse_text": "Не удалось разобрать речь. Выварите после сигналов тихом месте. Посторите, нажапробь!"
+      },
+      "U706-2": {
+        "sha256": "0b50ac43e6995930f7da42f8f725e79a36be707484e627045a6d455502e8630f",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "voice_language",
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 440.825,
+        "reverse_text": "Я не нашел подтверждённого ответа в материалах участка. Обратитесь за труднику комиссии."
+      },
+      "U706-3": {
+        "sha256": "06d57fbb05e57a01717ac9f708aeb78c3cd4602cab0c3483e6435a5fba775cb9",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "voice_language",
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 472.562,
+        "reverse_text": "Повторите висло просто и уточнитесь, что означает номер или нажмите в 10-лебводов вопроса."
+      },
+      "U707-1": {
+        "sha256": "35642ea0c9935f0e50e657cf7c05e5c7e9a5af76e556c8b1f153bff6ebf358ad",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 402.541,
+        "reverse_text": "Не удалось разобрать речь. Выворите после сигналов тихом месте. Востоите нажав пробер."
+      },
+      "U707-2": {
+        "sha256": "e5c3b63c008de62442291296a6ea9ea8d85283f030daa3ecba356d3946eaacb2",
+        "input_engine": "giga-vosk/conflict",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 429.324,
+        "reverse_text": "Не удалось разобрать речь. Выварите после сигналов тихом месте. Постойите, нажат пробед."
+      },
+      "U708-1": {
+        "sha256": "b0869c7cc95c5260d3bd06b01ecb7f9b891db142b10be18ac44156a42bdb010a",
+        "input_engine": "giga-vosk/conflict",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 454.889,
+        "reverse_text": "Не удалось разобрать речь. Говорите после сигнала в тихом месте. Постоините, нажав пробер."
+      },
+      "U709-1": {
+        "sha256": "81c40b041b5cdccac16051cd78538d2e0fe82cf66f1794fd16096e5f7f4a81dd",
+        "input_engine": "giga-vosk/conflict",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 528.67,
+        "reverse_text": "Не удалось разобрать речь. Выварите после сигналов тихом месте. Постоя речь на жап пробьер."
+      },
+      "U710-1": {
+        "sha256": "a05ab8d5a0e60ffa005d0bf3d03ce9b23f5145616bf22851510bc019670ed64c",
+        "input_engine": "giga-vosk/ctc",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 268.664,
+        "reverse_text": "Я не нашел подтвождённого ответа в материалах участка. Обратитесь за труднику комиссии."
+      },
+      "U711-1": {
+        "sha256": "c21a08ec99b36f967401756d3d5e53b9866dd1db1eb48146b2fed2fce5710608",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 252.465,
+        "reverse_text": "Повторите весь вопрос и утешните, что означает номер или нажмите fd/v."
+      },
+      "U711-2": {
+        "sha256": "7b4ec7aeb29bf2ba7dc57a9232873b9635526b077142b0473891b53d6e4815d1",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 213.567,
+        "reverse_text": "Назовите нам остатии!"
+      },
+      "U712-1": {
+        "sha256": "b0257c092c13cf93ba8d8f5eb07509540f0299c36a113eea3731f530cd4de818",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 237.578,
+        "reverse_text": "повторите весь вопрос и утешните что означает номер или нажмите fd/v"
+      },
+      "U713-1": {
+        "sha256": "429f89efdfce3bb664454c757696928499af7bfff9eb166745a9790d3b5cf0f2",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 248.294,
+        "reverse_text": "Повторите весь вопрос и утешните, что означает номер или нажмите \"Эвдесядь для водного вопроса\"."
+      },
+      "U714-1": {
+        "sha256": "d56ff209e64b6480ea6e5a06d05fb1c3062738ec118b21f763a1ee227fcfad3b",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 219.113,
+        "reverse_text": "На ужники выдается трудник учебного зава."
+      },
+      "U714-2": {
+        "sha256": "1ecabac44bc5750e8676a212f27cbc512a452bafcadc756629bd14007441759b",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "number",
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [
+            "2026-01-01",
+            "1",
+            "2026-01-01",
+            "2",
+            "2-1",
+            "1",
+            "16"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "1",
+            "2",
+            "226",
+            "1",
+            "1",
+            "2",
+            "226",
+            "2",
+            "2",
+            "1",
+            "1",
+            "16"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 327.799,
+        "reverse_text": "В учебной ответы - в видакции 1 и 2,226 года ответ 1. В учебной опаметка - в видакции 1 и 2,226 года - ловод 2. В учебной взял статья 2,1, у 1,16."
+      },
+      "U715-1": {
+        "sha256": "de57c417b4a894244de6e8578faf03d321272ef8d22f3a7ce5b0e31067de1a61",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 236.769,
+        "reverse_text": "В чем в наекскую все начинается в усилие не стойки?"
+      },
+      "U716-1": {
+        "sha256": "fc9839ad6e96de7c33faa7d8158f17d0d2fdd2d7c55bc7d59a42eac549c1e207",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "3",
+            "1",
+            "2"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "1"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 374.422,
+        "reverse_text": "Кстати, я тие. Макет 1. Токтильный макет с Дания расположен справа отход до кроме времени уборки. Завтра. Во время уборки макет хранится в шкапку."
+      }
+    },
+    "kk": {
+      "U701-1": {
+        "sha256": "17470d1b8fd8f707d3d82f23c02ee3c1ad1236927059832ba484237325966bc4",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 295.454,
+        "reverse_text": "Срахтатолқ кайталап, неымерденнене бельдеретненайтеніз, не месе срахтат ерушен, еф онпернесен басыніз."
+      },
+      "U701-2": {
+        "sha256": "288abe707eb7f1ab551d33e4a106c7e22caa81c63f292c4ca29fe9d2a256f1b1",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 302.509,
+        "reverse_text": "Срахтат уолқайталап, нюмерден не бельдеретнайтен сними си, срахтат әрюшен, и еф онкернес баснас."
+      },
+      "U701-3": {
+        "sha256": "bff0af4216b80b61cbad7b980fb555583219c739c4a4bf437150bdb60251ad7e",
+        "input_engine": "giga-vosk/conflict",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1987.037,
+        "reverse_text": "Сыст сүнапсіз, босуң керни и сын басып белыыыден киім кайталаніз."
+      },
+      "U702-1": {
+        "sha256": "3655767dffcaf3017ad17bde915334481f7505b9b8bb175346947561eaf0f688",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 353.365,
+        "reverse_text": "Срахты толокайталап, нәмерденііне білдеретнайтенас не месе, срахты ті ерюшен еф, он керне сенбасынас."
+      },
+      "U703-1": {
+        "sha256": "38388a09720ffe49512d7ad241543c6129e36ab8657701faa32efe056c85c613",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 603.237,
+        "reverse_text": "Срахтатолы кайталаб, нымірден неен абельдерет найтен а снимеси, срахтат ерушен еф онгернесен басанес."
+      },
+      "U703-2": {
+        "sha256": "e05402fd1f8b071f3dcd39f1104484c71f807dc0e8d4bdcef690df7bb048d8ca",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 2756.532,
+        "reverse_text": "Сыстры көрне сүмасып белғыден кейн кайталанс."
+      },
+      "U704-1": {
+        "sha256": "6de739e13157e9d0874fb1180b3e58e28bb4fed2f7e107b2f439b5bf7690d84b",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "number",
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 325.229,
+        "reverse_text": "Срахтатолқ кайталап, нымірденнене бельдеретнен айтенас, не мисе, Срахтат ерушен еев у҄нперни сімбасенз."
+      },
+      "U705-1": {
+        "sha256": "f7a530c0acefe91a0527461c371235218d16e843f4fc23b600577bafc4852016",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 306.169,
+        "reverse_text": "Срахтат үлқ қайталап не мірден не бельдретнайтен айтенас не мисе, срахтат ерюшен еф он пирнесен баснас."
+      },
+      "U705-2": {
+        "sha256": "b56f5537daa0a7213e93d08caf83b3487184b2f605576633033faf108441a536",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 2035.669,
+        "reverse_text": "Сыстр үксіз, бос орын перни сүмбасып, белге денкийн қайталанс."
+      },
+      "U706-1": {
+        "sha256": "8178cbfad9b45dd79f934865ab885ab631817f2a0598176d3b573c7229258b65",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 4558.866,
+        "reverse_text": "Суэст сүнөпсіз, бус орын керне сүмбасып белегыден кейын кайталанз."
+      },
+      "U706-2": {
+        "sha256": "c0a189546130ddb0cc0dff9983853ae410eb058a65f6431cf38f2610a7b87cfe",
+        "input_engine": "giga-vosk/vosk",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 259.653,
+        "reverse_text": "Русский язык. Задайте вопрос после сигнал."
+      },
+      "U706-3": {
+        "sha256": "693e847d9421495fd0e492c9d3437c5328501131eaf7813598920caaf3696aff",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 370.182,
+        "reverse_text": "повторите весь вопрос и уточнитесь, что означает номер или нажмите в 10 для вода вопроса"
+      },
+      "U707-1": {
+        "sha256": "0e75c7543a3f19bd606ac90722378fbaa77572849153f023ee99ff9e852ec51b",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 4594.541,
+        "reverse_text": "Сынқсас, бошуқ үрн керни сүмасып, белүгеренгин үм қайталан қсас."
+      },
+      "U707-2": {
+        "sha256": "303cf3a2ee4603b8318a6a215662899ea9d636828e1429d77f6c9eb1391fead6",
+        "input_engine": "giga-vosk/agreement",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 802.635,
+        "reverse_text": "Расталған жо от таву мада, каймі сехы жмет керне жигыніныніст."
+      },
+      "U708-1": {
+        "sha256": "0d425a3cdf4c39d38f6c49aeb6fcf2401bf33c3f0a4948f5319d487bb87aa286",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "number",
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 337.711,
+        "reverse_text": "Срахтотол кайталап, мәмрден не бельдеретны найтенас не мисе, срахтат ерюңшен еф, онбернесен басенас."
+      },
+      "U709-1": {
+        "sha256": "ccbe558ad4749cc50a132957017128eec53badf18d2598ec6fd8a1b9d5797543",
+        "input_engine": "giga-vosk/conflict",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1505.935,
+        "reverse_text": "Сыст үксыс, босорн керни смасып белүдинкиін кайталаныс."
+      },
+      "U710-1": {
+        "sha256": "a71ac20966c39d69858cce6c649d3103ec0015c5628227d4d238a3de21f49115",
+        "input_engine": "giga-vosk/ctc",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 2019.95,
+        "reverse_text": "Рассталғық аңтавлмады. Камесеқ адмит керне жүнану с."
+      },
+      "U711-1": {
+        "sha256": "25cb7ef53820134ad32d9008f04589b99095659666a4f250e7486a740a5e89b6",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 601.309,
+        "reverse_text": "Срахты толқ кайталап, мәмірденнине бельдретнен айтенас не мисе срахты тей рушен, еф унтернесен баснас."
+      },
+      "U711-2": {
+        "sha256": "508d613a1034d79a0c36f7fe61a9651b8eee9803b60aa13237629773c7f6e4e6",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1332.375,
+        "reverse_text": "Рассталған жоаптабл Мада, каймис сега смейт керни жугыныміз."
+      },
+      "U712-1": {
+        "sha256": "efaacc480ba7160088f40e458b9dd2e4187d6494169ddd2d7ee95622b01566c5",
+        "input_engine": "giga-vosk/agreement",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 782.31,
+        "reverse_text": "Тандауда раздомым куболмады, срагм сда днахтландз."
+      },
+      "U713-1": {
+        "sha256": "e96628276a2e84969fbaf720da04481b89e8616d34bf28d06741a40a609feb62",
+        "input_engine": "giga-vosk/conflict",
+        "status": "FAIL",
+        "errors": [
+          "fact",
+          "number"
+        ],
+        "expected_entities": {
+          "number": [
+            "10"
+          ],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 527.472,
+        "reverse_text": "Срахта тулқ кайталат, мюмерден ненеблдретнен өтеннас не мисе, срахта тей ружен, еф онбернесен басынас."
+      },
+      "U714-1": {
+        "sha256": "c437a78798e479eed7a78ca396d966730c2ca2cb4a7deb52e7d91816b6bab6f1",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1306.645,
+        "reverse_text": "Рассталған жооб табу лмада, камесе къзмет керне жүгнену с."
+      },
+      "U714-2": {
+        "sha256": "c8c03c42cc916347b153724934071dc80b637b9add35cc63c783909da5595599",
+        "input_engine": "giga-vosk/ctc",
+        "status": "BLOCKED",
+        "errors": [
+          "unverified_words"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 487.303,
+        "reverse_text": "Расталған жавот табл мада, ками сеха змеет керни жүнанынын."
+      },
+      "U715-1": {
+        "sha256": "fe7c77304f58ee0ae6d75224908bf9969deaf4791fd2074a08da649b23dc730c",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 437.808,
+        "reverse_text": "Оху в ехскурсия са куыптрыыдн жанна масталада."
+      },
+      "U716-1": {
+        "sha256": "e0b4427a70dc7a4a65560143ada8854fc1f1d97b74105fe0de54400ae082b107",
+        "input_engine": "giga-vosk/ctc",
+        "status": "FAIL",
+        "errors": [
+          "fact"
+        ],
+        "expected_entities": {
+          "number": [],
+          "surname": []
+        },
+        "actual_entities": {
+          "number": [],
+          "surname": []
+        },
+        "reverse_engine": "whisper.cpp",
+        "reverse_ms": 1070.281,
+        "reverse_text": "Тандау дару стомын кумбол мады, срагын сданах плаңыз."
+      }
+    }
+  },
+  "complete": true,
+  "file_hashes_verified": true,
+  "summary": {
+    "ru": {
+      "PASS": 0,
+      "FAIL": 19,
+      "BLOCKED": 6,
+      "NOT_RUN": 0,
+      "independent_transcriptions": 25,
+      "errors": {
+        "fact": 17,
+        "unverified_words": 8,
+        "voice_language": 2,
+        "number": 5
+      }
+    },
+    "kk": {
+      "PASS": 0,
+      "FAIL": 19,
+      "BLOCKED": 6,
+      "NOT_RUN": 0,
+      "independent_transcriptions": 25,
+      "errors": {
+        "fact": 17,
+        "number": 7,
+        "unverified_words": 8
+      }
+    }
+  }
+}

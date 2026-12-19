@@ -1,0 +1,39 @@
+--- tests/interactive.py
++++ tests/interactive-barge-v1.py
+@@ -258,14 +258,7 @@
+         )
+         return label, score
+ 
+-    def _recover_stop(self, backup):
+-        label = super()._recover_stop(backup)
+-        self.detections[-1].update(
+-            path="echo-stop", lost=backup.lost, accepted=bool(label)
+-        )
+-        return label
+ 
+-
+ class Trial:
+     def __init__(self, case, lang, index, voice, router, out, recordings=None):
+         self.case, self.lang, self.id = case, lang, case["id"]
+@@ -457,11 +450,7 @@
+                 bus.release.set()
+             require(bus.echo_sent and bus.command_sent, "interrupted by own playback")
+             stop_words = {"стоп", "тоқта", "тоқтаңыз", "пауза", "кідіріс", "остановись"}
+-            recognized = {
+-                a.compact(r["label"])
+-                for r in self.voice.detections
+-                if r.get("accepted", True)
+-            }
++            recognized = {a.compact(r["label"]) for r in self.voice.detections}
+             recognized.update(a.compact(r["text"]) for r in self.voice.heard)
+             require(stop_words & recognized, "stop command not recognized")
+         elif self.id == "S077":
+@@ -651,8 +640,6 @@
+     )
+     files["tests/interactive.py"] = a.hash_file(Path(__file__))
+     files["voice_activation.py"] = a.hash_file(a.ROOT / "voice_activation.py")
+-    if (a.ROOT / "voice_echo.py").is_file():
+-        files["voice_echo.py"] = a.hash_file(a.ROOT / "voice_echo.py")
+     files["models/activation/templates.npz"] = a.hash_file(
+         a.ROOT / "models/activation/templates.npz"
+     )

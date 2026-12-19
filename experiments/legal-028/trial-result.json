@@ -1,0 +1,1795 @@
+{
+  "variant": "experimental list segmentation on 0.2.7",
+  "pending_staff_review": true,
+  "authoritative_approval": false,
+  "temporary_index": true,
+  "employee_events": [
+    "import",
+    "import",
+    "check"
+  ],
+  "gui": false,
+  "voice": false,
+  "models": false,
+  "deployed": false,
+  "network": false,
+  "script_sha256": "ec8d3a51de904a4cc7e9dfe4d3439d57921f530feec99e8732cd1ec7787e5826",
+  "control_sha256": {
+    "app.py": "3619f30f66b1a455b310b091073fb4120f22a1de9f9a4ffb4ceab3bef504965a",
+    "engine.py": "ccd6debeeb73dedeb7479896dc19370a015517512b89124c13ed1d61cb274c09",
+    "session.py": "e8dc03187dea660a2d4bb0acecd94c941b8499567da935d2c0beb0531d4ba539",
+    "materials.py": "6843c582c4423b910bba6642e9141a7f61c022a0eab71620502c0bd3cf1745a4",
+    "legal_subpoints_check.py": "b1c9b90082779af6088aed233c2479dcb0dc9eaf413943e54021a0842ece124f",
+    "ru.py": "7411ccd2cb9abb47e968964ddeeb9f04648ecd542d45c8d055a2c661469d624a",
+    "legal_replay.py": "12f3f14fefaf6cd72991655eca7f21947fa185582aef5831f68a477e585b606b"
+  },
+  "trial_sha256": {
+    "engine.py": "31b5ff29dcc6417fe02355e1048e5aebee680dc006e69ee75ea84c1c9940f36e",
+    "session.py": "650c593ec03485a7e6a6cd2056e396ac10ebfecd52d86f78409ebf9671a935e1",
+    "reading.py": "c62cba98416e1ae84195d4671d9b52c784bee29be74c9f35bdee8fbb9e3b8947",
+    "verify_scope.py": "e9895c9c1795f4baff26db490befc61cf62058cb43029446dec6d49829ccd97d"
+  },
+  "pypdf": "6.21.3",
+  "python": "3.12.16",
+  "pending_sha256": "990be098e693b99df035e6e175a342a1eb3fd1be45ae7a54b18f7d9b7414b0e8",
+  "manifest_sha256": "4c32fd2cb31bb97a6afbe5bd0081564f04da2f1e3f1e779d5b6443261c6aeb08",
+  "plan": {
+    "proposal_sha256": "a8139968b23f8bdb74a335f0e872f75476a6afd1ec17ac394ba90877ce3791b9",
+    "review": "pending_staff_review",
+    "attached_to_in_memory_index_only": true,
+    "rejected_modified_inputs": 17,
+    "prototype_sha256": "c62cba98416e1ae84195d4671d9b52c784bee29be74c9f35bdee8fbb9e3b8947",
+    "checker_sha256": "e9895c9c1795f4baff26db490befc61cf62058cb43029446dec6d49829ccd97d"
+  },
+  "languages": {
+    "ru": {
+      "pdf_sha256": "8485b5f2c3900a5b10a5f2bdae38410c51b97ec2affe72b403977845df93b35a",
+      "url": "https://old.adilet.zan.kz/files/pdf/104/z950002464_.12-07-2026.rus.pdf",
+      "pdf_name": "z950002464_.12-07-2026.rus.pdf",
+      "edition": "2026-07-12",
+      "handler_matches_pending": true,
+      "pdf_examples": {
+        "42.1.3": {
+          "pdf_pages": [
+            52
+          ],
+          "import_lines": [
+            621,
+            624
+          ],
+          "check": "verbatim_in_order"
+        },
+        "12..2-1": {
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "import_lines": [
+            90,
+            93
+          ],
+          "check": "verbatim_in_order"
+        },
+        "19.6.1": {
+          "pdf_pages": [
+            18
+          ],
+          "import_lines": [
+            232,
+            235
+          ],
+          "check": "verbatim_in_order"
+        },
+        "65.2.3": {
+          "pdf_pages": [
+            76
+          ],
+          "import_lines": [
+            944,
+            945,
+            946
+          ],
+          "check": "exclusion_after_2"
+        }
+      },
+      "pdf_quote": {
+        "pages": [
+          130,
+          131
+        ],
+        "year": 2025,
+        "quoted_article": "113-1",
+        "verified": [
+          "date_boundary",
+          "exact_opening",
+          "point_2_prefix",
+          "closing_quote"
+        ]
+      },
+      "list_anchors": {
+        "19": {
+          "pages": [
+            18,
+            18
+          ],
+          "lead_lines": [
+            231,
+            234
+          ],
+          "heading_lines": [
+            232,
+            233,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241
+          ],
+          "plain_check": {
+            "231": "plain_verbatim",
+            "232": "plain_verbatim",
+            "233": "plain_verbatim",
+            "234": "plain_verbatim",
+            "235": "plain_verbatim",
+            "236": "plain_verbatim",
+            "237": "plain_verbatim",
+            "238": "plain_verbatim",
+            "239": "plain_verbatim",
+            "240": "plain_verbatim",
+            "241": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241
+          ]
+        },
+        "20-1": {
+          "pages": [
+            22,
+            24
+          ],
+          "lead_lines": [
+            289,
+            290,
+            291,
+            295
+          ],
+          "heading_lines": [
+            292,
+            293,
+            296,
+            297,
+            298
+          ],
+          "plain_check": {
+            "289": "plain_verbatim",
+            "290": "plain_verbatim",
+            "291": "plain_verbatim",
+            "292": "plain_verbatim",
+            "293": "plain_verbatim",
+            "295": "plain_verbatim",
+            "296": "plain_verbatim",
+            "297": "plain_verbatim",
+            "298": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299
+          ]
+        },
+        "104": {
+          "pages": [
+            95,
+            97
+          ],
+          "lead_lines": [
+            1186,
+            1192
+          ],
+          "heading_lines": [
+            1187,
+            1188,
+            1189,
+            1190,
+            1191,
+            1193,
+            1194,
+            1195,
+            1196
+          ],
+          "plain_check": {
+            "1186": "plain_verbatim",
+            "1187": "plain_verbatim",
+            "1188": "plain_verbatim",
+            "1189": "plain_verbatim",
+            "1190": "plain_verbatim",
+            "1191": "plain_verbatim",
+            "1192": "plain_verbatim",
+            "1193": "plain_verbatim",
+            "1194": "plain_verbatim",
+            "1195": "plain_verbatim",
+            "1196": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            1186,
+            1187,
+            1188,
+            1189,
+            1190,
+            1191,
+            1192,
+            1193,
+            1194,
+            1195,
+            1196,
+            1197
+          ]
+        },
+        "133": {
+          "pages": [
+            125,
+            131
+          ],
+          "lead_lines": [
+            1597,
+            1603,
+            1664,
+            1665
+          ],
+          "heading_lines": [
+            1598,
+            1599,
+            1604,
+            1613,
+            1624,
+            1638,
+            1653,
+            1666,
+            1667,
+            1668
+          ],
+          "plain_check": {
+            "1597": "plain_verbatim",
+            "1598": "plain_verbatim",
+            "1599": "plain_verbatim",
+            "1603": "plain_verbatim",
+            "1604": "plain_colon_moved_before_link",
+            "1613": "plain_colon_moved_before_link",
+            "1624": "plain_colon_moved_before_link",
+            "1638": "plain_colon_moved_before_link",
+            "1653": "plain_colon_moved_before_link",
+            "1664": "plain_link_order_changed",
+            "1665": "plain_verbatim",
+            "1666": "plain_verbatim",
+            "1667": "plain_verbatim",
+            "1668": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            1597,
+            1598,
+            1599,
+            1603,
+            1604,
+            1605,
+            1606,
+            1607,
+            1608,
+            1609,
+            1610,
+            1611,
+            1612,
+            1613,
+            1614,
+            1615,
+            1616,
+            1617,
+            1618,
+            1619,
+            1620,
+            1621,
+            1622,
+            1623,
+            1624,
+            1625,
+            1626,
+            1627,
+            1628,
+            1629,
+            1630,
+            1631,
+            1632,
+            1633,
+            1634,
+            1635,
+            1636,
+            1637,
+            1638,
+            1639,
+            1640,
+            1641,
+            1642,
+            1643,
+            1644,
+            1645,
+            1646,
+            1647,
+            1648,
+            1649,
+            1650,
+            1651,
+            1652,
+            1653,
+            1654,
+            1655,
+            1656,
+            1657,
+            1658,
+            1659,
+            1660,
+            1661,
+            1662,
+            1663,
+            1664,
+            1665,
+            1666,
+            1667,
+            1668,
+            1669
+          ]
+        }
+      },
+      "all_chapter_headings": 18,
+      "chapters_with_live_articles": 17,
+      "excluded_chapter_11_line": 965,
+      "missing_69_to_84_unexpected": [],
+      "imported_rows": 1646,
+      "excluded_note_rows": 239,
+      "retained_headers": 157,
+      "full_article_exact": 136,
+      "bad_articles": [],
+      "points_exact_except_quoted_133_2": 498,
+      "bad_points": [],
+      "hyphenated_article_count": 35,
+      "hyphenated_point_count": 31,
+      "excluded_chapter_and_notes_omitted": true,
+      "quote_133_2": {
+        "date_condition_line": 1664,
+        "opening_quote_line": 1665,
+        "point_inside_quote_line": 1670,
+        "request": "статья 133 пункт 2",
+        "isolated_refused": true,
+        "isolated_source": "",
+        "full_contains_context": true,
+        "full_row_source": "Әділет · Z950002464_, редакция 2026-07-12, Глава 15. Заключительные и переходные положения, статья 133, строка 1670",
+        "row_false_point": false
+      },
+      "counts": {
+        "original_exact": 347,
+        "clarified": 11,
+        "new_unique": 9
+      },
+      "distinct_references": 367,
+      "numbered_occurrences": 380,
+      "new_occurrence_checks": 33,
+      "switch_before_choice": 11,
+      "F2_F6_switch_F7_F6_roundtrips": 33,
+      "segment_citations_checked": 145,
+      "invalid_choices_refused": 33,
+      "stale_partner_refused": 4,
+      "exclusions": 81,
+      "bad_exclusions": [],
+      "trial_results": {
+        "19.6.1": [
+          {
+            "position": 1,
+            "target_line": 232,
+            "lines": [
+              231,
+              232
+            ],
+            "suffix_line": null,
+            "key": "19.6.1.body.1",
+            "text_sha256": "ec97a8037588e209ae03856f7c398d76d968452791381712f6492dadd3e9dc68",
+            "citation_sha256": "52abe385f42aced875a6bf9373a57f157b4484ff8bc358ebcca1e2d5e1cd6aca"
+          },
+          {
+            "position": 2,
+            "target_line": 235,
+            "lines": [
+              234,
+              235
+            ],
+            "suffix_line": null,
+            "key": "19.6.1.body.2",
+            "text_sha256": "0f0ad0e752cb94587154dba9ae20d5528425cc823cad1af0cc93e44041afd202",
+            "citation_sha256": "d42ef59b0a13574b9825b518c94bab86e41f8edd1d45126e49b286c1d2ed5e43"
+          }
+        ],
+        "19.6.2": [
+          {
+            "position": 1,
+            "target_line": 233,
+            "lines": [
+              231,
+              233
+            ],
+            "suffix_line": null,
+            "key": "19.6.2.body.1",
+            "text_sha256": "7e90a57dfa8ac29c6fc588b7344ade68bf68b3059174e90e30d195ec6efc39bc",
+            "citation_sha256": "04e2106aa40ff2b7eb9a2f549590544bfbba754be109ae8cf75cfd603827e5c5"
+          },
+          {
+            "position": 2,
+            "target_line": 236,
+            "lines": [
+              234,
+              236
+            ],
+            "suffix_line": null,
+            "key": "19.6.2.body.3",
+            "text_sha256": "bfbca5e876c9cf3cd2a6e167683cb8ceb98a630791ead063fed88e6b73f003e5",
+            "citation_sha256": "0299a6391293aef790eec750f22a9d0a612cea3c27be7344755cbba6b3d63a47"
+          }
+        ],
+        "19.6.3": [
+          {
+            "position": 1,
+            "target_line": 237,
+            "lines": [
+              234,
+              237
+            ],
+            "suffix_line": null,
+            "key": "19.6.3.body.1",
+            "text_sha256": "375271ca292f74f32a1111a684703deccdb3aada8b75dc911c5f37bd6d8e99c7",
+            "citation_sha256": "d2efba9943638ffd037a4be6d37689c04fa2b9f3e22005d2c2799f43e36c2dfa"
+          }
+        ],
+        "19.6.4": [
+          {
+            "position": 1,
+            "target_line": 238,
+            "lines": [
+              234,
+              238
+            ],
+            "suffix_line": null,
+            "key": "19.6.4.body.1",
+            "text_sha256": "fb84d606cf5c598e69c7aad91f30a64a3a25ee44a16250423410b78752f522ac",
+            "citation_sha256": "443d708e344087b9af3dd0b42b4a7df7a619a1cf26c852daa4a55fe2dfbb97d9"
+          }
+        ],
+        "19.6.5": [
+          {
+            "position": 1,
+            "target_line": 239,
+            "lines": [
+              234,
+              239
+            ],
+            "suffix_line": null,
+            "key": "19.6.5.body.1",
+            "text_sha256": "6efc6e84df420a7ccf608b6637f632b7ae99b56cdec00fde1ccd6a235c3f3137",
+            "citation_sha256": "6bb053db2817d5075c07540480674a39a14ab88ca99410e7eec08783d14e586f"
+          }
+        ],
+        "19.6.6": [
+          {
+            "position": 1,
+            "target_line": 240,
+            "lines": [
+              234,
+              240
+            ],
+            "suffix_line": null,
+            "key": "19.6.6.body.1",
+            "text_sha256": "28aa7f02df537caf6870ae664f08e61606eadaccf98e5c3f7d321249a7224b35",
+            "citation_sha256": "5aa6dbd4a86401fa064314dd766bd3640eb45f5a617ce36d0bc84963fc5dad54"
+          }
+        ],
+        "19.6.7": [
+          {
+            "position": 1,
+            "target_line": 241,
+            "lines": [
+              234,
+              241
+            ],
+            "suffix_line": null,
+            "key": "19.6.7.body.1",
+            "text_sha256": "e34149de3876516b56ef1cb677eaffeb6bdc6a41126cb719ef4591220437ae9a",
+            "citation_sha256": "a67f6440f77898fd77c9bbf4d5241d5ab01b2cdb55084fbea9dfd9e80c98fa6f"
+          }
+        ],
+        "20-1.1-1.1": [
+          {
+            "position": 1,
+            "target_line": 292,
+            "lines": [
+              289,
+              290,
+              291,
+              292,
+              294
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.1.body.1",
+            "text_sha256": "dfec4c757debd2e19099aa70266fb96de279b2cf29450c16f47055e3d4a8501f",
+            "citation_sha256": "29cb469ff99108f80e81cb498f1ac0cadc12f63c535696b617aded92a76a374a"
+          },
+          {
+            "position": 2,
+            "target_line": 296,
+            "lines": [
+              295,
+              296,
+              299
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.1.body.2",
+            "text_sha256": "7c1aea230eac254ed9015f732e8f61f6f8211a803970aff2f2ef193fd25d4d15",
+            "citation_sha256": "0c0f3b3346278bd2c882a6abdf81e9c601b4d27d5e96b50aa9deefb9b36281ce"
+          }
+        ],
+        "20-1.1-1.2": [
+          {
+            "position": 1,
+            "target_line": 293,
+            "lines": [
+              289,
+              290,
+              291,
+              293,
+              294
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.2.body.1",
+            "text_sha256": "61d91a6f857489f09d403fe865ed8caa99eb3fc4b59ddaa24234d304e0200e0d",
+            "citation_sha256": "0715591bcec3b7df56e9cd92d85b9ab0981f3adb567068fbdd76cd051772febc"
+          },
+          {
+            "position": 2,
+            "target_line": 297,
+            "lines": [
+              295,
+              297,
+              299
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.2.body.4",
+            "text_sha256": "2286aa6509a608425601af97dcd9981bd4fa766e008890cfb03f7b7b03c24bef",
+            "citation_sha256": "2978b808aa1f0549f7ae8ff3fd057197bf06a522731a3f1e6b408090ac06aeaa"
+          }
+        ],
+        "20-1.1-1.3": [
+          {
+            "position": 1,
+            "target_line": 298,
+            "lines": [
+              295,
+              298,
+              299
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.3.body.1",
+            "text_sha256": "055b7a7667219846fe805bc61ba4f655db99804bbb53b154875c2b4a01188016",
+            "citation_sha256": "5a62a707647ec727225c1f399300a7f3454b5e452db66190db9fb60ae1d7b178"
+          }
+        ],
+        "104.3-1.1": [
+          {
+            "position": 1,
+            "target_line": 1187,
+            "lines": [
+              1186,
+              1187,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.1.body.1",
+            "text_sha256": "234cd39d94cbe541d46baf6f12ccd5ef40579cd9fc88d8ab212e2a5d38ff4df4",
+            "citation_sha256": "178b278623357e2101d8e977ffc63028db7674e6b1a6d9cba47e544f76f2df0e"
+          },
+          {
+            "position": 2,
+            "target_line": 1193,
+            "lines": [
+              1192,
+              1193,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.1.body.2",
+            "text_sha256": "3baceb902ad56aa200089449b9098771d76545d974e5cdd5407f90a8ebb98502",
+            "citation_sha256": "0fa519d62cd3597c35b2d90c6b96e0069ceaa0f243dae833e56f1ec2f3899eef"
+          }
+        ],
+        "104.3-1.2": [
+          {
+            "position": 1,
+            "target_line": 1188,
+            "lines": [
+              1186,
+              1188,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.2.body.1",
+            "text_sha256": "0dbc9f1ee3346082f280f8f7454e19fd4c6ba1edeaf55a6165050db81081b6a3",
+            "citation_sha256": "a7dc65afbf632bd6b491bc69157654a27c8309e0d9bba2eb33852e6f33390f18"
+          },
+          {
+            "position": 2,
+            "target_line": 1194,
+            "lines": [
+              1192,
+              1194,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.2.body.2",
+            "text_sha256": "90fb423efdac2555b3c487a0735edfa2af1ca9b476109e179a92746d02982cdf",
+            "citation_sha256": "99fb1a5158e863daa65bf259d78535e0cf328cabb37dab00579b2d9364b0e421"
+          }
+        ],
+        "104.3-1.3": [
+          {
+            "position": 1,
+            "target_line": 1189,
+            "lines": [
+              1186,
+              1189,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.3.body.1",
+            "text_sha256": "7e11734673134509eb9c0aa78e9106496d08aba3b3e5a2a866f3025cd7addd5a",
+            "citation_sha256": "ced6eed014ffd08e84e03b55473916500b7bdcc2ba499fb25b90f85622813e9e"
+          },
+          {
+            "position": 2,
+            "target_line": 1195,
+            "lines": [
+              1192,
+              1195,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.3.body.2",
+            "text_sha256": "5154dbddbc79f2ca4fc20190321968a343c6f9cf02f788b5ba1b2c1de98efc82",
+            "citation_sha256": "1f3be46ee862e55158908f76053d6d50d5321889936ae3916166f0e2aa18121f"
+          }
+        ],
+        "104.3-1.4": [
+          {
+            "position": 1,
+            "target_line": 1190,
+            "lines": [
+              1186,
+              1190,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.4.body.1",
+            "text_sha256": "01e9b3ef58e6daef18d0a675fec11e73cbd8e05879c1cd48c31ab400fcf6c360",
+            "citation_sha256": "11d0cd23038e928a5ed6596a3f9950402600757f7cccc990cb8607de72834a7e"
+          },
+          {
+            "position": 2,
+            "target_line": 1196,
+            "lines": [
+              1192,
+              1196,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.4.body.2",
+            "text_sha256": "854870569bb6476263cca29895a051f2e796c49d134ae95726ea7db37c2e806b",
+            "citation_sha256": "eb9fa0f145edb8b53f85ea40d3e776af50cdb4bb2244ef599b21514cd3ba2747"
+          }
+        ],
+        "104.3-1.5": [
+          {
+            "position": 1,
+            "target_line": 1191,
+            "lines": [
+              1186,
+              1191,
+              1197
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.5.body.1",
+            "text_sha256": "45bc02ed5b68b549005a9f00bb323f0190b22c3a5b1d62f9bb8016bd91a7ccc8",
+            "citation_sha256": "f32fa77ec63b5e08f9b795b1831ff7236209643694c99dbb3b9d6bdda932c149"
+          }
+        ],
+        "133..1": [
+          {
+            "position": 1,
+            "target_line": 1598,
+            "lines": [
+              1597,
+              1598
+            ],
+            "suffix_line": null,
+            "key": "133..1.body.1",
+            "text_sha256": "bb927253d88ef323775abfc3e97a949551a610d8ed9f6970f6a7c1fa47fae078",
+            "citation_sha256": "fe7f2930ec355ab44fca094ca06fc56c6be5cbe3adbcaea22f9cf4a241d7e2f8"
+          },
+          {
+            "position": 2,
+            "target_line": 1604,
+            "lines": [
+              1603,
+              1604,
+              1605,
+              1606,
+              1607,
+              1608,
+              1609,
+              1610,
+              1611,
+              1612
+            ],
+            "suffix_line": null,
+            "key": "133..1.body.2",
+            "text_sha256": "e21270e25c25a43a7390ec9951d641feb0670eee14d3ebc7e8d3dd6e4c6c9e1a",
+            "citation_sha256": "7ce32cefdcff5e409b34130c58a822466de77cd4cf8a60a35675052a6e683dd5"
+          },
+          {
+            "position": 3,
+            "target_line": 1666,
+            "lines": [
+              1664,
+              1665,
+              1666,
+              1669
+            ],
+            "suffix_line": null,
+            "key": "133..1.body.11",
+            "text_sha256": "7a5addd74f436ec8c607c1c4252a4ca73ca2b2078504f741c26c6cc568195a70",
+            "citation_sha256": "d4df763bd0e5f4305a360536c16c1bedf150bc19b1eb15871bd37181855b85b8"
+          }
+        ],
+        "133..2": [
+          {
+            "position": 1,
+            "target_line": 1599,
+            "lines": [
+              1597,
+              1599
+            ],
+            "suffix_line": null,
+            "key": "133..2.body.1",
+            "text_sha256": "1f6b0bfb980e86f0c2585ebca6f746ca30f06b1548dd0ef89ca0903464b076eb",
+            "citation_sha256": "7ec0301850cc678f709d2d01e54f3b8928c68cf6a7a74c7aafd437f5dcde2d03"
+          },
+          {
+            "position": 2,
+            "target_line": 1613,
+            "lines": [
+              1603,
+              1613,
+              1614,
+              1615,
+              1616,
+              1617,
+              1618,
+              1619,
+              1620,
+              1621,
+              1622,
+              1623
+            ],
+            "suffix_line": null,
+            "key": "133..2.body.6",
+            "text_sha256": "ce3e70048a263e3e49b1ab573c0614511c15ad5150266cbd907116d574c97cf6",
+            "citation_sha256": "d45f0b62d2a2c804596373a93f14088d818bbcd048e79203d179eb89463b15f0"
+          },
+          {
+            "position": 3,
+            "target_line": 1667,
+            "lines": [
+              1664,
+              1665,
+              1667,
+              1669
+            ],
+            "suffix_line": null,
+            "key": "133..2.body.17",
+            "text_sha256": "17957549c051448f47a3f6ba0bd664467287527636b2a0a7ff12821e13344ccd",
+            "citation_sha256": "70fd6b9b4395932835f1492f73b4900fc430b1841c7977944acc4e32e6547449"
+          }
+        ],
+        "133..3": [
+          {
+            "position": 1,
+            "target_line": 1624,
+            "lines": [
+              1603,
+              1624,
+              1625,
+              1626,
+              1627,
+              1628,
+              1629,
+              1630,
+              1631,
+              1632,
+              1633,
+              1634,
+              1635,
+              1636,
+              1637
+            ],
+            "suffix_line": null,
+            "key": "133..3.body.1",
+            "text_sha256": "0230f7727fb4cb071a70ccf37c80970002987cba8ab6b357e78250410e67140e",
+            "citation_sha256": "2895991df9b2975e2a86509e658315b1d8ff90784d92da44a96785924aec255a"
+          },
+          {
+            "position": 2,
+            "target_line": 1668,
+            "lines": [
+              1664,
+              1665,
+              1668,
+              1669
+            ],
+            "suffix_line": null,
+            "key": "133..3.body.15",
+            "text_sha256": "ee6f151f5c9421701e748ee4c0d536d9e128004c3f3731d2b8189db9ad6b2249",
+            "citation_sha256": "d5fdfa8ec4890f6b7015514bc52c0fd97a659a392072b8b602cf3794de70db5f"
+          }
+        ],
+        "133..4": [
+          {
+            "position": 1,
+            "target_line": 1638,
+            "lines": [
+              1603,
+              1638,
+              1639,
+              1640,
+              1641,
+              1642,
+              1643,
+              1644,
+              1645,
+              1646,
+              1647,
+              1648,
+              1649,
+              1650,
+              1651,
+              1652
+            ],
+            "suffix_line": null,
+            "key": "133..4.body.1",
+            "text_sha256": "3540b40f19def4056bf1b22ae5f30789ff883a2c95b091557577c35e693a60b5",
+            "citation_sha256": "3c95db707052b54aee6b62610a4eb5ebc39f663f4aae1825ab745225c43ce083"
+          }
+        ],
+        "133..5": [
+          {
+            "position": 1,
+            "target_line": 1653,
+            "lines": [
+              1603,
+              1653,
+              1654,
+              1655,
+              1656,
+              1657,
+              1658,
+              1659,
+              1660,
+              1661,
+              1662,
+              1663
+            ],
+            "suffix_line": null,
+            "key": "133..5.body.1",
+            "text_sha256": "d0937eb8fcb22c384e8190bd59c548993337e45f51b055bff31f57ae7d38822e",
+            "citation_sha256": "ae00e894498a7df3b7615eeb2f15785bd880c0c17de005ed4ea7b5075b247083"
+          }
+        ]
+      }
+    },
+    "kk": {
+      "pdf_sha256": "9e06bea1454c41116b897f1ae1d59d6e2ea0ca736a824d45df36c2fa66a551ca",
+      "url": "https://old.adilet.zan.kz/files/pdf/904/z950002464_.12-07-2026.kaz.pdf",
+      "pdf_name": "z950002464_.12-07-2026.kaz.pdf",
+      "edition": "2026-07-12",
+      "handler_matches_pending": true,
+      "pdf_examples": {
+        "42.1.3": {
+          "pdf_pages": [
+            52,
+            53
+          ],
+          "import_lines": [
+            623,
+            626
+          ],
+          "check": "verbatim_in_order"
+        },
+        "12..2-1": {
+          "pdf_pages": [
+            9
+          ],
+          "import_lines": [
+            92,
+            95
+          ],
+          "check": "verbatim_in_order"
+        },
+        "19.6.1": {
+          "pdf_pages": [
+            19,
+            20
+          ],
+          "import_lines": [
+            234,
+            237
+          ],
+          "check": "verbatim_in_order"
+        },
+        "65.2.3": {
+          "pdf_pages": [
+            76
+          ],
+          "import_lines": [
+            946,
+            947
+          ],
+          "check": "point_3_after_2"
+        }
+      },
+      "pdf_quote": {
+        "pages": [
+          126,
+          127
+        ],
+        "year": 2025,
+        "quoted_article": "113-1",
+        "verified": [
+          "date_boundary",
+          "exact_opening",
+          "point_2_prefix",
+          "closing_quote"
+        ]
+      },
+      "list_anchors": {
+        "19": {
+          "pages": [
+            19,
+            20
+          ],
+          "lead_lines": [
+            233,
+            236
+          ],
+          "heading_lines": [
+            234,
+            235,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243
+          ],
+          "plain_check": {
+            "233": "plain_verbatim",
+            "234": "plain_verbatim",
+            "235": "plain_verbatim",
+            "236": "plain_verbatim",
+            "237": "plain_verbatim",
+            "238": "plain_verbatim",
+            "239": "plain_verbatim",
+            "240": "plain_verbatim",
+            "241": "plain_verbatim",
+            "242": "plain_verbatim",
+            "243": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243
+          ]
+        },
+        "20-1": {
+          "pages": [
+            24,
+            25
+          ],
+          "lead_lines": [
+            291,
+            292,
+            293,
+            297
+          ],
+          "heading_lines": [
+            294,
+            295,
+            298,
+            299,
+            300
+          ],
+          "plain_check": {
+            "291": "plain_verbatim",
+            "292": "plain_verbatim",
+            "293": "plain_verbatim",
+            "294": "plain_verbatim",
+            "295": "plain_verbatim",
+            "297": "plain_verbatim",
+            "298": "plain_verbatim",
+            "299": "plain_verbatim",
+            "300": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301
+          ]
+        },
+        "104": {
+          "pages": [
+            93,
+            95
+          ],
+          "lead_lines": [
+            1187,
+            1193
+          ],
+          "heading_lines": [
+            1188,
+            1189,
+            1190,
+            1191,
+            1192,
+            1194,
+            1195,
+            1196,
+            1197
+          ],
+          "plain_check": {
+            "1187": "plain_verbatim",
+            "1188": "plain_verbatim",
+            "1189": "plain_verbatim",
+            "1190": "plain_verbatim",
+            "1191": "plain_verbatim",
+            "1192": "plain_verbatim",
+            "1193": "plain_verbatim",
+            "1194": "plain_verbatim",
+            "1195": "plain_verbatim",
+            "1196": "plain_verbatim",
+            "1197": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            1187,
+            1188,
+            1189,
+            1190,
+            1191,
+            1192,
+            1193,
+            1194,
+            1195,
+            1196,
+            1197,
+            1198
+          ]
+        },
+        "133": {
+          "pages": [
+            121,
+            127
+          ],
+          "lead_lines": [
+            1596,
+            1602,
+            1663,
+            1664
+          ],
+          "heading_lines": [
+            1597,
+            1598,
+            1603,
+            1612,
+            1623,
+            1637,
+            1652,
+            1665,
+            1666,
+            1667
+          ],
+          "plain_check": {
+            "1596": "plain_verbatim",
+            "1597": "plain_verbatim",
+            "1598": "plain_verbatim",
+            "1602": "plain_verbatim",
+            "1603": "plain_verbatim",
+            "1612": "plain_colon_moved_before_link",
+            "1623": "plain_colon_moved_before_link",
+            "1637": "plain_verbatim",
+            "1652": "plain_colon_moved_before_link",
+            "1663": "plain_verbatim",
+            "1664": "plain_verbatim",
+            "1665": "plain_verbatim",
+            "1666": "plain_verbatim",
+            "1667": "plain_verbatim"
+          },
+          "all_selected_lines_layout_in_order": [
+            1596,
+            1597,
+            1598,
+            1602,
+            1603,
+            1604,
+            1605,
+            1606,
+            1607,
+            1608,
+            1609,
+            1610,
+            1611,
+            1612,
+            1613,
+            1614,
+            1615,
+            1616,
+            1617,
+            1618,
+            1619,
+            1620,
+            1621,
+            1622,
+            1623,
+            1624,
+            1625,
+            1626,
+            1627,
+            1628,
+            1629,
+            1630,
+            1631,
+            1632,
+            1633,
+            1634,
+            1635,
+            1636,
+            1637,
+            1638,
+            1639,
+            1640,
+            1641,
+            1642,
+            1643,
+            1644,
+            1645,
+            1646,
+            1647,
+            1648,
+            1649,
+            1650,
+            1651,
+            1652,
+            1653,
+            1654,
+            1655,
+            1656,
+            1657,
+            1658,
+            1659,
+            1660,
+            1661,
+            1662,
+            1663,
+            1664,
+            1665,
+            1666,
+            1667,
+            1668
+          ]
+        }
+      },
+      "all_chapter_headings": 18,
+      "chapters_with_live_articles": 17,
+      "excluded_chapter_11_line": 966,
+      "missing_69_to_84_unexpected": [],
+      "imported_rows": 1643,
+      "excluded_note_rows": 236,
+      "retained_headers": 157,
+      "full_article_exact": 136,
+      "bad_articles": [],
+      "points_exact_except_quoted_133_2": 498,
+      "bad_points": [],
+      "hyphenated_article_count": 35,
+      "hyphenated_point_count": 31,
+      "excluded_chapter_and_notes_omitted": true,
+      "quote_133_2": {
+        "date_condition_line": 1663,
+        "opening_quote_line": 1664,
+        "point_inside_quote_line": 1669,
+        "request": "133-баптың 2-тармағы",
+        "isolated_refused": true,
+        "isolated_source": "",
+        "full_contains_context": true,
+        "full_row_source": "Әділет · Z950002464_, 2026-07-12 жылғы редакция, 15-тарау. Қорытынды және өтпелi ережелер, 133-бап, 1669-жол",
+        "row_false_point": false
+      },
+      "counts": {
+        "original_exact": 347,
+        "clarified": 11,
+        "new_unique": 9
+      },
+      "distinct_references": 367,
+      "numbered_occurrences": 380,
+      "new_occurrence_checks": 33,
+      "switch_before_choice": 11,
+      "F2_F6_switch_F7_F6_roundtrips": 33,
+      "segment_citations_checked": 156,
+      "invalid_choices_refused": 33,
+      "stale_partner_refused": 4,
+      "exclusions": 81,
+      "bad_exclusions": [],
+      "trial_results": {
+        "19.6.1": [
+          {
+            "position": 1,
+            "target_line": 234,
+            "lines": [
+              233,
+              234
+            ],
+            "suffix_line": 235,
+            "key": "19.6.1.body.1",
+            "text_sha256": "64a418a1751c3c024c7ec52163656d7691036610a9bcfb4a853f7d09f1502331",
+            "citation_sha256": "852c1fd08659d969c0460e5f76a963818d8fdbd525b9e3f4cc4147c6dc516252"
+          },
+          {
+            "position": 2,
+            "target_line": 237,
+            "lines": [
+              236,
+              237
+            ],
+            "suffix_line": 243,
+            "key": "19.6.1.body.2",
+            "text_sha256": "5ec5fb6ee7aa77fb26f7a0aad4f038e76df1ef1a46fd07dcc1cd6437ad2359ea",
+            "citation_sha256": "d42235a905c6332142f4468358aebf730a1c91f473d57ab7d78803635dff45da"
+          }
+        ],
+        "19.6.2": [
+          {
+            "position": 1,
+            "target_line": 235,
+            "lines": [
+              233,
+              235
+            ],
+            "suffix_line": null,
+            "key": "19.6.2.body.1",
+            "text_sha256": "9a7ca469d6b24dd082fa7397bbf44a8ec9d4847c63d75c94df9f8c4e59adf25d",
+            "citation_sha256": "cd76fc25189e1b66ebfb53db8e63211cccb44f21f3f966c9a4ce61686b22c61b"
+          },
+          {
+            "position": 2,
+            "target_line": 238,
+            "lines": [
+              236,
+              238
+            ],
+            "suffix_line": 243,
+            "key": "19.6.2.body.3",
+            "text_sha256": "12655f4e68727a43ee2420ae62ce85290046cae85176888b0bf126387fac4dff",
+            "citation_sha256": "b03504813929cde222b0164269b69a3cb99e02704ce7fc5e53108b00da592fbf"
+          }
+        ],
+        "19.6.3": [
+          {
+            "position": 1,
+            "target_line": 239,
+            "lines": [
+              236,
+              239
+            ],
+            "suffix_line": 243,
+            "key": "19.6.3.body.1",
+            "text_sha256": "4e3d83db2d2c9766876cc60344f0ced0af49ce7d6ff133c0b6c46df2c0f8f679",
+            "citation_sha256": "63c8d1e940e83d3d2dbdf1dacde202d2494c02b76a67ae4e8667b394d9bc6d6d"
+          }
+        ],
+        "19.6.4": [
+          {
+            "position": 1,
+            "target_line": 240,
+            "lines": [
+              236,
+              240
+            ],
+            "suffix_line": 243,
+            "key": "19.6.4.body.1",
+            "text_sha256": "927e845c117838a39c827b761766baadc19f2a8729a0e2766c7f51d8db74f95a",
+            "citation_sha256": "540688a3300f17feb9e31a427fc93947cb645c9c13f08a081b53bd64dab96bcc"
+          }
+        ],
+        "19.6.5": [
+          {
+            "position": 1,
+            "target_line": 241,
+            "lines": [
+              236,
+              241
+            ],
+            "suffix_line": 243,
+            "key": "19.6.5.body.1",
+            "text_sha256": "1555432a3102c4f0509ead975d54e1cc3ef1b7ca7d045f6831e88896a6f489d6",
+            "citation_sha256": "e6f98cd92a4393738b09bca7f58cbbd9f644116393cbcc71870202958f0ccf88"
+          }
+        ],
+        "19.6.6": [
+          {
+            "position": 1,
+            "target_line": 242,
+            "lines": [
+              236,
+              242
+            ],
+            "suffix_line": 243,
+            "key": "19.6.6.body.1",
+            "text_sha256": "fd99b68e8cb99a500f8ee603a9ec744a94fb98ca9ff9363ef1e97a6c640cfcf1",
+            "citation_sha256": "98e0b098b2086d70a5471e6b612864575603194dc723dfcdc0cf2fd9d229f69f"
+          }
+        ],
+        "19.6.7": [
+          {
+            "position": 1,
+            "target_line": 243,
+            "lines": [
+              236,
+              243
+            ],
+            "suffix_line": null,
+            "key": "19.6.7.body.1",
+            "text_sha256": "ed383c1b018eeaa289bf7e2388cda2b92137040d2647975511e6dea96a69f9dd",
+            "citation_sha256": "fecc710adf73649b2c561e03381bb92da0a7ea16efd29850a5df64e0993404be"
+          }
+        ],
+        "20-1.1-1.1": [
+          {
+            "position": 1,
+            "target_line": 294,
+            "lines": [
+              291,
+              292,
+              293,
+              294,
+              296
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.1.body.1",
+            "text_sha256": "d55d517f3ec0f141107a3ac9d5e675ac48da7ad18602ef37b673fc2786f01cc0",
+            "citation_sha256": "ff9bbc911a85b09e4ad4a808b6741f9578a37722d482580a8be5ecb3e0f14429"
+          },
+          {
+            "position": 2,
+            "target_line": 298,
+            "lines": [
+              297,
+              298,
+              301
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.1.body.2",
+            "text_sha256": "25191ee5cc625c037090cf2c92f5cb78954fb1e64884e4bdc061767559b4ad8c",
+            "citation_sha256": "387d455d4498ee8eccb27599782ceebbc72d811b590c6bc1f9c06e73e021fbdf"
+          }
+        ],
+        "20-1.1-1.2": [
+          {
+            "position": 1,
+            "target_line": 295,
+            "lines": [
+              291,
+              292,
+              293,
+              295,
+              296
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.2.body.1",
+            "text_sha256": "32d2df5e8710266b4d94d910cab43b90fbee359379c3c5f6d79da02789f37e26",
+            "citation_sha256": "f2d2ff3912f4d1d12c196c510803ca9243307fbf78b4e518c8ca9f5f999a0253"
+          },
+          {
+            "position": 2,
+            "target_line": 299,
+            "lines": [
+              297,
+              299,
+              301
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.2.body.4",
+            "text_sha256": "754b47c39ef9a430ec7a08081d5d916d9e2afb22906c04154e3ed82206ab32cf",
+            "citation_sha256": "a0c276b82232665ddbbba30610b18a19d3d296f7a09705107c9faa195e158db7"
+          }
+        ],
+        "20-1.1-1.3": [
+          {
+            "position": 1,
+            "target_line": 300,
+            "lines": [
+              297,
+              300,
+              301
+            ],
+            "suffix_line": null,
+            "key": "20-1.1-1.3.body.1",
+            "text_sha256": "79a0925625fe3bbef9d6cca851fb22cb5ce7baf76f8159f6cdb1587df894acc3",
+            "citation_sha256": "38068a034a5334cdac5ab7ee850d53ef5fa6dcd5fbfac07671d711b8024fcc70"
+          }
+        ],
+        "104.3-1.1": [
+          {
+            "position": 1,
+            "target_line": 1188,
+            "lines": [
+              1187,
+              1188,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.1.body.1",
+            "text_sha256": "caec653e74b9323b019f3b56058fca839613c40f6a81cd1225ca97f9a1ab0616",
+            "citation_sha256": "3c133deb17d621d66a105c9d48bb618aa2416c9d6b874011083641002ca41fd6"
+          },
+          {
+            "position": 2,
+            "target_line": 1194,
+            "lines": [
+              1193,
+              1194,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.1.body.2",
+            "text_sha256": "54a96799da4566b0031bdad1ddeffcf40640e2349569c7fc0d82b4d0f8150f4c",
+            "citation_sha256": "55a56e2aee3b289f3b88f61d2ae0372108d47c8bed36b1f11f58cd172e9a9ba6"
+          }
+        ],
+        "104.3-1.2": [
+          {
+            "position": 1,
+            "target_line": 1189,
+            "lines": [
+              1187,
+              1189,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.2.body.1",
+            "text_sha256": "0c035e0cdb91b81cea8935dcdd6ac979d1ac0c8f2d870c78f27bf5735cc6acf6",
+            "citation_sha256": "40271e59673ed7c026a189adf758e9ab2c8208cc7945c596c4f28859bc9dcc45"
+          },
+          {
+            "position": 2,
+            "target_line": 1195,
+            "lines": [
+              1193,
+              1195,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.2.body.2",
+            "text_sha256": "b922c0a72b35b2b2d56c6ec7b64874dcf8b1690d769d17fd2ea90def698bac65",
+            "citation_sha256": "78c9b828a230fc65c7c007a16caddae2a276cd13b9bc6ae5b81be3dda4c77222"
+          }
+        ],
+        "104.3-1.3": [
+          {
+            "position": 1,
+            "target_line": 1190,
+            "lines": [
+              1187,
+              1190,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.3.body.1",
+            "text_sha256": "d851adc885b6f47c90d0bb8dc997efee824ecc6137c601450fe384e2a1db283d",
+            "citation_sha256": "5d19d4e9760d69151c571755fd18b22711109bb5041e26f3c0698961dd903c57"
+          },
+          {
+            "position": 2,
+            "target_line": 1196,
+            "lines": [
+              1193,
+              1196,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.3.body.2",
+            "text_sha256": "9c8452fd543e9c0ccb27d12578c09ba1fcec24edfa5eae35fa253f2dd114f5bf",
+            "citation_sha256": "8e2068f3e344633e147d464775bfc3fd4d6e4868a9026602b27f9e0e7cd8f3f2"
+          }
+        ],
+        "104.3-1.4": [
+          {
+            "position": 1,
+            "target_line": 1191,
+            "lines": [
+              1187,
+              1191,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.4.body.1",
+            "text_sha256": "db362cfa557047f3ddb509c7983054c6ae8ff279164e35f7b53258cd4d1ecd5c",
+            "citation_sha256": "85f49d6a46fae87d281798fa009efebedb1d2283b9ac25562c772856e415fe04"
+          },
+          {
+            "position": 2,
+            "target_line": 1197,
+            "lines": [
+              1193,
+              1197,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.4.body.2",
+            "text_sha256": "07e9ae9e10fdc79fb7823abf8629484953304ee867e85998c3d041fc9ba6659d",
+            "citation_sha256": "939e6caa77631536eaf6f4f00d75462ee3d7b300a9d9ca3673109db4a8341037"
+          }
+        ],
+        "104.3-1.5": [
+          {
+            "position": 1,
+            "target_line": 1192,
+            "lines": [
+              1187,
+              1192,
+              1198
+            ],
+            "suffix_line": null,
+            "key": "104.3-1.5.body.1",
+            "text_sha256": "8370a1201c25c7fa3daf339297deaab141c06cc6a06b2474ce1d88137c5d9036",
+            "citation_sha256": "1ae6ef0cfea5649d41c1bc6b49619035f68af3118f56af5e72c00b95127d2d5b"
+          }
+        ],
+        "133..1": [
+          {
+            "position": 1,
+            "target_line": 1597,
+            "lines": [
+              1596,
+              1597
+            ],
+            "suffix_line": null,
+            "key": "133..1.body.1",
+            "text_sha256": "32d79a144f09a6f4e982e64213647b495dca686c2e8e90d187bd6159fbb63bbe",
+            "citation_sha256": "8a9282667166aa9be871977d88c6b65f4914ac42d714fda068232d471ff37483"
+          },
+          {
+            "position": 2,
+            "target_line": 1603,
+            "lines": [
+              1602,
+              1603,
+              1604,
+              1605,
+              1606,
+              1607,
+              1608,
+              1609,
+              1610,
+              1611
+            ],
+            "suffix_line": 1662,
+            "key": "133..1.body.2",
+            "text_sha256": "9c941a601e17fdb6ac37d4b19be416e2b81a686b09b8db5014ed5fa2dc72656b",
+            "citation_sha256": "6be1c979b13b778ac163f396163200ef505b8314d44ac50c0ca54c3a9d54bd47"
+          },
+          {
+            "position": 3,
+            "target_line": 1665,
+            "lines": [
+              1663,
+              1664,
+              1665,
+              1668
+            ],
+            "suffix_line": null,
+            "key": "133..1.body.11",
+            "text_sha256": "9ac686a4d718cd588a0846b507e29e16989aeed1e5b765127d3bc2001d842d19",
+            "citation_sha256": "5de9911663c521aa518a94aa5e92f600e805441347b4523cc65decfc355d674f"
+          }
+        ],
+        "133..2": [
+          {
+            "position": 1,
+            "target_line": 1598,
+            "lines": [
+              1596,
+              1598
+            ],
+            "suffix_line": null,
+            "key": "133..2.body.1",
+            "text_sha256": "0e46bbe2d38ced3f093e3e5bb96ffb3b887c6d92dfb67d6cb9fa07d32361f0cb",
+            "citation_sha256": "fb39a8972b0867d9284e962eededc07e9cf7c7ffb2fa10f86181ec97b0a98ab0"
+          },
+          {
+            "position": 2,
+            "target_line": 1612,
+            "lines": [
+              1602,
+              1612,
+              1613,
+              1614,
+              1615,
+              1616,
+              1617,
+              1618,
+              1619,
+              1620,
+              1621,
+              1622
+            ],
+            "suffix_line": 1662,
+            "key": "133..2.body.6",
+            "text_sha256": "48d8bbeb6d4526f6583359d618783b68140f38f0919638a5ba464a9e90b47293",
+            "citation_sha256": "2a5dfece882c975ab56a2e1e223d9d9b4628f0620804588c74d80dcdd0846c94"
+          },
+          {
+            "position": 3,
+            "target_line": 1666,
+            "lines": [
+              1663,
+              1664,
+              1666,
+              1668
+            ],
+            "suffix_line": null,
+            "key": "133..2.body.17",
+            "text_sha256": "cb23d532f751b48dcfe1e0266679331c5261feadc2a4ebf33f90cd3474f27f1b",
+            "citation_sha256": "2f2cd5fbf6aff123ebe1541bdaac0c031ae77a1b6f17b82c487a7935dd61cd57"
+          }
+        ],
+        "133..3": [
+          {
+            "position": 1,
+            "target_line": 1623,
+            "lines": [
+              1602,
+              1623,
+              1624,
+              1625,
+              1626,
+              1627,
+              1628,
+              1629,
+              1630,
+              1631,
+              1632,
+              1633,
+              1634,
+              1635,
+              1636
+            ],
+            "suffix_line": 1662,
+            "key": "133..3.body.1",
+            "text_sha256": "83560b170f0375265e2cc36c6611dbe4f6b9b9ce8a4498ac1860d28e2e70e35a",
+            "citation_sha256": "f351a6b2f3419184af025aa99b83fd124feb2b17a821022a51c37edf22b23c77"
+          },
+          {
+            "position": 2,
+            "target_line": 1667,
+            "lines": [
+              1663,
+              1664,
+              1667,
+              1668
+            ],
+            "suffix_line": null,
+            "key": "133..3.body.15",
+            "text_sha256": "7288982e41b8dc15dd6da1aea413839c47d78d7885628c0f8b99a6901b448a1c",
+            "citation_sha256": "2bd77fb04b2ce3712fc33caa8a0fdd7b480751f6fefd60469cc4e7aff5bd39a5"
+          }
+        ],
+        "133..4": [
+          {
+            "position": 1,
+            "target_line": 1637,
+            "lines": [
+              1602,
+              1637,
+              1638,
+              1639,
+              1640,
+              1641,
+              1642,
+              1643,
+              1644,
+              1645,
+              1646,
+              1647,
+              1648,
+              1649,
+              1650,
+              1651
+            ],
+            "suffix_line": 1662,
+            "key": "133..4.body.1",
+            "text_sha256": "d9c58580ce2ca3634139fee20710db4c1d63a0040e3bad66e259dab94d4fe475",
+            "citation_sha256": "5efdcc4fd51bb5392caadfb437ca6467593706ae34725527ac895c577c6b88d7"
+          }
+        ],
+        "133..5": [
+          {
+            "position": 1,
+            "target_line": 1652,
+            "lines": [
+              1602,
+              1652,
+              1653,
+              1654,
+              1655,
+              1656,
+              1657,
+              1658,
+              1659,
+              1660,
+              1661,
+              1662
+            ],
+            "suffix_line": null,
+            "key": "133..5.body.1",
+            "text_sha256": "8fcbe2dbf06b8f6743abf08e63873d221aff400909181aebf48347c8b7290500",
+            "citation_sha256": "1c252ad4f0457559644946e6aeabc2364ab4432912b033fb00f937ee862b1086"
+          }
+        ]
+      }
+    }
+  },
+  "errors": []
+}

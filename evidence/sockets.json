@@ -1,0 +1,12 @@
+{
+  "samples": 164,
+  "positive_samples": 0,
+  "incomplete_samples": 0,
+  "max_processes": 5,
+  "method": "libproc child tree, macOS lsof -nP -a -p <pid-list> -i -Fp",
+  "limitation": "Periodic snapshots miss short-lived sockets and unsuccessful attempts. Detached services and WebKit processes outside this tree are not covered.",
+  "network_deny": "NOT_RUN",
+  "test_started": true,
+  "returncode": 0,
+  "elapsed_s": 86.62011045892723
+}

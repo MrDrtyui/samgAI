@@ -1,0 +1,1789 @@
+{
+  "binding": {
+    "fleurs": {
+      "manifest": "765915676cfedb070c0f48083d360deb697857dad6bd2ef3bcfe72eab7a91ad4",
+      "previous_archive": "7e2c91572d6dbd92a0eea9a5e585bab4082296384445087e3aefb6f61cab4f42",
+      "tsv_sha256": {
+        "kk": "24195834bd3720cbbb4c57cd6e6ce51e8335b15239054995b8f3c31b69f4293c",
+        "ru": "25d9dc88a7533fc0f303354a8e6d3c8186c557229c9a0024487090a11226171e"
+      },
+      "worker": "d0e0a4f87f4015267d73cbaa3e460823aa0644e4a9732fc6491e5d69e5c52785"
+    },
+    "ort_inter_threads": 1,
+    "ort_intra_threads": 1,
+    "packages": {
+      "av": "17.0.0",
+      "numpy": "2.5.4",
+      "onnxruntime": "1.31.1"
+    },
+    "previous": {
+      "final": "ad2019609eeaf8bc8543f6af3a47b8f25a38a3abbc221fc6d9252ced7cdeee49",
+      "v6-wav": "ad2019609eeaf8bc8543f6af3a47b8f25a38a3abbc221fc6d9252ced7cdeee49"
+    },
+    "python": "3.12.16",
+    "revision": "ba9011bfb2e52cacad5a12e5d9346392d7825c76",
+    "sha256": {
+      "build/fleurs-026/kk/audio.json": "0a0b37fe917719312ca5c7d96ae2d9dbfe974a42506249172218f6ecbc5e1948",
+      "build/fleurs-026/kk/vosk.json": "3d32f6b664fcb57dc0f6214fc8f910de2ac44c9338ae3b6528b2c62680b897d5",
+      "build/fleurs-026/ru/audio.json": "72ae4980a3538208c7e7ed25007dbc9f52eb2a5d3f016f05c456ff956815a113",
+      "build/fleurs-026/ru/vosk.json": "3f7cf66d925f42c2267c6766c7dabc09d20132d855bbbb43b0f5ba7c7f3947fa",
+      "build/fleurs-026/selection.json": "e588ef6fd3f3edef151625ca4ed470966e9d50a3af43955b2219efc78ae6838f",
+      "build/giga-026/models/model.int8.onnx": "5f584553e20db1af7e0fff98728b6904b670eb6488b88da8e87cda7870a6235f",
+      "build/giga-026/models/tokens.txt": "9b5df7987cb4ca52c1a468649ce897fab1cd182067416e29fef49dfaa7a856c2",
+      "engine.py": "e231eb2a99f46be078d25f61c498800f7dc442f8d2e4fc056b02aee7608cfad4",
+      "evidence/baseline-025/final.json": "b0649bfed765429b6f2e1437a880af210d53b7d1c1f8769826429dfaffeabfc9",
+      "evidence/baseline-025/v6-wav.json": "06f7e8cb8bc6ee292cf66eff7e047d413482fcdc6f25e7dad6799cd05168fa4a",
+      "evidence/external-v6/manifest.json": "1a59ed50378f7f423a619443580a3dcaaef0107d5247281d51c54a1db25ffd2c",
+      "experiments/fleurs-026/score.py": "5a6bc3dccacb93f7b2fe74acc4248ba6899519b8ac6f103c57b823a10851ee58",
+      "experiments/giga-026/compare.py": "9839d11388445b3f3433605cc5335d0777a5d6ce88b298e460e8bbfe54fb9620",
+      "experiments/giga-026/giga.py": "c757995d6a3e888b64878df7a31cfd51d7d8626bfa5b1fc5389b8ca98344de2e",
+      "scripts/case_metrics.py": "7b35fc4ec7649e69e6153e81dd9fada519144b06b0f1c71e1d8c4ef7351e39b6",
+      "speech.py": "9fd9664680d52a22a21edf2ef20ded02b602a62a5aa85d7bedf9f2b933ae8dd5",
+      "tests/acceptance-v1.json": "b70878084e3ef2340106541080dbb876bebf63acbb971b9a2fb31996c4f4a825",
+      "tests/fresh-v6.json": "174517bb4278976f96200e06e56dcec0aebd630d622277b373a64560cb1e2eff",
+      "voice_text.py": "683d5455e0908e233be63269683574e986e70d70a0e2fed0f684fcd4d9ea332b",
+      "voice_worker.py": "d65ccc3cb4abf5f70ed3cef5f5f6e8227d4a23d12a70822578273da074be1beb"
+    },
+    "source": "i2z1/gigaam-multilingual-ctc-onnx-int8"
+  },
+  "by_recording_language": {
+    "fleurs": {
+      "kk": {
+        "audio_s": 851.28,
+        "cuts": 2,
+        "metrics": {
+          "giga_filtered": {
+            "digits": 18,
+            "digits_match": 7,
+            "digits_wrong_nonempty": 4,
+            "edits": 284,
+            "empty": 9,
+            "exact": 13,
+            "n": 48,
+            "rtf": 0.23779005967484257,
+            "seconds": 202.42592,
+            "uncertain": 10,
+            "wer": 0.31277533039647576,
+            "words": 908
+          },
+          "giga_raw": {
+            "digits": 18,
+            "digits_match": 14,
+            "digits_wrong_nonempty": 4,
+            "edits": 93,
+            "empty": 0,
+            "exact": 17,
+            "n": 48,
+            "rtf": 0.23779005967484257,
+            "seconds": 202.42592,
+            "uncertain": 10,
+            "wer": 0.10242290748898679,
+            "words": 908
+          },
+          "vosk_pipeline": {
+            "digits": 18,
+            "digits_match": 8,
+            "digits_wrong_nonempty": 3,
+            "edits": 355,
+            "empty": 8,
+            "exact": 4,
+            "n": 48,
+            "rtf": 0.21220679447420354,
+            "seconds": 180.6474,
+            "uncertain": 7,
+            "wer": 0.3909691629955947,
+            "words": 908
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "digits": {
+                "both": 3,
+                "gained": 4,
+                "lost": 5,
+                "n": 18,
+                "neither": 6
+              }
+            },
+            "fewer": 31,
+            "gained_perfect": 10,
+            "lost_perfect": 1,
+            "more": 8,
+            "same": 9,
+            "wer_delta_pp": -7.819383259911894
+          },
+          "giga_raw": {
+            "entities": {
+              "digits": {
+                "both": 8,
+                "gained": 6,
+                "lost": 0,
+                "n": 18,
+                "neither": 4
+              }
+            },
+            "fewer": 39,
+            "gained_perfect": 13,
+            "lost_perfect": 0,
+            "more": 0,
+            "same": 9,
+            "wer_delta_pp": -28.85462555066079
+          }
+        },
+        "switched": 0
+      },
+      "ru": {
+        "audio_s": 612.06,
+        "cuts": 1,
+        "metrics": {
+          "giga_filtered": {
+            "digits": 18,
+            "digits_match": 1,
+            "digits_wrong_nonempty": 0,
+            "edits": 417,
+            "empty": 16,
+            "exact": 13,
+            "n": 48,
+            "rtf": 0.2254039979740548,
+            "seconds": 137.96077,
+            "uncertain": 16,
+            "wer": 0.422920892494929,
+            "words": 986
+          },
+          "giga_raw": {
+            "digits": 18,
+            "digits_match": 7,
+            "digits_wrong_nonempty": 8,
+            "edits": 104,
+            "empty": 0,
+            "exact": 14,
+            "n": 48,
+            "rtf": 0.2254039979740548,
+            "seconds": 137.96077,
+            "uncertain": 16,
+            "wer": 0.10547667342799188,
+            "words": 986
+          },
+          "vosk_pipeline": {
+            "digits": 18,
+            "digits_match": 3,
+            "digits_wrong_nonempty": 5,
+            "edits": 377,
+            "empty": 9,
+            "exact": 1,
+            "n": 48,
+            "rtf": 0.3303429402346176,
+            "seconds": 202.1897,
+            "uncertain": 9,
+            "wer": 0.38235294117647056,
+            "words": 986
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "digits": {
+                "both": 0,
+                "gained": 1,
+                "lost": 3,
+                "n": 18,
+                "neither": 14
+              }
+            },
+            "fewer": 31,
+            "gained_perfect": 13,
+            "lost_perfect": 1,
+            "more": 10,
+            "same": 7,
+            "wer_delta_pp": 4.056795131845842
+          },
+          "giga_raw": {
+            "entities": {
+              "digits": {
+                "both": 3,
+                "gained": 4,
+                "lost": 0,
+                "n": 18,
+                "neither": 11
+              }
+            },
+            "fewer": 45,
+            "gained_perfect": 14,
+            "lost_perfect": 1,
+            "more": 1,
+            "same": 2,
+            "wer_delta_pp": -27.687626774847867
+          }
+        },
+        "switched": 0
+      }
+    },
+    "main": {
+      "kk": {
+        "audio_s": 251.4375,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 2,
+            "city_wrong_nonempty": 2,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 35,
+            "digits_wrong_nonempty": 1,
+            "edits": 82,
+            "empty": 11,
+            "exact": 93,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 35,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.21697815162813808,
+            "seconds": 54.55644,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 11,
+            "wer": 0.16977225672877846,
+            "words": 483
+          },
+          "giga_raw": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 2,
+            "city_wrong_nonempty": 2,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 46,
+            "digits_wrong_nonempty": 1,
+            "edits": 54,
+            "empty": 0,
+            "exact": 101,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 44,
+            "number_wrong_nonempty": 3,
+            "rtf": 0.21697815162813808,
+            "seconds": 54.55644,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 11,
+            "wer": 0.11180124223602485,
+            "words": 483
+          },
+          "vosk_pipeline": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 45,
+            "digits_wrong_nonempty": 0,
+            "edits": 70,
+            "empty": 2,
+            "exact": 83,
+            "keyword": 2,
+            "language_mismatch": 0,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 45,
+            "number_wrong_nonempty": 0,
+            "rtf": 0.5338770310713395,
+            "seconds": 134.23671,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 2,
+            "wer": 0.14492753623188406,
+            "words": 483
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 2,
+                "lost": 0,
+                "n": 13,
+                "neither": 11
+              },
+              "digits": {
+                "both": 35,
+                "gained": 0,
+                "lost": 10,
+                "n": 47,
+                "neither": 2
+              },
+              "number": {
+                "both": 35,
+                "gained": 0,
+                "lost": 10,
+                "n": 47,
+                "neither": 2
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 37,
+            "gained_perfect": 29,
+            "lost_perfect": 19,
+            "more": 24,
+            "same": 73,
+            "wer_delta_pp": 2.4844720496894404
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 2,
+                "lost": 0,
+                "n": 13,
+                "neither": 11
+              },
+              "digits": {
+                "both": 45,
+                "gained": 1,
+                "lost": 0,
+                "n": 47,
+                "neither": 1
+              },
+              "number": {
+                "both": 43,
+                "gained": 1,
+                "lost": 2,
+                "n": 47,
+                "neither": 1
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 40,
+            "gained_perfect": 31,
+            "lost_perfect": 13,
+            "more": 16,
+            "same": 78,
+            "wer_delta_pp": -3.3126293995859215
+          }
+        },
+        "switched": 12
+      },
+      "ru": {
+        "audio_s": 281.3559375,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 30,
+            "digits_wrong_nonempty": 1,
+            "edits": 117,
+            "empty": 13,
+            "exact": 79,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 29,
+            "number_wrong_nonempty": 2,
+            "rtf": 0.2199244257996154,
+            "seconds": 61.87704,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 13,
+            "wer": 0.23636363636363636,
+            "words": 495
+          },
+          "giga_raw": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 42,
+            "digits_wrong_nonempty": 2,
+            "edits": 73,
+            "empty": 0,
+            "exact": 90,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 40,
+            "number_wrong_nonempty": 4,
+            "rtf": 0.2199244257996154,
+            "seconds": 61.87704,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 13,
+            "wer": 0.14747474747474748,
+            "words": 495
+          },
+          "vosk_pipeline": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 38,
+            "digits_wrong_nonempty": 1,
+            "edits": 106,
+            "empty": 7,
+            "exact": 85,
+            "keyword": 4,
+            "language_mismatch": 0,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 38,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.533003043520274,
+            "seconds": 149.96357,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 7,
+            "wer": 0.21414141414141413,
+            "words": 495
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 13,
+                "neither": 13
+              },
+              "digits": {
+                "both": 25,
+                "gained": 5,
+                "lost": 13,
+                "n": 47,
+                "neither": 4
+              },
+              "number": {
+                "both": 25,
+                "gained": 4,
+                "lost": 13,
+                "n": 47,
+                "neither": 5
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 34,
+            "gained_perfect": 19,
+            "lost_perfect": 25,
+            "more": 27,
+            "same": 73,
+            "wer_delta_pp": 2.2222222222222228
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 13,
+                "neither": 13
+              },
+              "digits": {
+                "both": 34,
+                "gained": 8,
+                "lost": 4,
+                "n": 47,
+                "neither": 1
+              },
+              "number": {
+                "both": 34,
+                "gained": 6,
+                "lost": 4,
+                "n": 47,
+                "neither": 3
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 36,
+            "gained_perfect": 21,
+            "lost_perfect": 16,
+            "more": 18,
+            "same": 80,
+            "wer_delta_pp": -6.666666666666665
+          }
+        },
+        "switched": 12
+      }
+    },
+    "v6": {
+      "kk": {
+        "audio_s": 126.492875,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 0,
+            "edits": 209,
+            "empty": 22,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 0,
+            "rtf": 0.20583273959106388,
+            "seconds": 26.03637,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 1.0,
+            "words": 209
+          },
+          "giga_raw": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 0,
+            "edits": 209,
+            "empty": 22,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 0,
+            "rtf": 0.20583273959106388,
+            "seconds": 26.03637,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 1.0,
+            "words": 209
+          },
+          "vosk_pipeline": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 4,
+            "digits_wrong_nonempty": 2,
+            "edits": 188,
+            "empty": 4,
+            "exact": 0,
+            "keyword": 0,
+            "language_mismatch": 2,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 4,
+            "number_wrong_nonempty": 2,
+            "rtf": 0.5596499328519491,
+            "seconds": 70.79173,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 4,
+            "wer": 0.8995215311004785,
+            "words": 209
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 6,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 12,
+            "same": 7,
+            "wer_delta_pp": 10.047846889952151
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 6,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 12,
+            "same": 7,
+            "wer_delta_pp": 10.047846889952151
+          }
+        },
+        "switched": 2
+      },
+      "ru": {
+        "audio_s": 102.5185,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 1,
+            "edits": 215,
+            "empty": 13,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.20014805132732139,
+            "seconds": 20.51888,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 0.9555555555555556,
+            "words": 225
+          },
+          "giga_raw": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 1,
+            "edits": 215,
+            "empty": 13,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.20014805132732139,
+            "seconds": 20.51888,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 0.9555555555555556,
+            "words": 225
+          },
+          "vosk_pipeline": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 3,
+            "digits_wrong_nonempty": 2,
+            "edits": 207,
+            "empty": 6,
+            "exact": 0,
+            "keyword": 0,
+            "language_mismatch": 2,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 3,
+            "number_wrong_nonempty": 2,
+            "rtf": 0.6552621526846374,
+            "seconds": 67.17649,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 6,
+            "wer": 0.92,
+            "words": 225
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 6,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 11,
+            "same": 8,
+            "wer_delta_pp": 3.5555555555555562
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 6,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 11,
+            "same": 8,
+            "wer_delta_pp": 3.5555555555555562
+          }
+        },
+        "switched": 2
+      }
+    }
+  },
+  "by_start_language": {
+    "fleurs": {
+      "kk": {
+        "audio_s": 851.28,
+        "cuts": 2,
+        "metrics": {
+          "giga_filtered": {
+            "digits": 18,
+            "digits_match": 7,
+            "digits_wrong_nonempty": 4,
+            "edits": 284,
+            "empty": 9,
+            "exact": 13,
+            "n": 48,
+            "rtf": 0.23779005967484257,
+            "seconds": 202.42592,
+            "uncertain": 10,
+            "wer": 0.31277533039647576,
+            "words": 908
+          },
+          "giga_raw": {
+            "digits": 18,
+            "digits_match": 14,
+            "digits_wrong_nonempty": 4,
+            "edits": 93,
+            "empty": 0,
+            "exact": 17,
+            "n": 48,
+            "rtf": 0.23779005967484257,
+            "seconds": 202.42592,
+            "uncertain": 10,
+            "wer": 0.10242290748898679,
+            "words": 908
+          },
+          "vosk_pipeline": {
+            "digits": 18,
+            "digits_match": 8,
+            "digits_wrong_nonempty": 3,
+            "edits": 355,
+            "empty": 8,
+            "exact": 4,
+            "n": 48,
+            "rtf": 0.21220679447420354,
+            "seconds": 180.6474,
+            "uncertain": 7,
+            "wer": 0.3909691629955947,
+            "words": 908
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "digits": {
+                "both": 3,
+                "gained": 4,
+                "lost": 5,
+                "n": 18,
+                "neither": 6
+              }
+            },
+            "fewer": 31,
+            "gained_perfect": 10,
+            "lost_perfect": 1,
+            "more": 8,
+            "same": 9,
+            "wer_delta_pp": -7.819383259911894
+          },
+          "giga_raw": {
+            "entities": {
+              "digits": {
+                "both": 8,
+                "gained": 6,
+                "lost": 0,
+                "n": 18,
+                "neither": 4
+              }
+            },
+            "fewer": 39,
+            "gained_perfect": 13,
+            "lost_perfect": 0,
+            "more": 0,
+            "same": 9,
+            "wer_delta_pp": -28.85462555066079
+          }
+        },
+        "switched": 0
+      },
+      "ru": {
+        "audio_s": 612.06,
+        "cuts": 1,
+        "metrics": {
+          "giga_filtered": {
+            "digits": 18,
+            "digits_match": 1,
+            "digits_wrong_nonempty": 0,
+            "edits": 417,
+            "empty": 16,
+            "exact": 13,
+            "n": 48,
+            "rtf": 0.2254039979740548,
+            "seconds": 137.96077,
+            "uncertain": 16,
+            "wer": 0.422920892494929,
+            "words": 986
+          },
+          "giga_raw": {
+            "digits": 18,
+            "digits_match": 7,
+            "digits_wrong_nonempty": 8,
+            "edits": 104,
+            "empty": 0,
+            "exact": 14,
+            "n": 48,
+            "rtf": 0.2254039979740548,
+            "seconds": 137.96077,
+            "uncertain": 16,
+            "wer": 0.10547667342799188,
+            "words": 986
+          },
+          "vosk_pipeline": {
+            "digits": 18,
+            "digits_match": 3,
+            "digits_wrong_nonempty": 5,
+            "edits": 377,
+            "empty": 9,
+            "exact": 1,
+            "n": 48,
+            "rtf": 0.3303429402346176,
+            "seconds": 202.1897,
+            "uncertain": 9,
+            "wer": 0.38235294117647056,
+            "words": 986
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "digits": {
+                "both": 0,
+                "gained": 1,
+                "lost": 3,
+                "n": 18,
+                "neither": 14
+              }
+            },
+            "fewer": 31,
+            "gained_perfect": 13,
+            "lost_perfect": 1,
+            "more": 10,
+            "same": 7,
+            "wer_delta_pp": 4.056795131845842
+          },
+          "giga_raw": {
+            "entities": {
+              "digits": {
+                "both": 3,
+                "gained": 4,
+                "lost": 0,
+                "n": 18,
+                "neither": 11
+              }
+            },
+            "fewer": 45,
+            "gained_perfect": 14,
+            "lost_perfect": 1,
+            "more": 1,
+            "same": 2,
+            "wer_delta_pp": -27.687626774847867
+          }
+        },
+        "switched": 0
+      }
+    },
+    "main": {
+      "kk": {
+        "audio_s": 252.6564375,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 2,
+            "city_wrong_nonempty": 2,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 34,
+            "digits_wrong_nonempty": 1,
+            "edits": 99,
+            "empty": 11,
+            "exact": 86,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 34,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.21800561483813363,
+            "seconds": 55.08052,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 11,
+            "wer": 0.20625,
+            "words": 480
+          },
+          "giga_raw": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 2,
+            "city_wrong_nonempty": 2,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 45,
+            "digits_wrong_nonempty": 1,
+            "edits": 71,
+            "empty": 0,
+            "exact": 94,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 43,
+            "number_wrong_nonempty": 3,
+            "rtf": 0.21800561483813363,
+            "seconds": 55.08052,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 11,
+            "wer": 0.14791666666666667,
+            "words": 480
+          },
+          "vosk_pipeline": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 45,
+            "digits_wrong_nonempty": 0,
+            "edits": 70,
+            "empty": 2,
+            "exact": 84,
+            "keyword": 4,
+            "language_mismatch": 0,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 45,
+            "number_wrong_nonempty": 0,
+            "rtf": 0.5339841894984367,
+            "seconds": 134.91454,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 2,
+            "wer": 0.14583333333333334,
+            "words": 480
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 2,
+                "lost": 0,
+                "n": 13,
+                "neither": 11
+              },
+              "digits": {
+                "both": 34,
+                "gained": 0,
+                "lost": 11,
+                "n": 47,
+                "neither": 2
+              },
+              "number": {
+                "both": 34,
+                "gained": 0,
+                "lost": 11,
+                "n": 47,
+                "neither": 2
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 36,
+            "gained_perfect": 28,
+            "lost_perfect": 26,
+            "more": 31,
+            "same": 67,
+            "wer_delta_pp": 6.041666666666664
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 2,
+                "lost": 0,
+                "n": 13,
+                "neither": 11
+              },
+              "digits": {
+                "both": 44,
+                "gained": 1,
+                "lost": 1,
+                "n": 47,
+                "neither": 1
+              },
+              "number": {
+                "both": 42,
+                "gained": 1,
+                "lost": 3,
+                "n": 47,
+                "neither": 1
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 39,
+            "gained_perfect": 30,
+            "lost_perfect": 20,
+            "more": 23,
+            "same": 72,
+            "wer_delta_pp": 0.2083333333333326
+          }
+        },
+        "switched": 12
+      },
+      "ru": {
+        "audio_s": 280.137,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 31,
+            "digits_wrong_nonempty": 1,
+            "edits": 100,
+            "empty": 13,
+            "exact": 86,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 30,
+            "number_wrong_nonempty": 2,
+            "rtf": 0.2190105733980159,
+            "seconds": 61.35296,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 13,
+            "wer": 0.20080321285140562,
+            "words": 498
+          },
+          "giga_raw": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 43,
+            "digits_wrong_nonempty": 2,
+            "edits": 56,
+            "empty": 0,
+            "exact": 97,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 41,
+            "number_wrong_nonempty": 4,
+            "rtf": 0.2190105733980159,
+            "seconds": 61.35296,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 13,
+            "wer": 0.11244979919678715,
+            "words": 498
+          },
+          "vosk_pipeline": {
+            "city": 13,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 47,
+            "digits_inserted": 0,
+            "digits_match": 38,
+            "digits_wrong_nonempty": 1,
+            "edits": 106,
+            "empty": 7,
+            "exact": 84,
+            "keyword": 2,
+            "language_mismatch": 0,
+            "n": 134,
+            "number": 47,
+            "number_inserted": 0,
+            "number_match": 38,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.5329025940878925,
+            "seconds": 149.28573,
+            "surname": 0,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 7,
+            "wer": 0.21285140562248997,
+            "words": 498
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 13,
+                "neither": 13
+              },
+              "digits": {
+                "both": 26,
+                "gained": 5,
+                "lost": 12,
+                "n": 47,
+                "neither": 4
+              },
+              "number": {
+                "both": 26,
+                "gained": 4,
+                "lost": 12,
+                "n": 47,
+                "neither": 5
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 35,
+            "gained_perfect": 20,
+            "lost_perfect": 18,
+            "more": 20,
+            "same": 79,
+            "wer_delta_pp": -1.204819277108435
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 13,
+                "neither": 13
+              },
+              "digits": {
+                "both": 35,
+                "gained": 8,
+                "lost": 3,
+                "n": 47,
+                "neither": 1
+              },
+              "number": {
+                "both": 35,
+                "gained": 6,
+                "lost": 3,
+                "n": 47,
+                "neither": 3
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 0,
+                "neither": 0
+              }
+            },
+            "fewer": 37,
+            "gained_perfect": 22,
+            "lost_perfect": 9,
+            "more": 11,
+            "same": 86,
+            "wer_delta_pp": -10.040160642570282
+          }
+        },
+        "switched": 12
+      }
+    },
+    "v6": {
+      "kk": {
+        "audio_s": 126.06675,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 0,
+            "edits": 210,
+            "empty": 21,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 0,
+            "rtf": 0.20313017508581757,
+            "seconds": 25.60796,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 1.0,
+            "words": 210
+          },
+          "giga_raw": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 0,
+            "edits": 210,
+            "empty": 21,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 0,
+            "rtf": 0.20313017508581757,
+            "seconds": 25.60796,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 1.0,
+            "words": 210
+          },
+          "vosk_pipeline": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 4,
+            "digits_wrong_nonempty": 2,
+            "edits": 181,
+            "empty": 4,
+            "exact": 0,
+            "keyword": 0,
+            "language_mismatch": 2,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 4,
+            "number_wrong_nonempty": 2,
+            "rtf": 0.5522722922578713,
+            "seconds": 69.62317,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 4,
+            "wer": 0.861904761904762,
+            "words": 210
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 5,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 12,
+            "same": 8,
+            "wer_delta_pp": 13.809523809523805
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 4,
+                "n": 12,
+                "neither": 8
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 5,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 12,
+            "same": 8,
+            "wer_delta_pp": 13.809523809523805
+          }
+        },
+        "switched": 2
+      },
+      "ru": {
+        "audio_s": 102.944625,
+        "cuts": 0,
+        "metrics": {
+          "giga_filtered": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 1,
+            "edits": 214,
+            "empty": 14,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.20348116280961728,
+            "seconds": 20.94729,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 0.9553571428571429,
+            "words": 224
+          },
+          "giga_raw": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 0,
+            "digits_wrong_nonempty": 1,
+            "edits": 214,
+            "empty": 14,
+            "exact": 0,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 0,
+            "number_wrong_nonempty": 1,
+            "rtf": 0.20348116280961728,
+            "seconds": 20.94729,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 0,
+            "wer": 0.9553571428571429,
+            "words": 224
+          },
+          "vosk_pipeline": {
+            "city": 4,
+            "city_inserted": 0,
+            "city_match": 0,
+            "city_wrong_nonempty": 0,
+            "digits": 12,
+            "digits_inserted": 0,
+            "digits_match": 3,
+            "digits_wrong_nonempty": 2,
+            "edits": 214,
+            "empty": 6,
+            "exact": 0,
+            "keyword": 0,
+            "language_mismatch": 2,
+            "n": 25,
+            "number": 12,
+            "number_inserted": 0,
+            "number_match": 3,
+            "number_wrong_nonempty": 2,
+            "rtf": 0.6639010924562598,
+            "seconds": 68.34505,
+            "surname": 2,
+            "surname_inserted": 0,
+            "surname_match": 0,
+            "surname_wrong_nonempty": 0,
+            "uncertain": 6,
+            "wer": 0.9553571428571429,
+            "words": 224
+          }
+        },
+        "paired": {
+          "giga_filtered": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 7,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 11,
+            "same": 7,
+            "wer_delta_pp": 0.0
+          },
+          "giga_raw": {
+            "entities": {
+              "city": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 4,
+                "neither": 4
+              },
+              "digits": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "number": {
+                "both": 0,
+                "gained": 0,
+                "lost": 3,
+                "n": 12,
+                "neither": 9
+              },
+              "surname": {
+                "both": 0,
+                "gained": 0,
+                "lost": 0,
+                "n": 2,
+                "neither": 2
+              }
+            },
+            "fewer": 7,
+            "gained_perfect": 0,
+            "lost_perfect": 0,
+            "more": 11,
+            "same": 7,
+            "wer_delta_pp": 0.0
+          }
+        },
+        "switched": 2
+      }
+    }
+  },
+  "checkpoint_sha256": "8d9c10afffb7f136ef34f65dbf71adb262805b607c648bc2787e0d497921eb2c",
+  "complete": true,
+  "labels": "Google FLEURS dev, Conneau et al. 2022, CC BY 4.0, https://huggingface.co/datasets/google/fleurs",
+  "legacy_vosk_by_start": {
+    "main": {
+      "kk": {
+        "edits": 70,
+        "utterances": 134,
+        "verbatim": 84,
+        "words": 480
+      },
+      "ru": {
+        "edits": 106,
+        "utterances": 134,
+        "verbatim": 84,
+        "words": 498
+      }
+    },
+    "v6": {
+      "kk": {
+        "edits": 181,
+        "utterances": 25,
+        "verbatim": 0,
+        "words": 210
+      },
+      "ru": {
+        "edits": 214,
+        "utterances": 25,
+        "verbatim": 0,
+        "words": 224
+      }
+    }
+  },
+  "limits": [
+    "Archived production Vosk pipeline versus raw multilingual GigaAM CTC and a diagnostic application of voice_worker.recognition without alternative passes.",
+    "GigaAM word confidence is an uncalibrated minimum over nonblank letter frames.",
+    "FLEURS covers 48 paired dev prompts, enriched with 18 pairs containing digits. No references, decoded words, or recordings are included for FLEURS.",
+    "Times are descriptive only. Historical Vosk includes worker communication. New timings share a single GigaAM decode and exclude model initialization."
+  ],
+  "n": 414
+}

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru-KZ"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'unsafe-eval'">
+<title>Самғай • Помощник избирателя</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}#languages button[aria-pressed=true]{background:#15435a;color:white}#msg,#diag{overflow-wrap:anywhere}html{font:21px/1.5 system-ui,sans-serif;background:#f3f7f6;color:#102b36}
+body{margin:auto;max-width:60rem;padding:1.3rem 5%}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem}
+header{border-bottom:2px solid #bdcfca;padding-bottom:.9rem}
+strong{font-size:1.35rem}#mode{background:#ffdf88;color:#412800;padding:.18rem .65rem;border-radius:.4rem}
+button,input,select,textarea{font:inherit;color:inherit;padding:.45rem .75rem;background:white;border:2px solid #406565;border-radius:.5rem;max-width:100%}
+button,summary{cursor:pointer}button:hover{background:#d2f5ef}button:disabled{opacity:.65}
+:focus-visible{outline:5px solid #b44100;outline-offset:4px}
+#state{color:#00584e;font-weight:bold;font-size:1.25rem;margin:1.2rem 0 .45rem}
+#state:before{content:"";display:inline-block;width:.7em;height:.7em;border-radius:100%;background:currentColor;margin-right:.55em}
+#answer{white-space:pre-wrap;font-size:1.54rem;line-height:1.4;min-height:5em;margin:.3rem 0 1rem;overflow-wrap:anywhere}
+#talk{background:#00584e;color:white;border:none;width:100%;font-size:1.42rem;font-weight:bold;padding:.75rem}
+#talk:hover{background:#003c36}
+nav{margin:.85rem 0}details{padding:.6rem 0;border-bottom:1px solid #bdcfca}
+label{display:block;margin:.45rem 0}input[type=checkbox]{width:1.1rem;height:1.1rem}
+input:not([type=checkbox]),textarea{width:100%}#err{color:#922a08}
+#diag,footer{font-size:.88rem;color:#34535b;margin:.7rem 0}
+#edit details{background:white;padding:.7rem;margin:.45rem 0}
+#edit details details{background:#edf4f2}
+#msg{font-weight:bold}
+</style></head>
+<body>
+<header><strong>Самғай</strong><span id="mode">Запуск</span><div><button aria-label="Уменьшить текст" id="less">А−</button> <button aria-label="Увеличить текст" id="more">А+</button></div></header>
+<div id="err" role="alert"></div>
+<main id="visitor">
+<nav id="languages" aria-label="Тіл / Язык"><button lang="kk-KZ" data-q="Қазақша">1 · Қазақша</button><button lang="ru-KZ" data-q="Русский">2 · Русский</button></nav>
+<div id="state" aria-live="off">Подготовка базы</div>
+<div id="answer" tabindex="0" aria-label="Ответ" aria-live="off"></div>
+<button disabled id="talk">Задать вопрос · Пробел</button>
+<nav><button data-q="помощь">F1 Справка</button><button data-q="повтори">F2 Повторить</button><button data-q="назови источник">F6 Источник</button><button data-q="завершить сеанс">F8 Завершить</button></nav>
+<details id="typing"><summary>Ввести вопрос · F10</summary>
+<form id="question" autocomplete="off"><label>Ваш вопрос<input id="q" maxlength="400" spellcheck="false" autocorrect="off"></label><button>Спросить</button></form></details>
+<details><summary>Чтение и звук</summary>
+<nav><button data-q="пауза">Пауза</button><button data-q="предыдущий">← Назад</button><button data-q="следующий">Вперёд →</button><button data-q="продолжи">F3 Продолжить</button><button data-q="медленнее">F4 Медленнее</button><button data-q="быстрее">F5 Быстрее</button><button data-q="прочитай полностью">F7 Полностью</button><button data-q="приветствие">F9 Приветствие</button></nav>
+<label><input type="checkbox" id="mute"> Только экранный диктор, без голоса приложения</label></details>
+<details id="training" hidden><summary>Проверка доступности</summary>
+<button data-guide="start" id="beginGuide" aria-keyshortcuts="0">0 Начать задания</button>
+<div id="scores" hidden>
+<p id="guideText" tabindex="0"></p>
+<nav aria-describedby="guideText">
+<button data-guide="repeat" aria-keyshortcuts="0">0 Повторить задание</button>
+<button data-guide="pass" id="guideYes" aria-keyshortcuts="3" disabled>3 Да</button>
+<button data-guide="fail" id="guideNo" aria-keyshortcuts="4">4 Нет</button>
+<button data-guide="save" id="guideSave" aria-keyshortcuts="5" hidden>5 Согласен сохранить оценки</button>
+<button data-guide="cancel" aria-keyshortcuts="6">6 Выйти без сохранения</button>
+</nav></div></details>
+<details id="login"><summary>Для сотрудника</summary>
+<form id="auth" autocomplete="off"><label>Пароль сотрудника<input id="pw" type="password" autocomplete="off"></label><label hidden id="confirm">Повторите новый пароль (от 12 символов)<input id="again" type="password" autocomplete="off"></label><button id="signin">Войти</button></form></details>
+</main>
+<section id="admin" hidden>
+<h1>Материалы участка</h1>
+<nav><button id="exit">Вернуться к вопросам</button><button id="audio">Проверить звук и модели</button></nav>
+<button id="changeMode">Сменить режим</button>
+<details><summary>Микрофон и наушники</summary>
+<label>Микрофон <select id="input"></select></label><label>Наушники <select id="output"></select></label>
+<label><input id="wake" type="checkbox"> Слушать имя «Самғау» в ожидании</label><label><input id="barge" type="checkbox"> Разрешить голосовое прерывание в наушниках</label><button id="devices">Применить</button></details>
+<label>Язык материала <select id="language"><option value="">Автоматически</option><option value="kk">Қазақша</option><option value="ru">Русский</option></select></label>
+<label>Общий код пары RU / KK<input id="pair"></label>
+<label>Отпечаток издателя SHA-256 для переноса<input id="trusted" autocomplete="off"></label>
+<label>Тип файла <select id="kind"><option value="law">Документ</option><option value="faq">FAQ</option><option value="stations">Участки</option><option value="candidates">Кандидаты</option><option value="bundle">Перенос базы JSON</option></select></label>
+<nav><button id="import">Открыть файл</button><button id="export">Экспорт версии</button><button id="rollback">Откат</button></nav>
+<p role="status" id="msg"></p>
+<p role="status" id="pairs"></p><div id="edit"></div>
+<label><input id="approve" type="checkbox"> Я проверил структуру, источники, даты и утверждаю публикацию</label>
+<nav><button id="check">Проверить</button><button id="publish">Опубликовать</button></nav>
+</section>
+<footer><span id="version"></span> <span id="diag"></span></footer>
+<script>
+const $=id=>document.getElementById(id)
+let draft,admin=false,size=21,kk=false,mode,version,guide=false,st,missing=false,unavailable=false
+let guideStep=0, guideConsent=false
+const lex={
+"Уменьшить текст":"Мәтінді кішірейту","Увеличить текст":"Мәтінді үлкейту","Ответ":"Жауап","Только экранный диктор, без голоса приложения":"Тек экран дикторы, қолданба дауысын өшіру","Для сотрудника":"Қызметкерге","Пароль сотрудника":"Қызметкер құпиясөзі","Повторите новый пароль (от 12 символов)":"Жаңа құпиясөзді қайталаңыз (кемі 12 таңба)","Войти":"Кіру",
+"F1 Справка":"F1 Көмек","F2 Повторить":"F2 Қайталау","F6 Источник":"F6 Дереккөз","F8 Завершить":"F8 Аяқтау","F3 Продолжить":"F3 Жалғастыру","F4 Медленнее":"F4 Баяу","F5 Быстрее":"F5 Жылдам","F7 Полностью":"F7 Толық оқу","F9 Приветствие":"F9 Сәлемдесу","Пауза":"Кідіріс","← Назад":"← Алдыңғы","Вперёд →":"Келесі →","Ввести вопрос · F10":"Сұрақ жазу · F10","Ваш вопрос":"Сұрағыңыз","Спросить":"Сұрау","Чтение и звук":"Оқу мен дыбыс",
+"Проверка доступности":"Қолжетімділікті тексеру","0 Начать задания":"0 Тапсырмаларды бастау","0 Повторить задание":"0 Тапсырманы қайталау","3 Да":"3 Иә","4 Нет":"4 Жоқ","5 Согласен сохранить оценки":"5 Бағаларды сақтауға келісемін","6 Выйти без сохранения":"6 Сақтамай шығу",
+"Материалы участка":"Учаске материалдары","Вернуться к вопросам":"Сұрақтарға оралу","Проверить звук и модели":"Дыбыс пен модельдерді тексеру","Язык материала":"Материал тілі","Автоматически":"Автоматты түрде","Общий код пары RU / KK":"RU / KK жұбының ортақ коды","Отпечаток издателя SHA-256 для переноса":"Көшіруге арналған баспагердің SHA-256 кілт таңбасы","Микрофон и наушники":"Микрофон мен құлаққап","Наушники":"Құлаққап","Слушать имя «Самғау» в ожидании":"Күту кезінде «Самғау» атауын тыңдау","Разрешить голосовое прерывание в наушниках":"Құлаққапта дауыспен тоқтатуға рұқсат беру","Применить":"Қолдану","Тип файла":"Файл түрі","Документ":"Құжат","Участки":"Учаскелер","Кандидаты":"Кандидаттар","Перенос базы JSON":"JSON базасын көшіру","Открыть файл":"Файлды ашу","Экспорт версии":"Нұсқаны экспорттау","Откат":"Кері қайтару","Я проверил структуру, источники, даты и утверждаю публикацию":"Құрылымды, дереккөздер мен күндерді тексердім, жариялауды бекітемін","Проверить":"Тексеру","Опубликовать":"Жариялау",
+"Слушаю":"Тыңдап тұрмын","Готово":"Дайын","Ищу ответ":"Жауап іздеп жатырмын","Читаю":"Оқып жатырмын","Распознаю":"Сөзді танып жатырмын","Подготовка микрофона":"Микрофонды дайындау","Ошибка":"Қате"
+}
+const originals=[]
+const tree=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+while(tree.nextNode()){
+ const node=tree.currentNode,key=node.nodeValue.trim()
+ if(Object.hasOwn(lex,key))originals.push([node,key])
+}
+const tr=(ru,kz)=>kk?kz:ru
+function localize(lang){
+ kk=lang==='kk';document.documentElement.lang=kk?'kk-KZ':'ru-KZ'
+ for(const [n,k] of originals)n.nodeValue=tr(k,lex[k])+' '
+ for(const [id,k] of [['less','Уменьшить текст'],['more','Увеличить текст'],['answer','Ответ']])$(id).setAttribute('aria-label',tr(k,lex[k]))
+ for(const b of $('languages').children)b.setAttribute('aria-pressed',String(b.lang===lang+'-KZ'))
+ $('signin').textContent=$('confirm').hidden?tr('Войти','Кіру'):tr('Создать пароль','Құпиясөз жасау')
+ $('mode').textContent=mode==='demo'?tr('Учебные данные','Оқу деректері'):tr('Рабочая база','Жұмыс базасы')
+ $('changeMode').textContent=mode==='demo'?tr('Открыть рабочую базу','Жұмыс базасын ашу'):tr('Открыть учебную базу','Оқу базасын ашу')
+ $('training').hidden=mode!=='demo'
+ $('version').textContent=tr('Версия ','Нұсқа ')+version
+}
+
+let bridgeQueue=Promise.resolve()
+const post=(op,extra={})=>{
+ $('err').textContent=''
+ const data={op,...extra}
+ if(window.webkit?.messageHandlers?.bridge)window.webkit.messageHandlers.bridge.postMessage(data)
+ else bridgeQueue=bridgeQueue.then(()=>window.pywebview.api.post(data)).catch(()=>{
+  $('err').textContent='Байланыс үзілді. Қолданбаны қайта ашыңыз. Связь потеряна. Откройте приложение заново.'
+ })
+}
+// Keep a follow-up keystroke behind the language acknowledgement. Only the
+// latest follow-up survives. Cancellation and session end are always immediate.
+let switching=null, deferred=null, switchTimer
+function discardPending(){
+ clearTimeout(switchTimer)
+ switching=deferred=null
+}
+function ask(q){
+ const lang=q==='Қазақша'?'kk':q==='Русский'?'ru':null
+ if(q==='esc'||q==='завершить сеанс'||lang)discardPending()
+ if(lang){
+  switching=lang
+  switchTimer=setTimeout(()=>{
+   discardPending()
+   $('err').textContent='Тілді қайта таңдаңыз. Выберите язык ещё раз.'
+  },10000)
+ }else if(switching){
+  deferred={q}
+  return
+ }
+ post('query',q===undefined?{}:{q})
+}
+function resolveLanguage(e){
+ if(e.admin!==undefined||e.error||e.action==='finish'){discardPending();return}
+ if(switching&&e.action==='switch'&&e.lang===switching){
+  const follow=deferred
+  discardPending()
+  if(follow?.guide)guideAction(follow.guide)
+  else if(follow)ask(follow.q)
+ }
+}
+function guideAction(value){
+ if(admin||mode!=='demo'||(value!=='start'&&!guide))return
+ if(value==='save'&&(!guideConsent||st!=='Готово'))return
+ if(value==='cancel')discardPending()
+ else if(switching){deferred={guide:value};return}
+ post('guide',{value,step:guideStep})
+ $('talk').focus()
+}
+const commands=['помощь','повтори','продолжи','медленнее','быстрее','назови источник','прочитай полностью','завершить сеанс','приветствие']
+function receive(e){
+ if(e.setup!==undefined)$('confirm').hidden=!e.setup
+ if(e.mode)mode=e.mode
+ if(e.version!==undefined)version=e.version
+ if(e.mode||e.lang!==undefined||e.version!==undefined)localize(e.lang??(kk?'kk':'ru'))
+ if(e.guide!==undefined){
+  guide=e.guide
+  guideStep=e.guideStep
+  guideConsent=guide&&e.guideConsent
+  $('training').open=guide
+  $('scores').hidden=!guide
+  $('beginGuide').hidden=guide
+  $('guideText').textContent=guide?e.guideText:''
+  $('guideYes').hidden=$('guideNo').hidden=guideConsent
+  $('guideYes').disabled=!e.guideReady
+  $('guideSave').hidden=!guideConsent
+ }
+ if(e.devices){
+  for(const k of ['input','output']){
+   $(k).replaceChildren(new Option(tr("Системное","Жүйелік"),''))
+   for(const d of e.devices[k])$(k).add(new Option(d.name,d.id))
+   $(k).value=e.settings[k+'_id']??''
+  }
+  for(const k of ['wake','barge'])$(k).checked=e.settings[k]
+ }
+ if(e.pairs)$('pairs').textContent=e.pairs.length?tr('Сверьте пары · ','Жұптарды тексеріңіз · ')+e.pairs.join(', '):tr('Структура пар совпадает','Жұптардың құрылымы сәйкес')
+ if(e.diag)$('diag').textContent=e.diag
+
+ if(e.admin!==undefined){$('again').value='';$('trusted').value='';$('pair').value='';
+  admin=e.admin
+  $('admin').hidden=!admin;$('visitor').hidden=admin
+  $('talk').disabled=false
+  for(const id of ['state','answer'])$(id).setAttribute('aria-live','off')
+  $('login').open=false
+  if(!admin){$('msg').textContent='';$('approve').checked=false;draft=null;$('edit').replaceChildren();$('mute').checked=false;$('talk').focus()}
+  else $('exit').focus()
+ }
+ if(e.mute!==undefined){$('mute').checked=e.mute;missing=e.missing
+  for(const id of ['state','answer'])$(id).setAttribute('aria-live',e.mute?'polite':'off')
+ }
+ if(e.unavailable!==undefined)unavailable=e.unavailable
+ if(e.status){
+  st=e.status==='Тыңдап тұрмын'?'Слушаю':e.status
+  $('state').textContent=(missing||unavailable)&&st==='Готово'?tr('Доступен только текст','Тек мәтін қолжетімді'):tr(st,lex[st]||st)
+  $('talk').textContent=(st==='Слушаю'?tr('Завершить запись','Жазуды тоқтату'):st==='Читаю'?tr('Прервать и спросить','Тоқтатып сұрау'):tr('Задать вопрос','Сұрақ қою'))+tr(' · Пробел',' · Бос орын')
+ }
+ $('guideSave').disabled=!guideConsent||st!=='Готово'
+ if(e.clear){$('q').value='';$('pw').value='';$('again').value=''}
+ if(e.text!==undefined){$('answer').textContent=e.text;if(e.text)window.scrollTo(0,0)}
+ if(e.error)$('err').textContent=e.error
+ if(e.msg)$('msg').textContent=e.msg
+ if(e.draft){draft=e.draft;render()}
+ resolveLanguage(e)
+}
+$('talk').onclick=()=>ask()
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{ask(b.dataset.q);$('talk').focus()})
+$('mute').onchange=()=>{
+ discardPending()
+ for(const id of ['state','answer'])$(id).setAttribute('aria-live',$('mute').checked?'polite':'off')
+ post('mute',{value:$('mute').checked})
+}
+$('auth').onsubmit=e=>{e.preventDefault();post($('confirm').hidden?'login':'setup',{password:$('pw').value,again:$('again').value});$('again').value='';$('pw').value=''}
+$('question').onsubmit=e=>{e.preventDefault();if($('q').value.trim())ask($('q').value);$('q').value='';$('typing').open=false;$('talk').focus()}
+for(const id of ['less','more'])$(id).onclick=()=>document.documentElement.style.fontSize=(size=Math.max(18,Math.min(48,size+(id==='less'?-3:3))))+'px'
+document.addEventListener('keydown',e=>{
+ if(admin){if(e.key==='Tab'||e.key==='Enter'||e.target.matches('input,textarea,select'))post('touch');return}
+ if($('talk').disabled||e.ctrlKey||e.metaKey||e.altKey)return
+ if(e.key==='F8'){e.preventDefault();if(!e.repeat)ask(commands[7]);$('typing').open=false;$('talk').focus();return}
+ if(e.key==='Escape'){e.preventDefault();ask('esc');$('q').value='';$('pw').value='';$('talk').focus();return}
+ if(e.target.matches('input,textarea,select')){post('touch');return}
+ if(['1','2','ArrowLeft','ArrowRight','Pause'].includes(e.key)){
+  e.preventDefault();$('talk').focus();if(!e.repeat)ask({'1':'Қазақша','2':'Русский',ArrowLeft:'предыдущий',ArrowRight:'следующий',Pause:'пауза'}[e.key]);return
+ }
+ if(mode==='demo'&&(e.key==='0'||guide&&/^[3456]$/.test(e.key))){
+  e.preventDefault()
+  if(!e.repeat)guideAction(e.key==='0'?(guide?'repeat':'start'):['pass','fail','save','cancel'][+e.key-3])
+  return
+ }
+ if(e.target.matches('[data-guide]')&&e.code==='Space')return
+ if(e.code==='Space'&&(!e.target.matches('button,summary')||e.target===$('talk')||st==='Читаю'||st==='Слушаю')){
+  e.preventDefault();if(!e.repeat)ask();return
+ }
+ if(e.key==='F10'){e.preventDefault();$('typing').open=true;$('q').focus();return}
+ if(/^F[1-9]$/.test(e.key)){e.preventDefault();if(!e.repeat)ask(commands[+e.key.slice(1)-1]);return}
+ if(e.key==='Enter'&&/^(Через тридцать|Сеанс отыз)/.test($('answer').textContent)){e.preventDefault();ask('приветствие');return}
+ post('touch')
+})
+$('changeMode').onclick=()=>post('mode')
+$('devices').onclick=()=>post('devices',{input_id:$('input').value,output_id:$('output').value,wake:$('wake').checked,barge:$('barge').checked})
+document.querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>guideAction(b.dataset.guide))
+const kz={url:'Дереккөздің URL мекенжайы',lang:'Тіл коды (ru, kk)',id:'Код',source:'Дереккөз',edition:'Редакция',start:'Басталуы',end:'Соңғы күні',enabled:'Қосулы',city:'Қала',number:'Учаске нөмірі',offset:'UTC айырмасы, минут',election:'Сайлау',district:'Округ',name:'Аты-жөні',questions:'Сұрақтар | арқылы',answer:'Қысқа жауап',ref:'Құжат коды',article:'Бап',point:'Тармақ',sub:'Тармақша',line:'Жол',title:'Тақырып',chapter:'Тарау',note:'Ескерту (1 немесе бос)',text:'Мәтін',address:'Мекенжай',info:'Қосымша',pair:'Жұп',key:'Жазба коды',status:'Мәртебе',campaign:'Науқан коды',nominated:'Ұсынылды',publisher:'Баспагер',received:'Алынған күні'}
+const names={url:'URL источника',lang:'Код языка (ru, kk)',pair:'Пара',key:'Код записи',status:'Статус',campaign:'Код кампании',nominated:'Выдвинут',publisher:'Издатель',received:'Получено',city_kk:'Қала · KK',district_kk:'Округ · KK',election_kk:'Сайлау · KK',id:'Код материала',source:'Источник, ссылка или реквизиты',edition:'Редакция',start:'Действует с',end:'По дату включительно',enabled:'Включён',city:'Город',number:'Номер участка',offset:'Смещение UTC в минутах',election:'Выборы',district:'Округ',name:'Имя',questions:'Вопросы через |',answer:'Краткий ответ',ref:'Код документа',article:'Статья',point:'Пункт',sub:'Подпункт',line:'Строка',title:'Заголовок',chapter:'Глава',note:'Исключено или сноска (1 либо пусто)',text:'Текст',address:'Адрес',info:'Дополнительно'}
+function add(p,tag,s=''){let a=document.createElement(tag);a.textContent=s;p.append(a);return a}
+function fields(p,obj){
+ for(let k of Object.keys(obj)){
+  if(!Object.hasOwn(names,k))continue
+  const l=add(p,'label',tr(names[k],kz[k]||names[k])+' '),i=add(l,['text','answer','questions'].includes(k)?'textarea':'input')
+  if(['enabled','nominated'].includes(k)){i.type='checkbox';i.checked=obj[k]}
+  else{if(['edition','start','end'].includes(k))i.type='date';i.value=obj[k]}
+  i.oninput=()=>{obj[k]=['enabled','nominated'].includes(k)?i.checked:k==='offset'?Number(i.value):i.value;$('approve').checked=false}
+ }
+}
+function render(){
+ $('approve').checked=false
+ const box=$('edit');box.replaceChildren()
+ add(box,'h2',tr('Текущий участок и кампания','Учаске мен науқан'));fields(box,draft)
+ draft.materials.forEach(m=>{
+  const block=add(box,'details')
+  add(block,'summary',m.id+' · '+m.type+' · '+m.rows.length+tr(' записей · ',' жазба · ')+m.edition+' · '+(m.enabled?tr('включён','қосулы'):tr('отключён','өшірулі')))
+  fields(block,m)
+  if(m.sha256)add(block,'div','SHA-256 '+m.sha256).style.overflowWrap='anywhere'
+  if(m.original){let o=add(block,'details');add(o,'summary',tr('Извлечённый оригинал','Түпнұсқа'));add(o,'div',m.original).style.whiteSpace='pre-wrap'}
+  let list=add(block,'div')
+  block.ontoggle=()=>{
+   if(!block.open||list.children.length)return
+   m.rows.forEach((r,j)=>{
+    let row=add(list,'details')
+    add(row,'summary',(j+1)+'. '+(r.review?tr('На пересмотре · ','Қайта тексеру · '):'')+(r.note?tr('Не читается · ','Оқылмайды · '):'')+(r.article?tr('Ст. ','Бап ')+r.article+' ':'')+(r.text||r.title||r.questions||r.name||r.city+' '+r.number).slice(0,120))
+    row.ontoggle=()=>{if(row.open&&row.children.length===1){
+     fields(row,r)
+     if(r.review)add(row,'button',tr('Подтвердить после сверки редакции','Редакцияны тексеріп бекіту')).onclick=()=>{delete r.stamp;delete r.review;render()}
+    }}
+   })
+  }
+ })
+}
+for(const op of ['exit','export','rollback','audio','import','check','publish'])$(op).onclick=()=>{
+ if(op==='publish'&&!$('approve').checked){$('msg').textContent=tr('Требуется явное утверждение','Бекіту қажет');return}
+ post(op,{pair:$('pair').value,trusted:$('trusted').value,lang:$('language').value,data:['import','publish','check'].includes(op)?draft:null,kind:$('kind').value,approve:$('approve').checked})
+}
+if(window.webkit?.messageHandlers?.bridge)post('ready')
+else window.addEventListener('pywebviewready',()=>post('ready'))
+</script></body></html>

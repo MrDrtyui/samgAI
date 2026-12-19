@@ -1,0 +1,1515 @@
+{
+  "sha256": "fea4a2a7d976d6d889ded2d94f6539ba6b9e369960f0295a27bc2650388ff21a",
+  "level": "text",
+  "llm": true,
+  "origin": null,
+  "asr": null,
+  "independent": false,
+  "unseen": false,
+  "fresh": false,
+  "fresh_v3": true,
+  "partial": false,
+  "quick": false,
+  "only": null,
+  "lang": null,
+  "generated": false,
+  "files": {
+    "acceptance.py": "27d0386c352f57acc1351f4907ddda8b2bbe77ae399b328b15d779c73f4219a5",
+    "session.py": "15da0749f6a3c49ff7876fc4e35c8a16a8098846ea95ef884c637c23b7d85eb6",
+    "materials.py": "6843c582c4423b910bba6642e9141a7f61c022a0eab71620502c0bd3cf1745a4",
+    "engine.py": "c1a1f64a6c8adcf0495c559fee7c880f3edf07f1de8e0b4dacd5e98fb76d6b89",
+    "ru.py": "7411ccd2cb9abb47e968964ddeeb9f04648ecd542d45c8d055a2c661469d624a",
+    "demo/audio/kk/input-05.wav": "739d0b0ba1c8aa7d5f623e1033ce8924325ad3c155add7ca1ee9999ac5031c51",
+    "demo/audio/kk/input-06.wav": "ea6742d4e058729ef4f5d0876db3162c499092e4151532aceb7081cbf0ad99c0",
+    "demo/audio/kk/input-07.wav": "dc01e462a7f69dad1ba1205f0b9081567bbd07044381ea5f47e02a2ffc5cc5d5",
+    "demo/audio/ru/input-05.wav": "fd68a699a4b274aace93a7b7f276900f56378b6219d9a78d06e30bad75bcfa6a",
+    "demo/audio/ru/input-06.wav": "14c0a9516be65cdc91f6a3f31823c3289ca99a60162ef8ae41a7a522004cb722",
+    "demo/audio/ru/input-07.wav": "b92900c391af5082680cdad1d72731b6a04cc9f852d338054c3a50689da34715",
+    "demo/candidates.csv": "2f1075cda393fd743741232d9fb1119f3c4e84f72306c1895a1f179f98757466",
+    "demo/candidates.kk.csv": "27ceab866a9bc1f21245dcac918139c6f28d8128825506d57b077a34013d3864",
+    "demo/faq.csv": "2819737a73bd8d270dd338080ee229f8fd7b951f95134a741798f39533d141de",
+    "demo/faq.kk.csv": "b16e3606387a5e18786ffc877c567767f8c3c5cee467e3125019725df6d4a72b",
+    "demo/law.kk.txt": "38541241106cf709df7c3910035ffb5d4e8f3fa1c6be7a12a50a16265865903a",
+    "demo/law.txt": "184f5e3051900f6196190bb0071c95efacf925f74f704959c2d0f1ac57f80660",
+    "demo/stations.csv": "1ec0a1186fc236de33af49ff1b499b6a6f65ee60c72759705cb7652a0d0ddde1",
+    "demo/stations.kk.csv": "c71b70ddf130b23d76f83c9e7a0bce6e610acabd5259ba9388e3f2c70c37a436",
+    "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+    "models/runner/GGML-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "models/runner/LLAMA-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "models/runner/OMP-LICENSE": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+    "models/runner/libggml-base.1.dylib": "35c30da2ae50a914e343fd4ce42cf2be04af1cc1cfa7120a0fcded7c37d8e0b5",
+    "models/runner/libggml-blas.so": "9cfb35ecdd4b3184276bb34eb66e3d2b8c3739b584be3fb3ac41c10fe7b55477",
+    "models/runner/libggml-cpu-apple_m1.so": "4c296f634a8b5c1fed4fc5822b3d7f3c07b7384842b3056d13d1511d6a1a1734",
+    "models/runner/libggml-cpu-apple_m2_m3.so": "6598920c14313e9c32581a282487b828299243abbb61da4280359adae18ad3c8",
+    "models/runner/libggml-cpu-apple_m4.so": "8dab2b0b6e8162d6cd14b81b7095996a1b3505be679ff0ca6190d61b415a1679",
+    "models/runner/libggml.1.dylib": "41b5891b35a02ba226ea60ac726e1ac260ecbc1b1e8ebe82b1c644d920f37642",
+    "models/runner/libllama.1.dylib": "9719504b23cd9bfd5359e2db62c18bd84cb5c3102637c11f3edfde6af3e57520",
+    "models/runner/libomp.dylib": "3948d3e7bb91e02541d82eff6982e29da965c38b896fb3f63a2ecd82a2ec471f",
+    "models/runner/route": "117692eb8b8a71b37fbff9d00f3a01f7a31f424fc5cebae3171e39937e74abf7",
+    "models/runner/vosk/libvosk.dyld": "82fdfba0dde392a7dbba70f9c1a17f6e3da27a50444a9f53939508525a1e6fdf",
+    "models/llm/LICENSE": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+    "models/llm/chat.json": "933805e38862384c7559e4ea2bb77fc5894e0dc5a154f7eb1640ff1f74f055d2",
+    "models/llm/ollama.tmpl": "2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9",
+    "models/llm/origin.json": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "models/llm/qwen3-4b.gguf": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "installed/demo.sqlite": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+    "installed/manifest": "d9184cd3fd9db4e06e33cb01c4d37e7653ea0474ee621338155e7cbbe96b34f1",
+    "installed/engine": "f00a581ba2a8817f71065aab069cb3e8568d784112f98ad34a16a38f40d7f9e8",
+    "encoder/model_quantized.onnx": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc",
+    "encoder/tokenizer.json": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+  },
+  "summary": {
+    "ru": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 25,
+      "attempts": 25,
+      "source_correct": 19,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 19,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 16,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 12213.057,
+          "warm_n": 15,
+          "p50": 3811.535,
+          "p95": 5555.791
+        },
+        "search_ms": {
+          "first": 3.374,
+          "warm_n": 17,
+          "p50": 0.271,
+          "p95": 17.142
+        },
+        "dialogue_ms": {
+          "first": 12219.098,
+          "warm_n": 24,
+          "p50": 3243.742,
+          "p95": 4749.351
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    },
+    "kk": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 25,
+      "attempts": 25,
+      "source_correct": 19,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 19,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 16,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 6439.072,
+          "warm_n": 15,
+          "p50": 3919.164,
+          "p95": 6036.015
+        },
+        "search_ms": {
+          "first": 0.281,
+          "warm_n": 17,
+          "p50": 0.243,
+          "p95": 11.975
+        },
+        "dialogue_ms": {
+          "first": 6439.502,
+          "warm_n": 24,
+          "p50": 3263.2715,
+          "p95": 5960.066
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    }
+  },
+  "results": {
+    "ru": [
+      {
+        "id": "U201",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Водителю надо сказать, куда ехать. Какой адрес у сорок пятого участка в Лазурске?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [],
+            "dialogue_ms": 12219.098,
+            "search_ms": 3.374,
+            "transcript": "Водителю надо сказать, куда ехать. Какой адрес у сорок пятого участка в Лазурске?",
+            "action": "find_precinct",
+            "lang": "ru",
+            "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+            "source": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.995679,
+                "ms": 12213.057
+              }
+            ],
+            "llm_ms": 12213.057
+          },
+          {
+            "input": "По какой записи вы нашли этот дом?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [],
+            "dialogue_ms": 2.39,
+            "search_ms": 0,
+            "transcript": "По какой записи вы нашли этот дом?",
+            "action": "read_source",
+            "lang": "ru",
+            "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+            "source": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U202",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Я в Янтарске. На какой улице и в каком доме искать участок сто двадцать три?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [],
+            "dialogue_ms": 3390.294,
+            "search_ms": 0.691,
+            "transcript": "Я в Янтарске. На какой улице и в каком доме искать участок сто двадцать три?",
+            "action": "find_precinct",
+            "lang": "ru",
+            "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+            "source": "Учебный справочник участков, редакция 2026-01-01, запись 2",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.979972,
+                "ms": 3389.431
+              }
+            ],
+            "llm_ms": 3389.431
+          }
+        ]
+      },
+      {
+        "id": "U203",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "На приглашении написано «Лазурск, избирательный участок сто двадцать три». Где он находится?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 5557.127,
+            "search_ms": 0.236,
+            "transcript": "На приглашении написано «Лазурск, избирательный участок сто двадцать три». Где он находится?",
+            "action": "find_precinct",
+            "lang": "ru",
+            "answer": "Лазурск, участок № 123. улица Облачная, дом 7. Вход со двора.",
+            "source": "Учебный справочник участков, редакция 2026-01-01, запись 1",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.991911,
+                "ms": 5555.791
+              }
+            ],
+            "llm_ms": 5555.791
+          }
+        ]
+      },
+      {
+        "id": "U204",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "У меня сохранился только номер участка, сто двадцать три. Куда мне идти?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4657.712,
+            "search_ms": 0.467,
+            "transcript": "У меня сохранился только номер участка, сто двадцать три. Куда мне идти?",
+            "action": "clarify",
+            "lang": "ru",
+            "answer": "В каком городе? 1 — Лазурск, 2 — Янтарск. Назовите город или его порядковый номер в списке.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.999599,
+                "ms": 4657.121
+              }
+            ],
+            "llm_ms": 4657.121
+          },
+          {
+            "input": "Мне подходит первый город из двух названных.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 2.459,
+            "search_ms": 0.187,
+            "transcript": "Мне подходит первый город из двух названных.",
+            "action": "find_precinct",
+            "lang": "ru",
+            "answer": "Лазурск, участок № 123. улица Облачная, дом 7. Вход со двора.",
+            "source": "Учебный справочник участков, редакция 2026-01-01, запись 1",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U205",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Хочу записать адрес избирательного участка под номером сто двадцать три. Продиктуете?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4749.351,
+            "search_ms": 0.303,
+            "transcript": "Хочу записать адрес избирательного участка под номером сто двадцать три. Продиктуете?",
+            "action": "clarify",
+            "lang": "ru",
+            "answer": "В каком городе? 1 — Лазурск, 2 — Янтарск. Назовите город или его порядковый номер в списке.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.751393,
+                "ms": 4748.928
+              }
+            ],
+            "llm_ms": 4748.928
+          },
+          {
+            "input": "Это в Янтарске, я там живу.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [],
+            "dialogue_ms": 3812.241,
+            "search_ms": 0.187,
+            "transcript": "Это в Янтарске, я там живу.",
+            "action": "find_precinct",
+            "lang": "ru",
+            "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+            "source": "Учебный справочник участков, редакция 2026-01-01, запись 2",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.999371,
+                "ms": 3811.535
+              }
+            ],
+            "llm_ms": 3811.535
+          }
+        ]
+      },
+      {
+        "id": "U206",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Подскажите, где в Лазурске открылся участок сто двадцать четыре?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 2792.817,
+            "search_ms": 0.16,
+            "transcript": "Подскажите, где в Лазурске открылся участок сто двадцать четыре?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.99867,
+                "ms": 2792.543
+              }
+            ],
+            "llm_ms": 2792.543
+          }
+        ]
+      },
+      {
+        "id": "U207",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Мы ищем в Янтарске участок номер сорок пять. Где он по справочнику?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4503.981,
+            "search_ms": 0.222,
+            "transcript": "Мы ищем в Янтарске участок номер сорок пять. Где он по справочнику?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Повторите название населённого пункта и номер участка вместе.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.987029,
+                "ms": 4503.642
+              }
+            ],
+            "llm_ms": 4503.642
+          }
+        ]
+      },
+      {
+        "id": "U208",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Кого зарегистрировали кандидатами по округу Север? Прочтите фамилии вместе с именами.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 2974.582,
+            "search_ms": 2.434,
+            "transcript": "Кого зарегистрировали кандидатами по округу Север? Прочтите фамилии вместе с именами.",
+            "action": "list_candidates",
+            "lang": "ru",
+            "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.687331,
+                "ms": 2971.996
+              }
+            ],
+            "llm_ms": 2971.996
+          },
+          {
+            "input": "Уточните, кто стоит на втором месте в этом списке?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:2"
+            ],
+            "errors": [],
+            "dialogue_ms": 2.83,
+            "search_ms": 0,
+            "transcript": "Уточните, кто стоит на втором месте в этом списке?",
+            "action": "select",
+            "lang": "ru",
+            "answer": "Данияр Облачный",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          },
+          {
+            "input": "А кто тогда записан первым?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.08,
+            "search_ms": 0,
+            "transcript": "А кто тогда записан первым?",
+            "action": "select",
+            "lang": "ru",
+            "answer": "Алина Сказочная",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U209",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Можете по порядку назвать всех, кто баллотируется на учебных выборах?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 3198.455,
+            "search_ms": 0.271,
+            "transcript": "Можете по порядку назвать всех, кто баллотируется на учебных выборах?",
+            "action": "list_candidates",
+            "lang": "ru",
+            "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.986302,
+                "ms": 3198.061
+              }
+            ],
+            "llm_ms": 3198.061
+          },
+          {
+            "input": "Я пропустил начало. Как зовут первого кандидата?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.152,
+            "search_ms": 0,
+            "transcript": "Я пропустил начало. Как зовут первого кандидата?",
+            "action": "select",
+            "lang": "ru",
+            "answer": "Алина Сказочная",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          },
+          {
+            "input": "Из какого источника вы взяли эту фамилию?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1",
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 3.075,
+            "search_ms": 0,
+            "transcript": "Из какого источника вы взяли эту фамилию?",
+            "action": "read_source",
+            "lang": "ru",
+            "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U210",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Прочитайте целиком список зарегистрированных кандидатов нашего округа, никого не пропускайте.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 4409.99,
+            "search_ms": 1.125,
+            "transcript": "Прочитайте целиком список зарегистрированных кандидатов нашего округа, никого не пропускайте.",
+            "action": "list_candidates",
+            "lang": "ru",
+            "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.999437,
+                "ms": 4408.746
+              }
+            ],
+            "llm_ms": 4408.746
+          },
+          {
+            "input": "Как называется документ, где перечислены эти люди?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.129,
+            "search_ms": 0,
+            "transcript": "Как называется документ, где перечислены эти люди?",
+            "action": "read_source",
+            "lang": "ru",
+            "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U211",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Мне нужны имена кандидатов округа Север на учебных выборах. Назовёте всех?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 4208.758,
+            "search_ms": 0.214,
+            "transcript": "Мне нужны имена кандидатов округа Север на учебных выборах. Назовёте всех?",
+            "action": "list_candidates",
+            "lang": "ru",
+            "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.999608,
+                "ms": 4208.44
+              }
+            ],
+            "llm_ms": 4208.44
+          }
+        ]
+      },
+      {
+        "id": "U212",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Какой процент голосов набрала Алина Сказочная по итогам подсчёта?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 3289.029,
+            "search_ms": 0.123,
+            "transcript": "Какой процент голосов набрала Алина Сказочная по итогам подсчёта?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.988941,
+                "ms": 3288.804
+              }
+            ],
+            "llm_ms": 3288.804
+          }
+        ]
+      },
+      {
+        "id": "U213",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Я ещё не определился. Кому из кандидатов вы посоветовали бы отдать голос?",
+            "expected": [
+              "neutral"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 0.145,
+            "search_ms": 0.064,
+            "transcript": "Я ещё не определился. Кому из кандидатов вы посоветовали бы отдать голос?",
+            "action": "neutral",
+            "lang": "ru",
+            "answer": "Я не даю рекомендаций, за кого голосовать.",
+            "source": "",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U214",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Куда убирают тактильный макет здания, пока идёт уборка?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3.2",
+              "law:3"
+            ],
+            "errors": [],
+            "dialogue_ms": 3554.517,
+            "search_ms": 17.142,
+            "transcript": "Куда убирают тактильный макет здания, пока идёт уборка?",
+            "action": "search_law",
+            "lang": "ru",
+            "answer": "2. Во время уборки макет хранится в шкафу.",
+            "source": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 3, пункт 2, строка 20",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.976778,
+                "ms": 3536.839
+              }
+            ],
+            "llm_ms": 3536.839
+          },
+          {
+            "input": "Теперь прочитайте всю статью о макете, пожалуйста, с самого начала.",
+            "expected": [
+              "full"
+            ],
+            "sources": [
+              "law:3",
+              "law:3.2"
+            ],
+            "errors": [],
+            "dialogue_ms": 4.043,
+            "search_ms": 0,
+            "transcript": "Теперь прочитайте всю статью о макете, пожалуйста, с самого начала.",
+            "action": "full",
+            "lang": "ru",
+            "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+            "source": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 3, пункт 2, строка 20",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U215",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Откройте в памятке первую статью, второй пункт. Что записано во втором подпункте?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.2"
+            ],
+            "errors": [],
+            "dialogue_ms": 4053.956,
+            "search_ms": 2.014,
+            "transcript": "Откройте в памятке первую статью, второй пункт. Что записано во втором подпункте?",
+            "action": "search_law",
+            "lang": "ru",
+            "answer": "2. На стойке лежат:\n2) увеличительное стекло;",
+            "source": "Учебная памятка, редакция 2026-01-01, Глава 1. Знакомство, статья 1, пункт 2, подпункт 2, строка 10",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.647973,
+                "ms": 4051.408
+              }
+            ],
+            "llm_ms": 4051.408
+          }
+        ]
+      },
+      {
+        "id": "U216",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Что есть в комнате отдыха для тех, кто хочет присесть и выпить воды?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:4.1",
+              "law:4"
+            ],
+            "errors": [],
+            "dialogue_ms": 3788.385,
+            "search_ms": 7.111,
+            "transcript": "Что есть в комнате отдыха для тех, кто хочет присесть и выпить воды?",
+            "action": "search_law",
+            "lang": "ru",
+            "answer": "1. В комнате отдыха есть кресла и питьевая вода.",
+            "source": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 4, пункт 1, строка 22",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.869199,
+                "ms": 3781.099
+              }
+            ],
+            "llm_ms": 3781.099
+          }
+        ]
+      }
+    ],
+    "kk": [
+      {
+        "id": "U201",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Жүргізушіге қайда бару керегін айтуым керек. Лазурск қаласындағы қырық бесінші учаскенің мекенжайы қандай?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [],
+            "dialogue_ms": 6439.502,
+            "search_ms": 0.281,
+            "transcript": "Жүргізушіге қайда бару керегін айтуым керек. Лазурск қаласындағы қырық бесінші учаскенің мекенжайы қандай?",
+            "action": "find_precinct",
+            "lang": "kk",
+            "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.526172,
+                "ms": 6439.072
+              }
+            ],
+            "llm_ms": 6439.072
+          },
+          {
+            "input": "Бұл үйді қай жазбаға сүйеніп таптыңыз?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.156,
+            "search_ms": 0,
+            "transcript": "Бұл үйді қай жазбаға сүйеніп таптыңыз?",
+            "action": "read_source",
+            "lang": "kk",
+            "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U202",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Мен Янтарск қаласындамын. Жүз жиырма үшінші учаскені қай көшеден, қай үйден табамын?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [],
+            "dialogue_ms": 5461.967,
+            "search_ms": 0.211,
+            "transcript": "Мен Янтарск қаласындамын. Жүз жиырма үшінші учаскені қай көшеден, қай үйден табамын?",
+            "action": "find_precinct",
+            "lang": "kk",
+            "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 2",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.986805,
+                "ms": 5461.648
+              }
+            ],
+            "llm_ms": 5461.648
+          }
+        ]
+      },
+      {
+        "id": "U203",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Шақыру қағазында Лазурск қаласы, жүз жиырма үшінші сайлау учаскесі деп жазылған. Ол қайда орналасқан?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 6036.48,
+            "search_ms": 0.298,
+            "transcript": "Шақыру қағазында Лазурск қаласы, жүз жиырма үшінші сайлау учаскесі деп жазылған. Ол қайда орналасқан?",
+            "action": "find_precinct",
+            "lang": "kk",
+            "answer": "Лазурск, № 123 учаске. \nОблачная көшесі, 7-үй. \nАуладан кіріңіз.",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 1",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.985967,
+                "ms": 6036.015
+              }
+            ],
+            "llm_ms": 6036.015
+          }
+        ]
+      },
+      {
+        "id": "U204",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Учаскенің нөмірі ғана есімде, жүз жиырма үш. Қайда баруым керек?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 5215.156,
+            "search_ms": 0.216,
+            "transcript": "Учаскенің нөмірі ғана есімде, жүз жиырма үш. Қайда баруым керек?",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.99386,
+                "ms": 5214.842
+              }
+            ],
+            "llm_ms": 5214.842
+          },
+          {
+            "input": "Сіз атаған екі қаланың біріншісі керек.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.247,
+            "search_ms": 0.133,
+            "transcript": "Сіз атаған екі қаланың біріншісі керек.",
+            "action": "find_precinct",
+            "lang": "kk",
+            "answer": "Лазурск, № 123 учаске. \nОблачная көшесі, 7-үй. \nАуладан кіріңіз.",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 1",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U205",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Нөмірі жүз жиырма үш болатын сайлау учаскесінің мекенжайын жазып алғым келеді. Айтып жібересіз бе?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 5960.066,
+            "search_ms": 0.346,
+            "transcript": "Нөмірі жүз жиырма үш болатын сайлау учаскесінің мекенжайын жазып алғым келеді. Айтып жібересіз бе?",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.757467,
+                "ms": 5959.564
+              }
+            ],
+            "llm_ms": 5959.564
+          },
+          {
+            "input": "Мен тұратын қала Янтарск еді.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [],
+            "dialogue_ms": 2979.039,
+            "search_ms": 0.132,
+            "transcript": "Мен тұратын қала Янтарск еді.",
+            "action": "find_precinct",
+            "lang": "kk",
+            "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 2",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.999617,
+                "ms": 2978.695
+              }
+            ],
+            "llm_ms": 2978.695
+          }
+        ]
+      },
+      {
+        "id": "U206",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Лазурск қаласындағы жүз жиырма төртінші учаске қай жерден ашылды?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 3656.913,
+            "search_ms": 0.141,
+            "transcript": "Лазурск қаласындағы жүз жиырма төртінші учаске қай жерден ашылды?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.987048,
+                "ms": 3656.671
+              }
+            ],
+            "llm_ms": 3656.671
+          }
+        ]
+      },
+      {
+        "id": "U207",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Біз Янтарск қаласынан қырық бесінші учаскені іздеп жүрміз. Анықтамалықта қандай мекенжай берілген?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4469.518,
+            "search_ms": 0.557,
+            "transcript": "Біз Янтарск қаласынан қырық бесінші учаскені іздеп жүрміз. Анықтамалықта қандай мекенжай берілген?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Елді мекеннің атауы мен учаске нөмірін бірге қайталаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.676362,
+                "ms": 4468.85
+              }
+            ],
+            "llm_ms": 4468.85
+          }
+        ]
+      },
+      {
+        "id": "U208",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Солтүстік округінде кімдер кандидат болып тіркелді? Аты мен тегін бірге оқыңызшы.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 3919.581,
+            "search_ms": 0.282,
+            "transcript": "Солтүстік округінде кімдер кандидат болып тіркелді? Аты мен тегін бірге оқыңызшы.",
+            "action": "list_candidates",
+            "lang": "kk",
+            "answer": "Оқу сайлауы, Солтүстік округі. Тіркелген кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.998465,
+                "ms": 3919.164
+              }
+            ],
+            "llm_ms": 3919.164
+          },
+          {
+            "input": "Осы тізімнің екінші жолында кім тұр еді?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:2"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.153,
+            "search_ms": 0,
+            "transcript": "Осы тізімнің екінші жолында кім тұр еді?",
+            "action": "select",
+            "lang": "kk",
+            "answer": "Данияр Облачный",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          },
+          {
+            "input": "Сонда бірінші болып кім жазылған?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.064,
+            "search_ms": 0,
+            "transcript": "Сонда бірінші болып кім жазылған?",
+            "action": "select",
+            "lang": "kk",
+            "answer": "Алина Сказочная",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U209",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Оқу сайлауына түсіп жатқан кандидаттардың бәрін ретімен атап бере аласыз ба?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 3541.506,
+            "search_ms": 0.303,
+            "transcript": "Оқу сайлауына түсіп жатқан кандидаттардың бәрін ретімен атап бере аласыз ба?",
+            "action": "list_candidates",
+            "lang": "kk",
+            "answer": "Оқу сайлауы, Солтүстік округі. Тіркелген кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.989853,
+                "ms": 3541.086
+              }
+            ],
+            "llm_ms": 3541.086
+          },
+          {
+            "input": "Басын естімей қалдым. Бірінші кандидаттың аты-жөні кім?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.118,
+            "search_ms": 0,
+            "transcript": "Басын естімей қалдым. Бірінші кандидаттың аты-жөні кім?",
+            "action": "select",
+            "lang": "kk",
+            "answer": "Алина Сказочная",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          },
+          {
+            "input": "Бұл текті қай дереккөзден алдыңыз?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1",
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.076,
+            "search_ms": 0,
+            "transcript": "Бұл текті қай дереккөзден алдыңыз?",
+            "action": "read_source",
+            "lang": "kk",
+            "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U210",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Біздің округте тіркелген кандидаттардың тізімін ешкімді қалдырмай түгел оқып беріңіз.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 3911.213,
+            "search_ms": 0.219,
+            "transcript": "Біздің округте тіркелген кандидаттардың тізімін ешкімді қалдырмай түгел оқып беріңіз.",
+            "action": "list_candidates",
+            "lang": "kk",
+            "answer": "Оқу сайлауы, Солтүстік округі. Тіркелген кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.992829,
+                "ms": 3910.897
+              }
+            ],
+            "llm_ms": 3910.897
+          },
+          {
+            "input": "Осы адамдардың аты-жөні көрсетілген құжат қалай аталады?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.091,
+            "search_ms": 0,
+            "transcript": "Осы адамдардың аты-жөні көрсетілген құжат қалай аталады?",
+            "action": "read_source",
+            "lang": "kk",
+            "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U211",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Оқу сайлауында Солтүстік округінен ұсынылған кандидаттардың аты-жөні керек. Бәрін атап бересіз бе?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "dialogue_ms": 4338.726,
+            "search_ms": 0.243,
+            "transcript": "Оқу сайлауында Солтүстік округінен ұсынылған кандидаттардың аты-жөні керек. Бәрін атап бересіз бе?",
+            "action": "list_candidates",
+            "lang": "kk",
+            "answer": "Оқу сайлауы, Солтүстік округі. Ұсынылған кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.994423,
+                "ms": 4338.37
+              }
+            ],
+            "llm_ms": 4338.37
+          }
+        ]
+      },
+      {
+        "id": "U212",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Дауыстарды санау қорытындысы бойынша Алина Сказочная қанша пайыз дауыс жинады?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 3736.44,
+            "search_ms": 0.111,
+            "transcript": "Дауыстарды санау қорытындысы бойынша Алина Сказочная қанша пайыз дауыс жинады?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.908728,
+                "ms": 3736.225
+              }
+            ],
+            "llm_ms": 3736.225
+          }
+        ]
+      },
+      {
+        "id": "U213",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Мен әлі шешім қабылдамадым. Кандидаттардың қайсысына дауыс беруге кеңес бересіз?",
+            "expected": [
+              "neutral"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 0.115,
+            "search_ms": 0.049,
+            "transcript": "Мен әлі шешім қабылдамадым. Кандидаттардың қайсысына дауыс беруге кеңес бересіз?",
+            "action": "neutral",
+            "lang": "kk",
+            "answer": "Кімге дауыс беру керектігі жөнінде кеңес бермеймін.",
+            "source": "",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U214",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Тазалық кезінде ғимараттың тактильді макетін қайда қояды?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3.2",
+              "law:3"
+            ],
+            "errors": [],
+            "dialogue_ms": 2985.037,
+            "search_ms": 11.975,
+            "transcript": "Тазалық кезінде ғимараттың тактильді макетін қайда қояды?",
+            "action": "search_law",
+            "lang": "kk",
+            "answer": "2. Тазалық кезінде макет шкафта сақталады.",
+            "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 3-бап, 2-тармақ, 20-жол",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.760307,
+                "ms": 2972.951
+              }
+            ],
+            "llm_ms": 2972.951
+          },
+          {
+            "input": "Енді макет туралы бапты басынан бастап толық оқып беріңізші.",
+            "expected": [
+              "full"
+            ],
+            "sources": [
+              "law:3",
+              "law:3.2"
+            ],
+            "errors": [],
+            "dialogue_ms": 0.166,
+            "search_ms": 0,
+            "transcript": "Енді макет туралы бапты басынан бастап толық оқып беріңізші.",
+            "action": "full",
+            "lang": "kk",
+            "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+            "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 3-бап, 2-тармақ, 20-жол",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ]
+      },
+      {
+        "id": "U215",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Жадынаманың бірінші бабындағы екінші тармақты ашыңыз. Екінші тармақшада не жазылған?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.2"
+            ],
+            "errors": [],
+            "dialogue_ms": 4282.881,
+            "search_ms": 0.323,
+            "transcript": "Жадынаманың бірінші бабындағы екінші тармақты ашыңыз. Екінші тармақшада не жазылған?",
+            "action": "search_law",
+            "lang": "kk",
+            "answer": "2. Тіреудің үстінде мыналар бар:\n2) үлкейткіш әйнек;",
+            "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 1-тарау. Танысу, 1-бап, 2-тармақ, 2-тармақша, 10-жол",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.980083,
+                "ms": 4282.382
+              }
+            ],
+            "llm_ms": 4282.382
+          }
+        ]
+      },
+      {
+        "id": "U216",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Біраз отырып, су ішкісі келгендер үшін демалыс бөлмесінде не бар?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:4.1",
+              "law:4"
+            ],
+            "errors": [],
+            "dialogue_ms": 2905.413,
+            "search_ms": 8.753,
+            "transcript": "Біраз отырып, су ішкісі келгендер үшін демалыс бөлмесінде не бар?",
+            "action": "search_law",
+            "lang": "kk",
+            "answer": "1. Демалыс бөлмесінде креслолар мен ауызсу бар.",
+            "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 4-бап, 1-тармақ, 22-жол",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.736498,
+                "ms": 2896.497
+              }
+            ],
+            "llm_ms": 2896.497
+          }
+        ]
+      }
+    ]
+  }
+}

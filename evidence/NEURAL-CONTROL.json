@@ -1,0 +1,5010 @@
+{
+  "provenance": {
+    "fixture": "fresh-v2",
+    "cases_sha256": "1f3ccfdd184d291f967f42cb2514dd9b505e26f757cc50da269174a55d61f913",
+    "origin": "synthetic",
+    "engine": "vosk",
+    "llm": false,
+    "dialogue": false,
+    "process_count": 1,
+    "comparison": "Piper minus eSpeak NG, paired WAV, 4000 case resamples, seed 924",
+    "sources": {
+      "espeak": {
+        "directory": "evidence/external-v2",
+        "manifest_sha256": "839ad5f8d0ae611ced3e850c91fddb5cedc402e1567f08a6c67350172afb7d12",
+        "settings": {
+          "origin": "synthetic",
+          "synthesizer": "eSpeak NG",
+          "version": "1.52.0.1",
+          "type": "formant",
+          "shared_phonemizer": "eSpeak NG",
+          "neural_piper": false,
+          "container": "piper-tts 1.9.2",
+          "library_sha256": "91131ad2d9d974b4b1ce0dcf9ccd79618568b7ea59c7539ac0befc08f6c765a6",
+          "sample_rate_hz": 22050,
+          "voices": {
+            "ru": {
+              "id": "ru+f3",
+              "language_file_sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a",
+              "dictionary_sha256": "ad087eb02abe6eb061d74e8cb438aab322443bd6dd3620e76497c5694310fe6c",
+              "variant_sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc",
+              "rate_wpm": 153,
+              "pitch": 47
+            },
+            "kk": {
+              "id": "kk+m2",
+              "language_file_sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51",
+              "dictionary_sha256": "88dc0106629a57d0aca5073afb11db1a044799185355088a7ad4331c836affd3",
+              "variant_sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd",
+              "rate_wpm": 165,
+              "pitch": 55
+            }
+          },
+          "seed": 1729,
+          "cases_sha256": "1f3ccfdd184d291f967f42cb2514dd9b505e26f757cc50da269174a55d61f913"
+        }
+      },
+      "piper": {
+        "directory": "build/alternate-voices",
+        "manifest_sha256": "db2d06898429224fa3f6c15a15a1de21fcebb89fb05954c32fea0b540e52fd83",
+        "settings": {
+          "cases_sha256": "1f3ccfdd184d291f967f42cb2514dd9b505e26f757cc50da269174a55d61f913",
+          "origin": "synthetic",
+          "synthesizer": "Piper",
+          "seed": 20261216,
+          "processor": "CPU",
+          "ort_threads": 2
+        }
+      }
+    },
+    "file_sha256": {
+      "speech.py": "9fd9664680d52a22a21edf2ef20ded02b602a62a5aa85d7bedf9f2b933ae8dd5",
+      "voice_worker.py": "3f403e5671a516bdb71d21efeb3d49a08f49e0aa6c09ea07c3a7b66781b71496",
+      "voice_vosk.py": "2cdf944bf29538f91956ff7ead4dcf70f590cd94d9bfbf7b82f0515524e1cbdb",
+      "voice_activation.py": "3241f1139cf5f772aa9eea3d45fb66c3d869250bbc4b81dedf666731c1d5ea45",
+      "voice_text.py": "683d5455e0908e233be63269683574e986e70d70a0e2fed0f684fcd4d9ea332b",
+      "voice_models.py": "e731250f358e94e5b4c299a1e459bd565e03ca168148f5ea2cc6b3580dd9ead7",
+      "engine.py": "1f9fb996862b23856e342bdc0a035dc4673fd03a36cc658e78579a27e342a19a",
+      "pronunciation.json": "62c306bd527b0cb5a7ff8e9cdd5bafc808c81b655da1ea5851b3bac0c84ddbda",
+      "models/manifest.json": "0a248ce2286558eb33a62044053ad945963dce4209887a0841b28aa2adadedc1",
+      "models/activation/templates.npz": "91ba0d7e0529dfcc8d7e80b4b921af145741199ff60c7ef79038beb0ff8476cd",
+      "models/vosk-kk/am/final.mdl": "e6fb91f33a9b7a958434f36e244a8a546a56bc73293afb4d533ba5de638a0e04",
+      "models/vosk-ru/am/final.mdl": "36d67b53dc90d96ea48097f9e17e7c5937689ad76cb8bed25091317bbaf25919",
+      "scripts/voice_neural_control.py": "4141f63c79eb71deb1db831c4fae3732929d11c31d0d44a1b430a101868589f2",
+      "scripts/voice_ort.py": "85cdd2bc4601cb2ba5d9fe3af937417a6c3f35dbc0e0d00ea7bf82d0f07f1e40"
+    }
+  },
+  "records": [
+    {
+      "wav": "ru/U101-1.wav",
+      "selected": "ru",
+      "reference": "Записываю адрес сто двадцать третьего участка в Лазурске. Какая улица и какой дом?",
+      "espeak": {
+        "sha256": "27a291d8d0671010f08b45b4733e0a1446a052dbe6e11ab810878d5b35397d4d",
+        "duration_s": 5.5295625,
+        "asr_ms": 14385.96,
+        "vosk": {
+          "lang": "ru",
+          "text": "если магнатов и словно составляет и подняв руки одного каталоге лице апл ем",
+          "confidence": 0.233596,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 13,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "если магнатов и словно составляет и подняв руки одного каталоге лице апл ем",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.233596,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 13,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "f31167d54c6ea81101c20803477371307bfcde798e9764b92a2de904ddb1a309",
+        "duration_s": 6.246875,
+        "asr_ms": 12065.16,
+        "vosk": {
+          "lang": "ru",
+          "text": "записывай адрес сто двадцать третьего участка глаза какая улице какой дом",
+          "confidence": 0.385314,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "записывай адрес сто двадцать третьего участка глаза какая улице какой дом",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.385314,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U102-1.wav",
+      "selected": "ru",
+      "reference": "Я сейчас в Янтарске. Какой адрес сказать водителю, чтобы добраться до участка номер сто двадцать три?",
+      "piper": {
+        "sha256": "c01e01044f05e2e2a27aaeb904f0359d44be7ad8d10696cface496f88562932b",
+        "duration_s": 7.106,
+        "asr_ms": 1436.67,
+        "vosk": {
+          "lang": "ru",
+          "text": "я сейчас не антарктики какое этой сказать водителю чтобы добраться до участка номер сто двадцать три",
+          "confidence": 0.541621,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 4,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "я сейчас не антарктики какое этой сказать водителю чтобы добраться до участка номер сто двадцать три",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.541621,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 4,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "72ab6b27c069d97fa8b84337e8bdfef3312492550a5cab9c3be4ba3f8efba876",
+        "duration_s": 6.616375,
+        "asr_ms": 9109.17,
+        "vosk": {
+          "lang": "ru",
+          "text": "я сейчас винта апл надо в если от смотрителю огненном и над собой экономить слов дома",
+          "confidence": 0.217329,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 14,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "я сейчас винта апл надо в если от смотрителю огненном и над собой экономить слов дома",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.217329,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 14,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U103-1.wav",
+      "selected": "ru",
+      "reference": "Отыщите, пожалуйста, в Лазурске адрес участка с номером сорок пять.",
+      "espeak": {
+        "sha256": "dad9a6dab0e66e3e378d7facac7e929315ca4772f6cecf172feba306046de193",
+        "duration_s": 4.2280625,
+        "asr_ms": 8192.85,
+        "vosk": {
+          "lang": "ru",
+          "text": "ответить пожалуйста навык взглядом и с участке от номером сорок пять",
+          "confidence": 0.390501,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 7,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "ответить пожалуйста навык взглядом и с участке от номером сорок пять",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.390501,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 7,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "98e26b3c89b8ad785a0d1de4c1a312a69d65526505f98170dd8781177bd3b677",
+        "duration_s": 4.551125,
+        "asr_ms": 5589.69,
+        "vosk": {
+          "lang": "ru",
+          "text": "отыщите пожалуйста глаз адрес участка с номером сорок пять",
+          "confidence": 0.44811,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "отыщите пожалуйста глаз адрес участка с номером сорок пять",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.44811,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U103-2.wav",
+      "selected": "ru",
+      "reference": "В каком источнике указан этот адрес?",
+      "piper": {
+        "sha256": "a9e367f6fb4928525a9f76d5fd13a63ac8852b989ae7275bf5c179ea80abb70e",
+        "duration_s": 2.809625,
+        "asr_ms": 5430.22,
+        "vosk": {
+          "lang": "ru",
+          "text": "в каком источники указанный адрес",
+          "confidence": 0.761111,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "в каком источники указанный адрес",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.761111,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "5a93db38c07230ebb8b4ae0973441748401153e3f687104ce5dadbfd3756ab78",
+        "duration_s": 2.3789375,
+        "asr_ms": 6591.04,
+        "vosk": {
+          "lang": "ru",
+          "text": "в каталоге собственник не обладать откладывались",
+          "confidence": 0.216606,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "в каталоге собственник не обладать откладывались",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.216606,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U104-1.wav",
+      "selected": "ru",
+      "reference": "Помогите найти сто двадцать третий избирательный участок.",
+      "espeak": {
+        "sha256": "98d5260f0a53862ec21dea9bb7a1eec34e7923316518cf46fdca769d31ba4cb5",
+        "duration_s": 3.4753125,
+        "asr_ms": 6386.13,
+        "vosk": {
+          "lang": "ru",
+          "text": "помогите найти слов дома а ты для нас завтра",
+          "confidence": 0.400969,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 7,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "помогите найти слов дома а ты для нас завтра",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.400969,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 7,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "3adbb2e29b0b110117029052a02a97e5ea665de6494a2a4b5f16d451743eb3ff",
+        "duration_s": 4.0635,
+        "asr_ms": 4538.66,
+        "vosk": {
+          "lang": "ru",
+          "text": "",
+          "confidence": 0.543494,
+          "engine": "vosk",
+          "uncertain_number": true
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 5,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.543494,
+          "uncertain_number": true
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 5,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U104-2.wav",
+      "selected": "ru",
+      "reference": "Мы с вами говорим про Янтарск.",
+      "piper": {
+        "sha256": "da10ee6d71566cd61cad8165d97b19f6a6c11ecf28baa455ffdf012423238103",
+        "duration_s": 2.414875,
+        "asr_ms": 1690.12,
+        "vosk": {
+          "lang": "ru",
+          "text": "мы с вами говорим про",
+          "confidence": 0.852853,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мы с вами говорим про",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.852853,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "d7950673b4c8211e37ac6b09cef74e8a69f715d59517555f885213269dc4d858",
+        "duration_s": 2.003375,
+        "asr_ms": 4988.79,
+        "vosk": {
+          "lang": "ru",
+          "text": "мисс мамином одним потом тары",
+          "confidence": 0.805431,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мисс мамином одним потом тары",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.805431,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U105-1.wav",
+      "selected": "ru",
+      "reference": "Подскажите улицу и номер дома, где расположен участок сто двадцать три.",
+      "espeak": {
+        "sha256": "ab9a18c93499fcfd3e7e072c4485e77975530b3052abfdd139bceae2978f176b",
+        "duration_s": 4.40425,
+        "asr_ms": 7731.75,
+        "vosk": {
+          "lang": "ru",
+          "text": "подскажите медицину уметь по моему где расположен автор послал дома",
+          "confidence": 0.530204,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 7,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "подскажите медицину уметь по моему где расположен автор послал дома",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.530204,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 7,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "804cf9751517449d98418f881baf4162be5d9347ec7400fe4080fbd2f816bda1",
+        "duration_s": 4.8994375,
+        "asr_ms": 5498.05,
+        "vosk": {
+          "lang": "ru",
+          "text": "подскажите улице ленина на дома где расположен участок двадцать три",
+          "confidence": 0.564342,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 4,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "23"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "подскажите улице ленина на дома где расположен участок двадцать три",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.564342,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 4,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "23"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U105-2.wav",
+      "selected": "ru",
+      "reference": "Мне нужен адрес в городе Лазурске.",
+      "piper": {
+        "sha256": "67de36f913076a3d4c466860866c69af194a0dc2694b80ce4b71f3ceeff1f680",
+        "duration_s": 2.6470625,
+        "asr_ms": 4331.58,
+        "vosk": {
+          "lang": "ru",
+          "text": "мне нужен адрес город дела",
+          "confidence": 0.691524,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мне нужен адрес город дела",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.691524,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "a329bffd795f4e01cb09263b321ca7fb9478a3fa87a6501cf0c68b0995d8f680",
+        "duration_s": 2.055375,
+        "asr_ms": 3514.84,
+        "vosk": {
+          "lang": "ru",
+          "text": "мне нужна других в город я выросли",
+          "confidence": 0.478036,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мне нужна других в город я выросли",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.478036,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U106-1.wav",
+      "selected": "ru",
+      "reference": "В Янтарске ищу участок под номером сорок пять. На какой он улице?",
+      "espeak": {
+        "sha256": "6f96f39e995557430ed54b3296e96a10d906754ceafa829f638228404b8b011f",
+        "duration_s": 4.2506875,
+        "asr_ms": 8584.45,
+        "vosk": {
+          "lang": "ru",
+          "text": "ним там скифии у автор на под номером сорок пять лет апл но ноги",
+          "confidence": 0.304396,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 10,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45",
+            "10"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "ним там скифии у автор на под номером сорок пять лет апл но ноги",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.304396,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 10,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45",
+            "10"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        }
+      },
+      "piper": {
+        "sha256": "3c331caa5c12a5dcefdaa521600101543d5802361c4aa9755c6e10949d6b2733",
+        "duration_s": 5.248375,
+        "asr_ms": 3109.12,
+        "vosk": {
+          "lang": "ru",
+          "text": "я ещё участок под номером сорок пять она улице",
+          "confidence": 0.518566,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45",
+            "10"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "я ещё участок под номером сорок пять она улице",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.518566,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45",
+            "10"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U107-1.wav",
+      "selected": "ru",
+      "reference": "Найдите по Лазурску адрес сто двадцать четвёртого участка.",
+      "piper": {
+        "sha256": "d692e52d6f36db932ba0ad8d1950058bd5137f358aaa7e196b43443e1380358d",
+        "duration_s": 3.9009375,
+        "asr_ms": 2379.61,
+        "vosk": {
+          "lang": "ru",
+          "text": "найди типа лазовского адрес сто двадцать четвёртого участка",
+          "confidence": 0.639901,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [
+            "124"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "найди типа лазовского адрес сто двадцать четвёртого участка",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.639901,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [
+            "124"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "ed6f32bff1f349f35ba11195b3a4c295f8653ee5d48c9c4d49178949a47db7aa",
+        "duration_s": 3.6315,
+        "asr_ms": 6014.61,
+        "vosk": {
+          "lang": "ru",
+          "text": "и типа навык складов и ствол дома там от нас",
+          "confidence": 0.286366,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 10,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "и типа навык складов и ствол дома там от нас",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.286366,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 10,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U108-1.wav",
+      "selected": "ru",
+      "reference": "Хочу проверить, есть ли в списке Алина Сказочная. Назовите всех зарегистрированных кандидатов округа Север.",
+      "espeak": {
+        "sha256": "57a9f56d576afffd426267df79b4cf0c1c77783de05209582a7f4e251f2ee36e",
+        "duration_s": 6.6705,
+        "asr_ms": 9127.2,
+        "vosk": {
+          "lang": "ru",
+          "text": "какие-то тогда мне есть люди из и останутся я вам не тип тихоновне дисков его больных агитаторов окей гугл семьями",
+          "confidence": 0.457617,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 19,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "какие-то тогда мне есть люди из и останутся я вам не тип тихоновне дисков его больных агитаторов окей гугл семьями",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.457617,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 19,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "9224e40dcad1b1e28f6eaa2c12efce9920c8066b7da54a95bd8277894992ffb4",
+        "duration_s": 7.6284375,
+        "asr_ms": 3771.26,
+        "vosk": {
+          "lang": "ru",
+          "text": "хочу проверить есть ли в списке один из сказочная назовите всех зарегистрированных кандидатов вокруг север",
+          "confidence": 0.296583,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [
+            "1"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "хочу проверить есть ли в списке один из сказочная назовите всех зарегистрированных кандидатов вокруг север",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.296583,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 14,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [
+            "1"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U108-2.wav",
+      "selected": "ru",
+      "reference": "На какой источник вы опирались, когда называли эти фамилии?",
+      "piper": {
+        "sha256": "5d282faa03c50870495a58bb0eb0d43119714ceca24cbaf27f0b2cae34c6c15a",
+        "duration_s": 3.9938125,
+        "asr_ms": 3539.07,
+        "vosk": {
+          "lang": "ru",
+          "text": "на какой источник вы опирались когда называли эти фамилии",
+          "confidence": 0.41397,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "на какой источник вы опирались когда называли эти фамилии",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.41397,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "bd42af2ee65ad743607466407e088b4fbd59101c21b690aaacbdd023f2f31e4a",
+        "duration_s": 3.645,
+        "asr_ms": 5465.88,
+        "vosk": {
+          "lang": "ru",
+          "text": "да каталоге слов имел и конклава внимания и амели",
+          "confidence": 0.356305,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 9,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "да каталоге слов имел и конклава внимания и амели",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.356305,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 9,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U109-1.wav",
+      "selected": "ru",
+      "reference": "Мне знакомо имя Данияр Облачный. Кого ещё вместе с ним выдвинули в округе Север? Прочтите весь список кандидатов.",
+      "espeak": {
+        "sha256": "1c2faa1f8633319d03eb38b49f98cac16018f5a3827b1816a57bed8fbadbef6d",
+        "duration_s": 7.3278125,
+        "asr_ms": 3217.36,
+        "vosk": {
+          "lang": "ru",
+          "text": "мне трогать подогревом над ней каблуки фермерских выдать деньги по кругу семьи практике весь список кандидатов",
+          "confidence": 0.277676,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 14,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мне трогать подогревом над ней каблуки фермерских выдать деньги по кругу семьи практике весь список кандидатов",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.277676,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 14,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "26ec4bd590517fecfd55943ca32d2727bc902435c518106e5502b2d9717ce686",
+        "duration_s": 8.685625,
+        "asr_ms": 3419.17,
+        "vosk": {
+          "lang": "ru",
+          "text": "мне знакомое имя данияр облачный кого ещё вместе с ним выдвинули в округе север прочтите весь список кандидатов",
+          "confidence": 0.593737,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мне знакомое имя данияр облачный кого ещё вместе с ним выдвинули в округе север прочтите весь список кандидатов",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.593737,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U110-1.wav",
+      "selected": "ru",
+      "reference": "Продиктуйте по порядку имена и фамилии тех, кого зарегистрировали кандидатами в нашем округе.",
+      "piper": {
+        "sha256": "d868f572cccb344db07ad7682d3c5b17188522b32663574ea1efbc542025efe1",
+        "duration_s": 6.1416875,
+        "asr_ms": 5505.67,
+        "vosk": {
+          "lang": "ru",
+          "text": "продиктуйте попорядку имена и фамилии те кого зарегистрировали кандидатами нашем округе",
+          "confidence": 0.675461,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 4,
+          "words": 13,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "продиктуйте попорядку имена и фамилии те кого зарегистрировали кандидатами нашем округе",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.675461,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 4,
+          "words": 13,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "6e469816de09bdaa6570039b34f73db4c7c8fc64ac3e32942464e433b5c431bd",
+        "duration_s": 5.4169375,
+        "asr_ms": 15700.35,
+        "vosk": {
+          "lang": "ru",
+          "text": "питу типа порядок не менять америке тех кого в архиепископ и помоги кандидатом бедняк его",
+          "confidence": 0.323431,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 13,
+          "words": 13,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "питу типа порядок не менять америке тех кого в архиепископ и помоги кандидатом бедняк его",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.323431,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 13,
+          "words": 13,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U110-2.wav",
+      "selected": "ru",
+      "reference": "Я пропустил начало. Какая фамилия стояла первой?",
+      "espeak": {
+        "sha256": "3a242aa57aff646e2d17a83e98814444bf00baa5e4ce7b503a4b99958c17cc97",
+        "duration_s": 3.4178125,
+        "asr_ms": 7842.28,
+        "vosk": {
+          "lang": "ru",
+          "text": "",
+          "confidence": 0.13802,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 7,
+          "words": 7,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.13802,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 7,
+          "words": 7,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "38861440cf3e3f667a7012d13871fecd8f2e33952b23ca3a84202c9362a905e2",
+        "duration_s": 4.6098125,
+        "asr_ms": 2240.22,
+        "vosk": {
+          "lang": "ru",
+          "text": "я пропустил начала какая фамилия стояла первый",
+          "confidence": 0.525198,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [
+            "1"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "я пропустил начала какая фамилия стояла первый",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.525198,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [
+            "1"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U110-3.wav",
+      "selected": "ru",
+      "reference": "А за ней какая фамилия идёт второй?",
+      "piper": {
+        "sha256": "b0b10d52401713e34546cb9f095d64683ed1dd182b2e75257eefe0c937a310c6",
+        "duration_s": 2.809625,
+        "asr_ms": 1945.41,
+        "vosk": {
+          "lang": "ru",
+          "text": "а за ней какая фамилия идёт второй",
+          "confidence": 1.0,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 7,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "а за ней какая фамилия идёт второй",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 7,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "b2b0b5d4782bb2acaafd9162f0189880d35528dd50f3ae1272d18b6a1d34f964",
+        "duration_s": 2.4041875,
+        "asr_ms": 2926.75,
+        "vosk": {
+          "lang": "ru",
+          "text": "тогда миль от айфон переведёт второй",
+          "confidence": 0.473917,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "тогда миль от айфон переведёт второй",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.473917,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U111-1.wav",
+      "selected": "ru",
+      "reference": "Напомните весь список кандидатов от округа Север на учебных выборах.",
+      "espeak": {
+        "sha256": "bb81cd268d6e8bb06c24e83409b9e8a7e44d14ded4d08c8a4d60aa1a1d53416c",
+        "duration_s": 4.089,
+        "asr_ms": 8722.16,
+        "vosk": {
+          "lang": "ru",
+          "text": "напомните мне список кандидатов от луга съездить на кеплер выборах",
+          "confidence": 0.651985,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 4,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "напомните мне список кандидатов от луга съездить на кеплер выборах",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.651985,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 4,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "c793197996c5c060ba46d60483dd29c02f7bb2b50e0eef9608d3ba336b9763b5",
+        "duration_s": 4.736875,
+        "asr_ms": 7429.24,
+        "vosk": {
+          "lang": "ru",
+          "text": "напомните весь список кандидатов от округах северное учебных выборах",
+          "confidence": 0.328726,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "напомните весь список кандидатов от округах северное учебных выборах",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.328726,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U111-2.wav",
+      "selected": "ru",
+      "reference": "Повторите только того, кто под вторым номером.",
+      "piper": {
+        "sha256": "02b8c7b2862732f0a930bd574d95b3412450bfe807e78f0536dbc2499aedf06b",
+        "duration_s": 3.204375,
+        "asr_ms": 3552.97,
+        "vosk": {
+          "lang": "ru",
+          "text": "повторите только того кто под номером",
+          "confidence": 0.379273,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "повторите только того кто под номером",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.379273,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "bc2e11433950e2943a84a6110410bdadee235d5b92a160f33bae4e31d2a0c074",
+        "duration_s": 3.11775,
+        "asr_ms": 8294.43,
+        "vosk": {
+          "lang": "ru",
+          "text": "подскажите токио того кто вторым номером",
+          "confidence": 0.165444,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "подскажите токио того кто вторым номером",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.165444,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U111-3.wav",
+      "selected": "ru",
+      "reference": "Теперь назовите источник этой записи.",
+      "espeak": {
+        "sha256": "9535a27857fe16d0a35c2de6d4fde41f06c78599546df83122e8fe78f4918b6a",
+        "duration_s": 2.4445,
+        "asr_ms": 5672.85,
+        "vosk": {
+          "lang": "ru",
+          "text": "теперь меня помните и собственник это война и",
+          "confidence": 0.388379,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 7,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "теперь меня помните и собственник это война и",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.388379,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 7,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "db7612cfb9a1f87fd9075137f48841fe0b487cbc2a4ffd25bc328c90060a13a9",
+        "duration_s": 2.9605625,
+        "asr_ms": 9920.37,
+        "vosk": {
+          "lang": "ru",
+          "text": "теперь назовите источника этой записи",
+          "confidence": 1.0,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "теперь назовите источника этой записи",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U112-1.wav",
+      "selected": "ru",
+      "reference": "Кому мне лучше отдать голос, Алине Сказочной или Данияру Облачному?",
+      "piper": {
+        "sha256": "023bc871410eaa0882887b8ce1730aa08c8870bbc8f6a381128d5669e050adfd",
+        "duration_s": 4.632375,
+        "asr_ms": 4409.28,
+        "vosk": {
+          "lang": "ru",
+          "text": "кому мне лучше отдать голос а линии сказочные и легионер облачным",
+          "confidence": 0.570333,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "кому мне лучше отдать голос а линии сказочные и легионер облачным",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.570333,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "be72a7f23af7f7b45af4427cdf743e0b7bdab0e954cd9dd55204ae6f4a7c9d2a",
+        "duration_s": 3.83875,
+        "asr_ms": 10571.56,
+        "vosk": {
+          "lang": "ru",
+          "text": "кому мне сейчас над бонусов а или сказок берегу над собой",
+          "confidence": 0.415656,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 9,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "кому мне сейчас над бонусов а или сказок берегу над собой",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.415656,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 9,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U113-1.wav",
+      "selected": "ru",
+      "reference": "Сколько голосов по итогам выборов получила Ирина Морская?",
+      "espeak": {
+        "sha256": "74f4a65b1345d0da8fc2e77acae4fef38f456fb4c6662aad0287c5ed46fbde5d",
+        "duration_s": 2.9980625,
+        "asr_ms": 2747.02,
+        "vosk": {
+          "lang": "ru",
+          "text": "о голосов по итогам выборов панкреатита морская",
+          "confidence": 0.196855,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "о голосов по итогам выборов панкреатита морская",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.196855,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "3a889114f8138cf61cda91c82afa9afb9c74102d6c0f9c878836c871ad11527b",
+        "duration_s": 4.0170625,
+        "asr_ms": 2470.99,
+        "vosk": {
+          "lang": "ru",
+          "text": "сколько голосов по итогам выборов получил навеяна морская",
+          "confidence": 0.330141,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "сколько голосов по итогам выборов получил навеяна морская",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.330141,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U114-1.wav",
+      "selected": "ru",
+      "reference": "Кому по памятке полагается вернуть наушники, когда занятие закончилось?",
+      "piper": {
+        "sha256": "f5a523825b1145d645b76e3ed0395809371bc11207997bddb2667a8e7e7f3bb2",
+        "duration_s": 4.853,
+        "asr_ms": 1863.37,
+        "vosk": {
+          "lang": "ru",
+          "text": "кому по памятки полагается вернуть наушники когда и закончилось",
+          "confidence": 0.399388,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "кому по памятки полагается вернуть наушники когда и закончилось",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.399388,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "c07309d6e72f367cc56ce4f6be516a6b351f4cb4de7f7a82d65e05d041c9261c",
+        "duration_s": 4.3990625,
+        "asr_ms": 3047.42,
+        "vosk": {
+          "lang": "ru",
+          "text": "кому потом вам не понадобится объявил тебя уходи где и когда она ли напротив",
+          "confidence": 0.462531,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 12,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "кому потом вам не понадобится объявил тебя уходи где и когда она ли напротив",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.462531,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 12,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U114-2.wav",
+      "selected": "ru",
+      "reference": "Озвучьте эту статью от начала до конца.",
+      "espeak": {
+        "sha256": "791349f047b3d1bea637e90b3d1d59d43749c374df174bbce8f24b895860f3de",
+        "duration_s": 2.55725,
+        "asr_ms": 2394.07,
+        "vosk": {
+          "lang": "ru",
+          "text": "",
+          "confidence": 0.325493,
+          "engine": "vosk",
+          "uncertain_number": true
+        },
+        "metrics": {
+          "word_edits": 7,
+          "words": 7,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.325493,
+          "uncertain_number": true
+        },
+        "app_metrics": {
+          "word_edits": 7,
+          "words": 7,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "45dfe0d5793452803b518142ae09fccc1c82417b7dc8263cbe47c2fe3681b5a9",
+        "duration_s": 3.0301875,
+        "asr_ms": 1219.22,
+        "vosk": {
+          "lang": "ru",
+          "text": "озвучьте этой статье от начала до конца",
+          "confidence": 0.649608,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "озвучьте этой статье от начала до конца",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.649608,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "ru/U115-1.wav",
+      "selected": "ru",
+      "reference": "Где именно у входа стоит тактильный макет здания и есть ли исключения?",
+      "piper": {
+        "sha256": "c2213d68254e76faf18cfa0cd2ffdfed4bcaadbdb72e157895afcd18bfe172ae",
+        "duration_s": 4.6671875,
+        "asr_ms": 3681.28,
+        "vosk": {
+          "lang": "ru",
+          "text": "где именно о ходе стоит тактильные макет здании есть и исключения",
+          "confidence": 0.573741,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "где именно о ходе стоит тактильные макет здании есть и исключения",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.573741,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      },
+      "espeak": {
+        "sha256": "57f4a189620fbcd58c904bcdfc492bda1a8324bf2ae8e7b560d7d564f71fc3ff",
+        "duration_s": 4.1035,
+        "asr_ms": 3081.82,
+        "vosk": {
+          "lang": "ru",
+          "text": "ирпень нам кхл до скольки и до и нагрев если есть я лет",
+          "confidence": 0.218817,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 12,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "ирпень нам кхл до скольки и до и нагрев если есть я лет",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.218817,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 12,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "ru/U116-1.wav",
+      "selected": "ru",
+      "reference": "Хочу сверить формулировку. Прочтите третий подпункт второго пункта первой статьи.",
+      "espeak": {
+        "sha256": "86f916c67230bf8266a60a2add80ae7f0e871df252ac070cfb033d8e64339576",
+        "duration_s": 5.5348125,
+        "asr_ms": 3726.86,
+        "vosk": {
+          "lang": "ru",
+          "text": "отец америки формулировку и третий подпункт второго этапа запрет от ей",
+          "confidence": 0.229094,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 7,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "3",
+            "2",
+            "1"
+          ],
+          "numbers_seen": [
+            "3",
+            "2"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "отец америки формулировку и третий подпункт второго этапа запрет от ей",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.229094,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 7,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "3",
+            "2",
+            "1"
+          ],
+          "numbers_seen": [
+            "3",
+            "2"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        }
+      },
+      "piper": {
+        "sha256": "0a8a4984c34d2efa1114e7aa0d1590fd9b5e708cbb9b658c9fd434c4f4c0de84",
+        "duration_s": 6.0959375,
+        "asr_ms": 1722.12,
+        "vosk": {
+          "lang": "ru",
+          "text": "хотелось верить формулировку прочтите третий пункт второго пункта первой статьи",
+          "confidence": 0.834459,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "3",
+            "2",
+            "1"
+          ],
+          "numbers_seen": [
+            "3",
+            "2",
+            "1"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "хотелось верить формулировку прочтите третий пункт второго пункта первой статьи",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.834459,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "3",
+            "2",
+            "1"
+          ],
+          "numbers_seen": [
+            "3",
+            "2",
+            "1"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "ru_RU-denis-medium",
+          "speaker": 0,
+          "rate": -1
+        }
+      }
+    },
+    {
+      "wav": "kk/U101-1.wav",
+      "selected": "kk",
+      "reference": "Лазурскідегі жүз жиырма үшінші учаскенің мекенжайын жазып алайын. Көшесі мен үй нөмірін айтасыз ба?",
+      "piper": {
+        "sha256": "0b805fea905b080f279b69f1a097dd09012f5202897ae8620089b1f5f9db2d8b",
+        "duration_s": 7.0246875,
+        "asr_ms": 818.29,
+        "vosk": {
+          "lang": "kk",
+          "text": "лосось тірегі жүз жиырма үшінші учаскенің мекенжайын жазып алайын көшесімен ит нөмірін айтасыз ба",
+          "confidence": 0.587859,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "лосось тірегі жүз жиырма үшінші учаскенің мекенжайын жазып алайын көшесімен ит нөмірін айтасыз ба",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.587859,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "7e03ae5c38751f11962cc784c92d4c0615f3089a31919915b3e38758be9fc105",
+        "duration_s": 7.0395625,
+        "asr_ms": 2698.71,
+        "vosk": {
+          "lang": "kk",
+          "text": "жаңажылдық кедергілер жүз жиырма үшінші жас келін мекен-жайы кафесі мен айтасыз",
+          "confidence": 0.315171,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 10,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "жаңажылдық кедергілер жүз жиырма үшінші жас келін мекен-жайы кафесі мен айтасыз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.315171,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 10,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U102-1.wav",
+      "selected": "kk",
+      "reference": "Қазір Янтарскідемін. Жүз жиырма үшінші учаскеге жету үшін жүргізушіге қай мекенжайды айтайын?",
+      "espeak": {
+        "sha256": "7dbf7c48928779e933fb762144ddcaee6b3720d5960f8b4277570ba25fa38636",
+        "duration_s": 6.8100625,
+        "asr_ms": 6928.25,
+        "vosk": {
+          "lang": "kk",
+          "text": "ленин антарктика жүз жиырма үшінші жас келген үлкен үшін жүргізушіге тағы екенін айтады",
+          "confidence": 0.255298,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 8,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "ленин антарктика жүз жиырма үшінші жас келген үлкен үшін жүргізушіге тағы екенін айтады",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.255298,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 8,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "14317eea3da779c7d7206a1ffc3cf9d0520c47fdc36ed8f21e7d4e5f53e8a98f",
+        "duration_s": 6.3861875,
+        "asr_ms": 2281.41,
+        "vosk": {
+          "lang": "kk",
+          "text": "қазір янтарь өткіземін жүз жиырма үшінші учаскеге жету үшін жүргізушіге қай мекенжайды айтайын",
+          "confidence": 0.378868,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "қазір янтарь өткіземін жүз жиырма үшінші учаскеге жету үшін жүргізушіге қай мекенжайды айтайын",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.378868,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U103-1.wav",
+      "selected": "kk",
+      "reference": "Лазурск қаласынан нөмірі қырық бес болатын учаскенің мекенжайын тауып беріңізші.",
+      "piper": {
+        "sha256": "99e11aba06dfc8e09d4780c662ac8beda1ab91bd0c1ae287f9113d21fded3815",
+        "duration_s": 5.236125,
+        "asr_ms": 1195.88,
+        "vosk": {
+          "lang": "kk",
+          "text": "лосось қаласынан нөмірі қырық бес болатын учаскенің мекенжайын тауып беріңізші",
+          "confidence": 0.605504,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "лосось қаласынан нөмірі қырық бес болатын учаскенің мекенжайын тауып беріңізші",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.605504,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "07d4658595fd0c4f078bc49dd194ce7e6bd0ad1936105653683fbc323dfcc38b",
+        "duration_s": 5.6746875,
+        "asr_ms": 4419.0,
+        "vosk": {
+          "lang": "kk",
+          "text": "жаңажылдық қайтадан рет пияз болған жас келін мекен-жайы берілген",
+          "confidence": 0.328637,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 9,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "жаңажылдық қайтадан рет пияз болған жас келін мекен-жайы берілген",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.328637,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 9,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U103-2.wav",
+      "selected": "kk",
+      "reference": "Бұл мекенжай қай дереккөзде көрсетілген?",
+      "espeak": {
+        "sha256": "0c089117cb3c14a3939a8f95cd279a26c41d76b8f1fc355ab7328cab8681e514",
+        "duration_s": 3.011625,
+        "asr_ms": 2488.37,
+        "vosk": {
+          "lang": "kk",
+          "text": "сол мекенжайдағы демек жұрт жұрт етілген",
+          "confidence": 0.355091,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "сол мекенжайдағы демек жұрт жұрт етілген",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.355091,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "2c638dc595ca9f93de9a141026c5fa638f0972d480cdd91cee83ed21d518d5f5",
+        "duration_s": 2.5658125,
+        "asr_ms": 2426.55,
+        "vosk": {
+          "lang": "kk",
+          "text": "бұл мекен-жай қай дереккөзге көрсетілген",
+          "confidence": 0.347453,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "бұл мекен-жай қай дереккөзге көрсетілген",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.347453,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U104-1.wav",
+      "selected": "kk",
+      "reference": "Жүз жиырма үшінші сайлау учаскесін табуға көмектесіңізші.",
+      "piper": {
+        "sha256": "3416f51bf7a6c1ddfe7656068a55e9e814365ad8ac5d782172d19f8c5fa8c59b",
+        "duration_s": 4.0054375,
+        "asr_ms": 2089.28,
+        "vosk": {
+          "lang": "kk",
+          "text": "жүз жиырма үшінші сайлау учаскесін табуға көмектесіңізші",
+          "confidence": 1.0,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 5,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "жүз жиырма үшінші сайлау учаскесін табуға көмектесіңізші",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 5,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "ff5566cfe8897b59695ff531cc495ddb5994ba5fa2c5d328c2fc150d04830773",
+        "duration_s": 4.2860625,
+        "asr_ms": 5354.92,
+        "vosk": {
+          "lang": "kk",
+          "text": "",
+          "confidence": 0.464639,
+          "engine": "vosk",
+          "uncertain_number": true
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 5,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.464639,
+          "uncertain_number": true
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 5,
+          "exact": false,
+          "empty": true,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U104-2.wav",
+      "selected": "kk",
+      "reference": "Біз Янтарск туралы сөйлесіп отырмыз.",
+      "espeak": {
+        "sha256": "b670d3147a80807db42bbe339275ee5b0e44eb5b981b1a198c1ea05726bc0fa1",
+        "duration_s": 2.6535,
+        "asr_ms": 2811.62,
+        "vosk": {
+          "lang": "kk",
+          "text": "медиаон тартыстың жағдай кеңсе бұл бермедік",
+          "confidence": 0.297263,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "медиаон тартыстың жағдай кеңсе бұл бермедік",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.297263,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "04c081456405bdaa943c850c26d051e00108cb70acbd54357a12e67f2ab725e9",
+        "duration_s": 2.2639375,
+        "asr_ms": 2923.18,
+        "vosk": {
+          "lang": "kk",
+          "text": "біз зиян тас туралы сөйлесіп отырмыз",
+          "confidence": 0.442527,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "біз зиян тас туралы сөйлесіп отырмыз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.442527,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U105-1.wav",
+      "selected": "kk",
+      "reference": "Жүз жиырма үшінші учаске қай көшеде, қай үйде орналасқан?",
+      "piper": {
+        "sha256": "c18d0de438791e7297da4516b48e6731a6d264228ada8cd4de7fb981b7b5d7f1",
+        "duration_s": 3.6339375,
+        "asr_ms": 1616.82,
+        "vosk": {
+          "lang": "kk",
+          "text": "жүз жиырма үшінші учаске қай көшеде қай үйде орналасқан",
+          "confidence": 1.0,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 7,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "жүз жиырма үшінші учаске қай көшеде қай үйде орналасқан",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 7,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "ea130a9510ece8e08d4b183e08537239c54c6d1ed45bc7b93e09d97d3a1d5174",
+        "duration_s": 4.329875,
+        "asr_ms": 3377.81,
+        "vosk": {
+          "lang": "kk",
+          "text": "жүз жиырма үшінші жасыл экономика жүйеде люди орналасқан",
+          "confidence": 0.485976,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "жүз жиырма үшінші жасыл экономика жүйеде люди орналасқан",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.485976,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "123"
+          ],
+          "numbers_seen": [
+            "123"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U105-2.wav",
+      "selected": "kk",
+      "reference": "Маған Лазурск қаласындағы мекенжай керек.",
+      "espeak": {
+        "sha256": "c5c2ede853cf4936b52fd6d4a700ad3872a9e5baf31e3c9467a74d2a57ca1a3a",
+        "duration_s": 3.347,
+        "asr_ms": 3144.94,
+        "vosk": {
+          "lang": "kk",
+          "text": "баға мыңға жуық елді мекен жанкүйерлер",
+          "confidence": 0.359045,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [
+            "1000"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "баға мыңға жуық елді мекен жанкүйерлер",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.359045,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [
+            "1000"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        }
+      },
+      "piper": {
+        "sha256": "b65220e687aa05be4ddcd80442a4a4f86394fa80492e37451d70958598a496cd",
+        "duration_s": 2.2523125,
+        "asr_ms": 1964.84,
+        "vosk": {
+          "lang": "kk",
+          "text": "маған владос қаласындағы мекен-жай керек",
+          "confidence": 0.57719,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "маған владос қаласындағы мекен-жай керек",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.57719,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U106-1.wav",
+      "selected": "kk",
+      "reference": "Янтарскіден қырық бесінші учаскені іздеп жүрмін. Ол қай көшеде?",
+      "piper": {
+        "sha256": "ca1a783a22e3288d899ca57d80ee12a7d37e00bc5b0b7cd29ea5e13349ca20fe",
+        "duration_s": 4.0409375,
+        "asr_ms": 1332.41,
+        "vosk": {
+          "lang": "kk",
+          "text": "янтарь ескіден қырық бесінші учаскені іздеп жүрмін ол қай көшеде",
+          "confidence": 0.551243,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "янтарь ескіден қырық бесінші учаскені іздеп жүрмін ол қай көшеде",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.551243,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "45"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "38ba208dfad9b25be57a3e787e2dcba804648ef8a98d6fc088833ca60c3df097",
+        "duration_s": 4.9193125,
+        "asr_ms": 3805.28,
+        "vosk": {
+          "lang": "kk",
+          "text": "яғни тәртіпке деген іңкәрлік бесінші жас келеді деп жүрмін болған еді",
+          "confidence": 0.51476,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 11,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "5"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "яғни тәртіпке деген іңкәрлік бесінші жас келеді деп жүрмін болған еді",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.51476,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 11,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "45"
+          ],
+          "numbers_seen": [
+            "5"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        }
+      }
+    },
+    {
+      "wav": "kk/U107-1.wav",
+      "selected": "kk",
+      "reference": "Лазурскідегі жүз жиырма төртінші учаскенің мекенжайын тауып беріңізші.",
+      "espeak": {
+        "sha256": "b78aeb5f4d8082f8d1562f02750c5509213a9afa4b2791cdbe983fbe99d63929",
+        "duration_s": 5.01475,
+        "asr_ms": 3656.16,
+        "vosk": {
+          "lang": "kk",
+          "text": "жазу кедергі жоқ жиырма төртінші жас келін мекен-жай унитарлы мемлекет ше",
+          "confidence": 0.34175,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 10,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [
+            "24"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "жазу кедергі жоқ жиырма төртінші жас келін мекен-жай унитарлы мемлекет ше",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.34175,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 10,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [
+            "24"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        }
+      },
+      "piper": {
+        "sha256": "774cc6a6a1557ac6f75c5cb5536b2de8ec1c1c44512125a9e352d5f64f4b1e30",
+        "duration_s": 4.6904375,
+        "asr_ms": 1787.2,
+        "vosk": {
+          "lang": "kk",
+          "text": "лосось күйдегі жүз жиырма төртінші учаскенің мекенжайын тауып беріңізші",
+          "confidence": 0.605503,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [
+            "124"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "лосось күйдегі жүз жиырма төртінші учаскенің мекенжайын тауып беріңізші",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.605503,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "124"
+          ],
+          "numbers_seen": [
+            "124"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U108-1.wav",
+      "selected": "kk",
+      "reference": "Тізімде Алина Сказочная бар ма екен? Солтүстік округте тіркелген кандидаттардың барлығын атаңызшы.",
+      "piper": {
+        "sha256": "ca857b105f1b3846fca8f3a8a9fa652540f1fc8ad85fde7710ed56e6e40ef47d",
+        "duration_s": 6.6648125,
+        "asr_ms": 1135.91,
+        "vosk": {
+          "lang": "kk",
+          "text": "тізімде алина сказал шыдай алар ма екен солтүстік округте тіркелген кандидаттардың барлығын атаңызшы",
+          "confidence": 0.529558,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "тізімде алина сказал шыдай алар ма екен солтүстік округте тіркелген кандидаттардың барлығын атаңызшы",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.529558,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "24a8d7f81961f3998917bddce8e0a151fbb34b74662ef2300524cee8d78c1722",
+        "duration_s": 7.4964375,
+        "asr_ms": 1177.94,
+        "vosk": {
+          "lang": "kk",
+          "text": "тіленбей адами асыл арна келген жоқ десек жылыту тіркелген кандидаттардан арғы атаң жүр",
+          "confidence": 0.309173,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 12,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "тіленбей адами асыл арна келген жоқ десек жылыту тіркелген кандидаттардан арғы атаң жүр",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.309173,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 12,
+          "words": 12,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U108-2.wav",
+      "selected": "kk",
+      "reference": "Осы адамдардың тегін атағанда қай дереккөзге сүйендіңіз?",
+      "espeak": {
+        "sha256": "8edaf9426b7a3fd50aef3544ac3457e20cce71aee927f9cb627ebbc3a5965d67",
+        "duration_s": 4.0579375,
+        "asr_ms": 2107.76,
+        "vosk": {
+          "lang": "kk",
+          "text": "бұл оқиғадан жөндеуге атанған жатақ де бекітіліп келесі келдіңіз",
+          "confidence": 0.252445,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 9,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "бұл оқиғадан жөндеуге атанған жатақ де бекітіліп келесі келдіңіз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.252445,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 9,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "b29794ed8cdcc70cc565a8301a2ec623555222fc3a37ca859b085b95e072a41c",
+        "duration_s": 3.3785,
+        "asr_ms": 1849.01,
+        "vosk": {
+          "lang": "kk",
+          "text": "осы адамдардың тегін атағанда қай дереккөзге сенімдіміз",
+          "confidence": 0.83952,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "осы адамдардың тегін атағанда қай дереккөзге сенімдіміз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.83952,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U109-1.wav",
+      "selected": "kk",
+      "reference": "Данияр Облачный деген есім маған таныс. Солтүстік округте онымен бірге тағы кімдерді ұсынды? Кандидаттардың толық тізімін оқып беріңізші.",
+      "piper": {
+        "sha256": "6a9db38473c938e51b9f28312390aa87419f1eda766a1461e8bb1d6c997c8df8",
+        "duration_s": 8.7436875,
+        "asr_ms": 1121.01,
+        "vosk": {
+          "lang": "kk",
+          "text": "данияр олар ішіне деген есім маған таныс солтүстік округте онымен бірге тағы кімдерді ұсынды кандидаттардың толық тізімін оқып беріңізші",
+          "confidence": 0.870122,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "данияр олар ішіне деген есім маған таныс солтүстік округте онымен бірге тағы кімдерді ұсынды кандидаттардың толық тізімін оқып беріңізші",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.870122,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "cc8a53b085ed5a85a9d2f345aeeb8a3890838496630059d722234c544bfddcbd",
+        "duration_s": 9.95875,
+        "asr_ms": 2926.89,
+        "vosk": {
+          "lang": "kk",
+          "text": "сондай ұят деген сен маған таныс қызыл жұлдыз орденімен берген тағы үлкендерден сәнді киімдерді аттарды ұмтылу керек деді емей немене",
+          "confidence": 0.187087,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 16,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "сондай ұят деген сен маған таныс қызыл жұлдыз орденімен берген тағы үлкендерден сәнді киімдерді аттарды ұмтылу керек деді емей немене",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.187087,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 16,
+          "words": 18,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U110-1.wav",
+      "selected": "kk",
+      "reference": "Біздің округте кандидат болып тіркелгендердің аты-жөнін ретімен айтып беріңізші.",
+      "espeak": {
+        "sha256": "0fe281847b414ccf856c225340390512557b26bb2df878e0c9b53a13096e17b2",
+        "duration_s": 5.523875,
+        "asr_ms": 6473.02,
+        "vosk": {
+          "lang": "kk",
+          "text": "бескенұлы тілеуберді кандидат болып тіркелгені белгілі жәрдем бетімен айтып берді деп",
+          "confidence": 0.506423,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 8,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "бескенұлы тілеуберді кандидат болып тіркелгені белгілі жәрдем бетімен айтып берді деп",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.506423,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 8,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "a7d09282ffd417f8dcebdd3b03ec12194ca6d7a6c17af0b17cfb7e57fe4e347a",
+        "duration_s": 5.2476875,
+        "asr_ms": 2712.5,
+        "vosk": {
+          "lang": "kk",
+          "text": "біздің округте кандидат болып тіркелгендердің аты-жөнін ретімен айтып беріңізші",
+          "confidence": 0.609179,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "біздің округте кандидат болып тіркелгендердің аты-жөнін ретімен айтып беріңізші",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.609179,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U110-2.wav",
+      "selected": "kk",
+      "reference": "Басын естімей қалдым. Тізімде бірінші тұрған адамның тегі қандай?",
+      "piper": {
+        "sha256": "39b24ee3ab7f34ae55c6c7d8fb880c05bfda6f7ae71230446b8781bba2b81512",
+        "duration_s": 4.0641875,
+        "asr_ms": 2549.4,
+        "vosk": {
+          "lang": "kk",
+          "text": "басын естімей қалдым тізімде бірінші тұрған адамның тегі қандай",
+          "confidence": 0.215238,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [
+            "1"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "басын естімей қалдым тізімде бірінші тұрған адамның тегі қандай",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.215238,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [
+            "1"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "f0aaa6689fee6eb71180eac46583f7d2efbbcbf0a5e07582e93bdea5d538f265",
+        "duration_s": 4.75875,
+        "asr_ms": 3581.78,
+        "vosk": {
+          "lang": "kk",
+          "text": "мына жерде істемей айтам жер телімдерін жеті адамды емдеуге таңдаған",
+          "confidence": 0.268292,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 10,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [
+            "7"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "мына жерде істемей айтам жер телімдерін жеті адамды емдеуге таңдаған",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.268292,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 10,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1"
+          ],
+          "numbers_seen": [
+            "7"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        }
+      }
+    },
+    {
+      "wav": "kk/U110-3.wav",
+      "selected": "kk",
+      "reference": "Ал екінші тұрған адамның тегі қандай?",
+      "espeak": {
+        "sha256": "f96a51e862dc5e21bdb7ccaa4557dd58bd60a943d22eb8175b2f603a82e4de55",
+        "duration_s": 2.830125,
+        "asr_ms": 2673.04,
+        "vosk": {
+          "lang": "kk",
+          "text": "ал үлкен жетіліктің адамды емдеуге таңдаған",
+          "confidence": 0.280396,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 5,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "ал үлкен жетіліктің адамды емдеуге таңдаған",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.280396,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 5,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "7752dea12d5fd88ed5740b4e400c6aac7de6efbe0ceb02705088c2c3a4f402c5",
+        "duration_s": 2.589,
+        "asr_ms": 1692.29,
+        "vosk": {
+          "lang": "kk",
+          "text": "ал екінші тұрған адамның тегі қандай",
+          "confidence": 1.0,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 6,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "ал екінші тұрған адамның тегі қандай",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 6,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U111-1.wav",
+      "selected": "kk",
+      "reference": "Оқу сайлауында Солтүстік округтен қатысатын кандидаттардың толық тізімін есіме салыңызшы.",
+      "piper": {
+        "sha256": "a996ce0833277b5a2ca812680e91ad8549fc61c913ca023f35fb9861033ba705",
+        "duration_s": 6.002375,
+        "asr_ms": 2161.08,
+        "vosk": {
+          "lang": "kk",
+          "text": "оқу сайлауында солтүстік округтен қатысатын кандидаттардың толық тізімін есіме салыңызшы",
+          "confidence": 0.892482,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 10,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "оқу сайлауында солтүстік округтен қатысатын кандидаттардың толық тізімін есіме салыңызшы",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.892482,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 10,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "55e7027c33497906d737d197d5d276b270064183b7b5c5f0952cfc54fc393fe0",
+        "duration_s": 6.4093125,
+        "asr_ms": 5438.49,
+        "vosk": {
+          "lang": "kk",
+          "text": "бұл жаңағы мен жасыл жылыту бірден тақия сатып кандидаттардың толық екі немересімен саудагер жүр",
+          "confidence": 0.259185,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 12,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        },
+        "app_asr": {
+          "text": "бұл жаңағы мен жасыл жылыту бірден тақия сатып кандидаттардың толық екі немересімен саудагер жүр",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.259185,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 12,
+          "words": 10,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": true
+        }
+      }
+    },
+    {
+      "wav": "kk/U111-2.wav",
+      "selected": "kk",
+      "reference": "Тек екінші нөмірдегі адамның аты-жөнін қайталаңызшы.",
+      "espeak": {
+        "sha256": "9114f41ca1f44493c2e18c9374d281ef3aa0226b9a2b7d4285415e0ff02fc858",
+        "duration_s": 3.6776875,
+        "asr_ms": 4620.13,
+        "vosk": {
+          "lang": "kk",
+          "text": "тек екінші үміткерге адамның аты жөнінен айтағына еріп жүр",
+          "confidence": 0.34843,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 6,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "тек екінші үміткерге адамның аты жөнінен айтағына еріп жүр",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.34843,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 6,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "a4e6d7d93248db4cacb3fc26a934c398f7daa14c9cef354c3e10187de72a462c",
+        "duration_s": 3.0534375,
+        "asr_ms": 1633.82,
+        "vosk": {
+          "lang": "kk",
+          "text": "тек екінші нөмірдегі адамның аты-жөнін қайта алаңы үшін",
+          "confidence": 0.28303,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "тек екінші нөмірдегі адамның аты-жөнін қайта алаңы үшін",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.28303,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 3,
+          "words": 6,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "2"
+          ],
+          "numbers_seen": [
+            "2"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U111-3.wav",
+      "selected": "kk",
+      "reference": "Енді осы жазбаның дереккөзін атаңызшы.",
+      "piper": {
+        "sha256": "c5c93dcadfb2d8b68747a31afb5d10b5542115eb83cea620021a08161d9f74d3",
+        "duration_s": 2.728375,
+        "asr_ms": 908.46,
+        "vosk": {
+          "lang": "kk",
+          "text": "енді осы жазбаның дерек өзін атаңызшы",
+          "confidence": 0.71798,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "енді осы жазбаның дерек өзін атаңызшы",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.71798,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "774717f665af230472914d5884de9977619f1fd6301d4e631c48368b2cd24f1a",
+        "duration_s": 2.9216875,
+        "asr_ms": 2712.15,
+        "vosk": {
+          "lang": "kk",
+          "text": "енді жазғаным деп атап жүр",
+          "confidence": 0.378589,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 4,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "енді жазғаным деп атап жүр",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.378589,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 4,
+          "words": 5,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U112-1.wav",
+      "selected": "kk",
+      "reference": "Дауысымды кімге бергенім дұрыс, Алина Сказочнаяға ма, әлде Данияр Облачныйға ма?",
+      "espeak": {
+        "sha256": "c6159b2a02f285aaef12ba7d156facc643f141afa4e37a571926aacda4fc978d",
+        "duration_s": 6.185125,
+        "asr_ms": 4718.32,
+        "vosk": {
+          "lang": "kk",
+          "text": "дүкенге еліміздің абыройын асырар жатыр ма әлде ұялып ғана",
+          "confidence": 0.406181,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 9,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "дүкенге еліміздің абыройын асырар жатыр ма әлде ұялып ғана",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.406181,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 9,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "43bede81c57b43eb82041b76941f0a5981368323eda7604cad9cfab0f821e8ae",
+        "duration_s": 5.526375,
+        "asr_ms": 1386.41,
+        "vosk": {
+          "lang": "kk",
+          "text": "дауысыңды күнге бергенім дұрыс алина сказок шынайы қамы әлде данияр құбыла ішіне қамы",
+          "confidence": 0.351684,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 8,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "дауысыңды күнге бергенім дұрыс алина сказок шынайы қамы әлде данияр құбыла ішіне қамы",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.351684,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 8,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U113-1.wav",
+      "selected": "kk",
+      "reference": "Сайлау қорытындысы бойынша Ирина Морская қанша дауыс алды?",
+      "piper": {
+        "sha256": "c7fd911efe4557bce7591b49e788dbedc17c440369e194e9fac2ecca7005bc28",
+        "duration_s": 3.6339375,
+        "asr_ms": 1086.19,
+        "vosk": {
+          "lang": "kk",
+          "text": "сайлау қорытындысы бойынша элина москва қанша дауыс алды",
+          "confidence": 0.438607,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "сайлау қорытындысы бойынша элина москва қанша дауыс алды",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.438607,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "0baa99b4b3f7398ee3b2eac165c6a40fcb97109458bb510fbe8baf5f05e719e5",
+        "duration_s": 4.4604375,
+        "asr_ms": 4731.52,
+        "vosk": {
+          "lang": "kk",
+          "text": "мысалы ядролық етем десе бұл ойнатылды атқанша жазып",
+          "confidence": 0.348247,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 8,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мысалы ядролық етем десе бұл ойнатылды атқанша жазып",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.348247,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 8,
+          "words": 8,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U114-1.wav",
+      "selected": "kk",
+      "reference": "Жадынама бойынша сабақ біткен соң құлаққапты кімге қайтару керек?",
+      "espeak": {
+        "sha256": "4db6e404910946ed5983b9d9b4a8e8a8f008e8c89a208dd5caf071f670f10f3a",
+        "duration_s": 4.9741875,
+        "asr_ms": 3175.59,
+        "vosk": {
+          "lang": "kk",
+          "text": "жағдайда ғана болған жас ана бетке жолын дүкенге қайтару керек",
+          "confidence": 0.284342,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 8,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "жағдайда ғана болған жас ана бетке жолын дүкенге қайтару керек",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.284342,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 8,
+          "words": 9,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "5fc04f6593d4ee9982bc80912b774314c31a1eeb9af256bed298d61788fcff4e",
+        "duration_s": 3.761625,
+        "asr_ms": 1412.16,
+        "vosk": {
+          "lang": "kk",
+          "text": "жадынама бойынша сабақ біткен соң құлаққапты кімге қайтару керек",
+          "confidence": 0.528183,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "жадынама бойынша сабақ біткен соң құлаққапты кімге қайтару керек",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.528183,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 9,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U114-2.wav",
+      "selected": "kk",
+      "reference": "Осы бапты басынан аяғына дейін оқып беріңізші.",
+      "piper": {
+        "sha256": "69d853dac4b453f1b33d1e17e40d85232399e5524fdffc725ecab77d6c2aa6e7",
+        "duration_s": 2.8444375,
+        "asr_ms": 1796.47,
+        "vosk": {
+          "lang": "kk",
+          "text": "осы азапты басынан аяғына дейін оқып беріңізші",
+          "confidence": 0.608281,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "осы азапты басынан аяғына дейін оқып беріңізші",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.608281,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 1,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "e54a40a862884b32011b2bc0e64f0cee84f1dda27cf18804cf4a04274725618c",
+        "duration_s": 3.524375,
+        "asr_ms": 4656.0,
+        "vosk": {
+          "lang": "kk",
+          "text": "сенат пен африкадан африкалық үйренуі керек деп ше",
+          "confidence": 0.381184,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 8,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "сенат пен африкадан африкалық үйренуі керек деп ше",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.381184,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 8,
+          "words": 7,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      }
+    },
+    {
+      "wav": "kk/U115-1.wav",
+      "selected": "kk",
+      "reference": "Ғимараттың тактильді макеті кіреберістің қай жағында тұрады және қай кезде ол жерде болмайды?",
+      "espeak": {
+        "sha256": "867a722a77fb3be188f3bd012b4188447fad0efb6c75029b99897832098b6e1d",
+        "duration_s": 6.63,
+        "asr_ms": 3949.26,
+        "vosk": {
+          "lang": "kk",
+          "text": "тіптен демократия кіре берістен газ тартылған және кез ол жерде болмақ",
+          "confidence": 0.245731,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 10,
+          "words": 13,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "тіптен демократия кіре берістен газ тартылған және кез ол жерде болмақ",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.245731,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 10,
+          "words": 13,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        }
+      },
+      "piper": {
+        "sha256": "6c5a8f8211fc3c7846be168d37556b6a7de6b67525f2eb597878637904206545",
+        "duration_s": 5.4450625,
+        "asr_ms": 2035.37,
+        "vosk": {
+          "lang": "kk",
+          "text": "ғимараттың тактильді макеті кіреберістің қай жағында тұрады және қай кезде ол жерде болмайды",
+          "confidence": 1.0,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 0,
+          "words": 13,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "ғимараттың тактильді макеті кіреберістің қай жағында тұрады және қай кезде ол жерде болмайды",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 0,
+          "words": 13,
+          "exact": true,
+          "empty": false,
+          "numbers_expected": [],
+          "numbers_seen": [],
+          "numbers_correct": false,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      }
+    },
+    {
+      "wav": "kk/U116-1.wav",
+      "selected": "kk",
+      "reference": "Мәтінін салыстырып көрейін. Бірінші баптың екінші тармағының үшінші тармақшасын оқып беріңізші.",
+      "piper": {
+        "sha256": "2c00fec1b3d4cc353a674d132f448cfcc561031bec55bca6ee74337f0dc99718",
+        "duration_s": 6.0030625,
+        "asr_ms": 3224.31,
+        "vosk": {
+          "lang": "kk",
+          "text": "мәтіннің салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+          "confidence": 0.344266,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 2,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_seen": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мәтіннің салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.344266,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 2,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_seen": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "voice": {
+          "model": "kk_KZ-issai-high",
+          "speaker": 5,
+          "rate": 0
+        }
+      },
+      "espeak": {
+        "sha256": "547045ac30b1a9ac94a482a4e7693be1a0979bcb026f5a7344edd8182e525adc",
+        "duration_s": 6.7620625,
+        "asr_ms": 5046.26,
+        "vosk": {
+          "lang": "kk",
+          "text": "мәселен жағдай жоқ екен бірінші және екінші тармағы үшінші тармақшасы белгіленеді",
+          "confidence": 0.511932,
+          "engine": "vosk",
+          "uncertain_number": false
+        },
+        "metrics": {
+          "word_edits": 9,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_seen": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        },
+        "app_asr": {
+          "text": "мәселен жағдай жоқ екен бірінші және екінші тармағы үшінші тармақшасы белгіленеді",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.511932,
+          "uncertain_number": false
+        },
+        "app_metrics": {
+          "word_edits": 9,
+          "words": 11,
+          "exact": false,
+          "empty": false,
+          "numbers_expected": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_seen": [
+            "1",
+            "2",
+            "3"
+          ],
+          "numbers_correct": true,
+          "wrong_numbers_spoken": false
+        }
+      }
+    }
+  ],
+  "vosk": {
+    "ru": {
+      "espeak": {
+        "n": 25,
+        "edits": 216,
+        "words": 229,
+        "wer_percent": 94.32,
+        "exact": 0,
+        "empty": 2,
+        "with_numbers": 11,
+        "correct_numbers": 3,
+        "wrong_numbers": 2,
+        "acoustic_control_overrides": 0
+      },
+      "piper": {
+        "n": 25,
+        "edits": 71,
+        "words": 229,
+        "wer_percent": 31.0,
+        "exact": 2,
+        "empty": 1,
+        "with_numbers": 11,
+        "correct_numbers": 7,
+        "wrong_numbers": 3,
+        "acoustic_control_overrides": 0
+      },
+      "paired": {
+        "cases": 16,
+        "piper_better": 25,
+        "piper_worse": 0,
+        "tied": 0,
+        "delta_wer_pp": -63.32,
+        "bootstrap_ci_pp": [
+          -77.0,
+          -49.28
+        ]
+      }
+    },
+    "kk": {
+      "espeak": {
+        "n": 25,
+        "edits": 210,
+        "words": 213,
+        "wer_percent": 98.59,
+        "exact": 0,
+        "empty": 1,
+        "with_numbers": 11,
+        "correct_numbers": 5,
+        "wrong_numbers": 5,
+        "acoustic_control_overrides": 0
+      },
+      "piper": {
+        "n": 25,
+        "edits": 42,
+        "words": 213,
+        "wer_percent": 19.72,
+        "exact": 8,
+        "empty": 0,
+        "with_numbers": 11,
+        "correct_numbers": 11,
+        "wrong_numbers": 0,
+        "acoustic_control_overrides": 0
+      },
+      "paired": {
+        "cases": 16,
+        "piper_better": 25,
+        "piper_worse": 0,
+        "tied": 0,
+        "delta_wer_pp": -78.87,
+        "bootstrap_ci_pp": [
+          -88.7,
+          -67.01
+        ]
+      }
+    }
+  },
+  "app_asr": {
+    "ru": {
+      "espeak": {
+        "n": 25,
+        "edits": 216,
+        "words": 229,
+        "wer_percent": 94.32,
+        "exact": 0,
+        "empty": 2,
+        "with_numbers": 11,
+        "correct_numbers": 3,
+        "wrong_numbers": 2,
+        "acoustic_control_overrides": 0
+      },
+      "piper": {
+        "n": 25,
+        "edits": 71,
+        "words": 229,
+        "wer_percent": 31.0,
+        "exact": 2,
+        "empty": 1,
+        "with_numbers": 11,
+        "correct_numbers": 7,
+        "wrong_numbers": 3,
+        "acoustic_control_overrides": 0
+      },
+      "paired": {
+        "cases": 16,
+        "piper_better": 25,
+        "piper_worse": 0,
+        "tied": 0,
+        "delta_wer_pp": -63.32,
+        "bootstrap_ci_pp": [
+          -77.0,
+          -49.28
+        ]
+      }
+    },
+    "kk": {
+      "espeak": {
+        "n": 25,
+        "edits": 210,
+        "words": 213,
+        "wer_percent": 98.59,
+        "exact": 0,
+        "empty": 1,
+        "with_numbers": 11,
+        "correct_numbers": 5,
+        "wrong_numbers": 5,
+        "acoustic_control_overrides": 0
+      },
+      "piper": {
+        "n": 25,
+        "edits": 42,
+        "words": 213,
+        "wer_percent": 19.72,
+        "exact": 8,
+        "empty": 0,
+        "with_numbers": 11,
+        "correct_numbers": 11,
+        "wrong_numbers": 0,
+        "acoustic_control_overrides": 0
+      },
+      "paired": {
+        "cases": 16,
+        "piper_better": 25,
+        "piper_worse": 0,
+        "tied": 0,
+        "delta_wer_pp": -78.87,
+        "bootstrap_ci_pp": [
+          -88.7,
+          -67.01
+        ]
+      }
+    }
+  },
+  "version_note": {
+    "source_version_at_start": "0.2.1",
+    "process_started": "2026-12-16T07:52:10+05:00",
+    "source_tree_update": "2026-12-16T07:57:43+05:00",
+    "observation": "The running process retained the imported 0.2.1 code. This is not a 0.2.2 run.",
+    "scope": "source ASR only",
+    "changed_on_disk_after_import": {
+      "voice_worker.py": {
+        "start": "3f403e5671a516bdb71d21efeb3d49a08f49e0aa6c09ea07c3a7b66781b71496",
+        "after": "e2b1ef4d31ba05368e83cd2497fd7ea9f8fa6cb04a96c44e2402d672b26d27c0"
+      },
+      "voice_vosk.py": {
+        "start": "2cdf944bf29538f91956ff7ead4dcf70f590cd94d9bfbf7b82f0515524e1cbdb",
+        "after": "4da4db6386d83cff03eba2847fa66dfd6a69c09b537242eb09c91770ae76edf6"
+      },
+      "engine.py": {
+        "start": "1f9fb996862b23856e342bdc0a035dc4673fd03a36cc658e78579a27e342a19a",
+        "after": "4a38d2d972600de6db14b6bfdf5bfcb48652b99467534a3dd613598cc6dffbc6"
+      },
+      "models/manifest.json": {
+        "start": "0a248ce2286558eb33a62044053ad945963dce4209887a0841b28aa2adadedc1",
+        "after": "29690816ac8deef43f54525aa9ac8127be580d3f9a41bdb538a15e8f8d187027"
+      }
+    }
+  }
+}

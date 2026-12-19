@@ -1,0 +1,39 @@
+{
+  "method_sha256": "1ecc604e3c524cbca4bbfcac57a83a9ae92608829c237023aa68c5fcd7529cb2",
+  "scope": "Prebuild. Local sleep child, unconnected socket and separate isolation preflight.",
+  "negative": {
+    "samples": 6,
+    "positive_samples": 0,
+    "incomplete_samples": 0,
+    "max_processes": 2,
+    "method": "libproc child tree, macOS lsof -nP -a -p <pid-list> -i -Fp",
+    "limitation": "Periodic snapshots miss short-lived sockets and unsuccessful attempts. Detached services and WebKit processes outside this tree are not covered.",
+    "network_deny": "NOT_RUN",
+    "test_started": true,
+    "returncode": 0,
+    "elapsed_s": 3.3851505420170724
+  },
+  "positive": {
+    "samples": 6,
+    "positive_samples": 5,
+    "incomplete_samples": 0,
+    "max_processes": 1,
+    "method": "libproc child tree, macOS lsof -nP -a -p <pid-list> -i -Fp",
+    "limitation": "Periodic snapshots miss short-lived sockets and unsuccessful attempts. Detached services and WebKit processes outside this tree are not covered.",
+    "network_deny": "NOT_RUN",
+    "test_started": true,
+    "returncode": 0,
+    "elapsed_s": 3.4605112079298124
+  },
+  "sandbox_probe": {
+    "samples": 0,
+    "positive_samples": 0,
+    "incomplete_samples": 0,
+    "max_processes": 0,
+    "method": "libproc child tree, macOS lsof -nP -a -p <pid-list> -i -Fp",
+    "limitation": "Periodic snapshots miss short-lived sockets and unsuccessful attempts. Detached services and WebKit processes outside this tree are not covered.",
+    "network_deny": "BLOCKED",
+    "test_started": false,
+    "preflight_exit": 71
+  }
+}

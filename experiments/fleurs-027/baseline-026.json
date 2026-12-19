@@ -1,0 +1,206 @@
+{
+  "version": "0.2.6",
+  "archive": {
+    "bytes": 3719712060,
+    "sha256": "7e2c91572d6dbd92a0eea9a5e585bab4082296384445087e3aefb6f61cab4f42",
+    "files": 922,
+    "inventory_sha256": "a6d29f295eaef64bd5d90f958be66a8d7fbeec7ac37bd0f88f233605d3edef02",
+    "signature": "ad hoc",
+    "runtime_sha256": "d0e0a4f87f4015267d73cbaa3e460823aa0644e4a9732fc6491e5d69e5c52785",
+    "demo_sha256": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+    "manifest_sha256": "765915676cfedb070c0f48083d360deb697857dad6bd2ef3bcfe72eab7a91ad4",
+    "shared_files": 50
+  },
+  "selection": "e588ef6fd3f3edef151625ca4ed470966e9d50a3af43955b2219efc78ae6838f",
+  "scripts": {
+    "experiments/fleurs-026/score.py": "5a6bc3dccacb93f7b2fe74acc4248ba6899519b8ac6f103c57b823a10851ee58",
+    "scripts/case_metrics.py": "7b35fc4ec7649e69e6153e81dd9fada519144b06b0f1c71e1d8c4ef7351e39b6",
+    "engine.py": "e231eb2a99f46be078d25f61c498800f7dc442f8d2e4fc056b02aee7608cfad4",
+    "speech.py": "9fd9664680d52a22a21edf2ef20ded02b602a62a5aa85d7bedf9f2b933ae8dd5",
+    "voice_worker.py": "d65ccc3cb4abf5f70ed3cef5f5f6e8227d4a23d12a70822578273da074be1beb"
+  },
+  "trials": {
+    "ru/vosk.json": "3f7cf66d925f42c2267c6766c7dabc09d20132d855bbbb43b0f5ba7c7f3947fa",
+    "kk/vosk.json": "3d32f6b664fcb57dc0f6214fc8f910de2ac44c9338ae3b6528b2c62680b897d5",
+    "kk/vosk-large.json": "44948fa4cbaf8fe06953ddce9d9ce9c6ebd62e6c88f0e2a0545bea9cba82e671"
+  },
+  "reference_sha256": {
+    "ru": "8e00bb6b90c7ae3d5a32c07643126bebde5aa7cbaa739c365ba04b4c80c65f3e",
+    "kk": "5490ff8cff166f828b3e788e890ed7ae10189cf53720f1ff2490a25bf74f7926"
+  },
+  "audio": {
+    "ru": "72ae4980a3538208c7e7ed25007dbc9f52eb2a5d3f016f05c456ff956815a113",
+    "kk": "0a0b37fe917719312ca5c7d96ae2d9dbfe974a42506249172218f6ecbc5e1948"
+  },
+  "asr_files": {
+    "runner/vosk/libvosk.dyld": {
+      "sha256": "82fdfba0dde392a7dbba70f9c1a17f6e3da27a50444a9f53939508525a1e6fdf",
+      "revision": "0.3.44",
+      "bytes": 12533472
+    },
+    "vosk-kk/README": {
+      "sha256": "fbd3d0a02763566bc7fdda6086101ca9c4baaf7f6038f34c52a560f73c66ffa4",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 1043
+    },
+    "vosk-kk/am/final.mdl": {
+      "sha256": "e6fb91f33a9b7a958434f36e244a8a546a56bc73293afb4d533ba5de638a0e04",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 16742784
+    },
+    "vosk-kk/conf/mfcc.conf": {
+      "sha256": "cdb0d516e5b8886092f1d840c628107703a65b571dc3b16b888a9a3978958b96",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 128
+    },
+    "vosk-kk/conf/model.conf": {
+      "sha256": "0dc8a54d695213538447bfb64d89114c651d9d7dd407bde59c6c68ddd22fca7c",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 289
+    },
+    "vosk-kk/graph/Gr.fst": {
+      "sha256": "a75e73747dc1ef68e02a535ea54cee4f44b10528201a6b35e1af9da5eb5f63bd",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 51226147
+    },
+    "vosk-kk/graph/HCLr.fst": {
+      "sha256": "0ff225370ce0b648e5175b3c9ceaaf87c2a1a53e737ca3210eab8152b8b72123",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 28873674
+    },
+    "vosk-kk/graph/disambig_tid.int": {
+      "sha256": "32d37c456e7611b95e33c8305f6ae863685608e3a2f0bcf8b6131132863bb722",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 24
+    },
+    "vosk-kk/graph/phones/word_boundary.int": {
+      "sha256": "27ee15c155e843da2c0f0d1af2cd6425e50d84f8ec8edd2a66ed6792dc08f69f",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 1806
+    },
+    "vosk-kk/ivector/final.dubm": {
+      "sha256": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 168048
+    },
+    "vosk-kk/ivector/final.ie": {
+      "sha256": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 9927287
+    },
+    "vosk-kk/ivector/final.mat": {
+      "sha256": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 44975
+    },
+    "vosk-kk/ivector/global_cmvn.stats": {
+      "sha256": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 1077
+    },
+    "vosk-kk/ivector/online_cmvn.conf": {
+      "sha256": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 95
+    },
+    "vosk-kk/ivector/splice.conf": {
+      "sha256": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+      "revision": "vosk-model-small-kz-0.42",
+      "bytes": 35
+    },
+    "vosk-ru/README": {
+      "sha256": "b662517cacda14945e159538d6dd8faff23bd706e024c4fb338b6013c9939b9e",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 660
+    },
+    "vosk-ru/am/final.mdl": {
+      "sha256": "36d67b53dc90d96ea48097f9e17e7c5937689ad76cb8bed25091317bbaf25919",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 15862383
+    },
+    "vosk-ru/conf/mfcc.conf": {
+      "sha256": "1e2228006d01d805ad1c267fee9f79709ca87ac51bd82b0e3f5c69ba543f0fc4",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 131
+    },
+    "vosk-ru/conf/model.conf": {
+      "sha256": "dd7178da0e99fdbe489816c1e9702c3daa28e02accacc2993e0becb7af33b80c",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 289
+    },
+    "vosk-ru/graph/Gr.fst": {
+      "sha256": "189b4f67c69eb34b9d8b47b12f184665e5445667ca5264579b61c6b9eb2cef1e",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 32288259
+    },
+    "vosk-ru/graph/HCLr.fst": {
+      "sha256": "0b096f4676f306aa3e60d2244ef1e24c5c699b8794acf3c3946b59bcc9dca831",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 32993810
+    },
+    "vosk-ru/graph/disambig_tid.int": {
+      "sha256": "c3af3dbc5eb301c4b282480d785c04b1642a8db83210a12332e9790e50146fd2",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 25
+    },
+    "vosk-ru/graph/phones/word_boundary.int": {
+      "sha256": "23081404fe1cc7338c013a4beec133637147d60472c06ab64ff88ee3d028a7b5",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 2166
+    },
+    "vosk-ru/ivector/final.dubm": {
+      "sha256": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 168048
+    },
+    "vosk-ru/ivector/final.ie": {
+      "sha256": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 9927287
+    },
+    "vosk-ru/ivector/final.mat": {
+      "sha256": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 44975
+    },
+    "vosk-ru/ivector/global_cmvn.stats": {
+      "sha256": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 1077
+    },
+    "vosk-ru/ivector/online_cmvn.conf": {
+      "sha256": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 95
+    },
+    "vosk-ru/ivector/splice.conf": {
+      "sha256": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+      "revision": "vosk-model-small-ru-0.22",
+      "bytes": 35
+    }
+  },
+  "external": {
+    "revision": "vosk-model-kz-0.42",
+    "files": {
+      "README": "3c08a41273a7d9f40a9ec1698f2eb4f033f3d984ca8ae10b5521c36f1cdb452e",
+      "am/final.mdl": "81ea4f614a0d50fa6720188ac3f0d7ab7b73eb703d689f7c01d150833710c19a",
+      "conf/mfcc.conf": "cdb0d516e5b8886092f1d840c628107703a65b571dc3b16b888a9a3978958b96",
+      "conf/model.conf": "d409c4153acc5a1f5dc6575c80b1166a30dd14ed15af449f5da60ad1ffebaae7",
+      "graph/HCLG.fst": "509f8a5ecf89853e24e8297ba59bc7dca77bcc906f92620fe479e33524f2c24c",
+      "graph/disambig_tid.int": "ff7fe9e864841b3dada25c475b952e1acd2449c890d99916cf57c674e065595a",
+      "graph/num_pdfs": "ff5fcd5b7adc5169067e6cb21ea8d10a3886d67b661f00dc3967902e5637596b",
+      "graph/phones/word_boundary.int": "27ee15c155e843da2c0f0d1af2cd6425e50d84f8ec8edd2a66ed6792dc08f69f",
+      "graph/phones/word_boundary.txt": "e61ef51573821188654d21f77e6f23b0ca53c4cff6f34d868738a7c8b5814119",
+      "graph/phones.txt": "1a38f65cc3f9e58e013538a7dce57f9ccc54a116e805618f212e8a609e02a133",
+      "graph/words.txt": "79e5e379b716e7554eccdb61e5baf7c7888196a72abffc030aee3cc7a24706fe",
+      "ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+      "ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+      "ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+      "ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+      "ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+      "ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+      "rescore/G.carpa": "29e5ec29bbafef93fbac5f20f0c7de37b1d679a00cc3f8366e504ed3ef2210e7",
+      "rescore/G.fst": "c4cb98970d86a9950d3dfaed1e580ace7145ece86b66c3c5d2f9ea6f84323d8a"
+    }
+  }
+}

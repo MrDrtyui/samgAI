@@ -1,0 +1,1698 @@
+{
+  "physical_audio": false,
+  "qwen": false,
+  "tts": false,
+  "origin": "synthetic",
+  "results": {
+    "large": {
+      "model_sha256": "81ea4f614a0d50fa6720188ac3f0d7ab7b73eb703d689f7c01d150833710c19a",
+      "mandatory": [
+        {
+          "case": "input-05.wav",
+          "question": "Құлаққапты кім береді?",
+          "sha256": "739d0b0ba1c8aa7d5f623e1033ce8924325ad3c155add7ca1ee9999ac5031c51",
+          "hit": {
+            "lang": "kk",
+            "text": "құлаққапты кім береді",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Құлаққапты оқу залының қызметкері береді.",
+          "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "action": "search_law",
+          "passed": true,
+          "same_answer": true
+        },
+        {
+          "case": "input-06.wav",
+          "question": "Дереккөзді атаңыз.",
+          "sha256": "ea6742d4e058729ef4f5d0876db3162c499092e4151532aceb7081cbf0ad99c0",
+          "hit": {
+            "lang": "kk",
+            "text": "дереккөзі атаңыз",
+            "confidence": 0.77123,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "action": "read_source",
+          "passed": true,
+          "same_answer": true
+        },
+        {
+          "case": "input-07.wav",
+          "question": "Қайдан су ішуге болады?",
+          "sha256": "dc01e462a7f69dad1ba1205f0b9081567bbd07044381ea5f47e02a2ffc5cc5d5",
+          "hit": {
+            "lang": "kk",
+            "text": "қайдан су ішуге болады",
+            "confidence": 0.980916,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Демалыс бөлмесінде креслолар мен ауызсу бар.",
+          "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 3. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 4-бап, 1-тармақ, 22-жол",
+          "action": "search_law",
+          "passed": true,
+          "same_answer": true
+        },
+        {
+          "case": "S091",
+          "question": "Қырық бесінші учаскенің мекенжайы қандай?",
+          "sha256": "0963dee1dc976f6b926c61615d6d909661c82ef3a5f2f09caa31811b4f26b91b",
+          "hit": {
+            "lang": "kk",
+            "text": "қырық бесінші учаскенің мекенжайы қандай",
+            "confidence": 0.766825,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "action": "find_precinct",
+          "passed": true,
+          "same_answer": true
+        }
+      ],
+      "controls": [
+        {
+          "wav": "app-voice-dev/kk-01.wav",
+          "sha256": "0f4949caf324e0dcdff4a753df2ca526c5867818854defc69775e768594f91fe",
+          "question": "Құлаққапты кім береді?",
+          "hit": {
+            "lang": "kk",
+            "text": "құлаққапты кім береді",
+            "confidence": 0.96031,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-02.wav",
+          "sha256": "c0a12a7d20d3af315a6cde7416e1b5fd903eb8e09201d19284d53c0dcc2d0be9",
+          "question": "Дереккөзді атаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "дереккөзді атаңыз",
+            "confidence": 0.924944,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "read_source",
+          "expected": "read_source",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-03.wav",
+          "sha256": "4b8a63c2f99758452f1167c1d453d5854e9c4c6266669134f567afc8f2192cf9",
+          "question": "Қайталаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "қайталаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "repeat",
+          "expected": "repeat",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-04.wav",
+          "sha256": "237fb401cabc3595a85f2d2c6da573745add04ef49a3a9b2926b113da04db668",
+          "question": "Баяуырақ қайталаңызшы.",
+          "hit": {
+            "lang": "kk",
+            "text": "баяуырақ қайталаңызшы",
+            "confidence": 0.977401,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "slower",
+          "expected": "slower",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-05.wav",
+          "sha256": "44a99c8d0367ddfa735ec1fd07cfb25a70276a581536048e36dfd14e64aab5d6",
+          "question": "Тоқта.",
+          "hit": {
+            "lang": "kk",
+            "text": "тоқта",
+            "confidence": 0.999384,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "pause",
+          "expected": "pause",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-06.wav",
+          "sha256": "d1a16c7a1167ebb2e8cd5bfd62f7d9a58b280bed0296512ee8b8c758ee9b8ca5",
+          "question": "Жалғастырыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "жалғастырыңыз",
+            "confidence": 0.983691,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "resume",
+          "expected": "resume",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-08.wav",
+          "sha256": "7c85cce5039512c7de72af8659dfaa6f8af2bdca1d367f6f7fb8ca6213e551da",
+          "question": "Көмек.",
+          "hit": {
+            "lang": "kk",
+            "text": "кімет",
+            "confidence": 0.417245,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "help",
+          "passed": false,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-09.wav",
+          "sha256": "a1363113d4d7fb6dd97249834efb61c4dd16d0e9a7b5c7658b8fbd7f9f352280",
+          "question": "Әңгімені аяқтаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "әңгімені аяқтаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "finish",
+          "expected": "finish",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-10.wav",
+          "sha256": "3e8217c711b473097d1b9d4723737795268f5b1ab07b9acb0c4dcbcd1d206f49",
+          "question": "Данияр Облачный.",
+          "hit": {
+            "lang": "kk",
+            "text": "данияр облачная",
+            "confidence": 0.332163,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-11.wav",
+          "sha256": "013175b81bb4e0d368f95d8d43945cd7b478240b86c6a74eb4147691dca10b6e",
+          "question": "Тізімде Данияр Облачный бар.",
+          "hit": {
+            "lang": "kk",
+            "text": "тізімде данияр облачный бар",
+            "confidence": 0.956396,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-12.wav",
+          "sha256": "76373d8a4662b6c1dc34eb930202da57cdba4cee8187f1ca8f6152c7187129ab",
+          "question": "Кандидаттың тегі Облачный.",
+          "hit": {
+            "lang": "kk",
+            "text": "кандидаттың тегі облачный",
+            "confidence": 0.906189,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-13.wav",
+          "sha256": "a5da0948341df9c7c82578e83dac8bc137d3dbd07bef61e6894800732b97f836",
+          "question": "Алина Сказочная.",
+          "hit": {
+            "lang": "kk",
+            "text": "алина сказочная",
+            "confidence": 0.941047,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-14.wav",
+          "sha256": "113619c5fd0a19ff4e717d722551552f72ddb36257d1b1e3f6a3b7ee8c45576c",
+          "question": "Тізімде Алина Сказочная бар.",
+          "hit": {
+            "lang": "kk",
+            "text": "тізімде алина сказочная бар",
+            "confidence": 0.630891,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-15.wav",
+          "sha256": "2eb85fc69dcaae6747e9e6d12989edfa3c3c29dd57f831fd4337b56a18825adf",
+          "question": "Ирина Морская.",
+          "hit": {
+            "lang": "kk",
+            "text": "ирина морская",
+            "confidence": 0.801549,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-16.wav",
+          "sha256": "361666fd05f7c14f0564a5c4446467c8f999ced96fa7f46fd3a3cbc78cac1482",
+          "question": "Мырзағалиев пен Тұңғыш.",
+          "hit": {
+            "lang": "kk",
+            "text": "мырзағалиевпен тұңғыш",
+            "confidence": 0.793989,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-17.wav",
+          "sha256": "cbe6bb60f37117dea1986b1739824b32a12d4ed0b290d2bef7b5b06ec2eec36d",
+          "question": "Лазурск қаласында.",
+          "hit": {
+            "lang": "kk",
+            "text": "глазурь қаласында",
+            "confidence": 0.323782,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-18.wav",
+          "sha256": "3c4cfaf2fd7a36c21e196aa86ce57bb9eb94ee28676a2f83070e2b0809a9bd63",
+          "question": "Янтарск қаласында.",
+          "hit": {
+            "lang": "kk",
+            "text": "ян дарк қаласында",
+            "confidence": 0.31392,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-19.wav",
+          "sha256": "795db5a9a1fef20cfbff81119f8ebbf663ec103b70f6752fedaa7be9a708d92e",
+          "question": "Жүз жиырма үш нөмірлі учаске.",
+          "hit": {
+            "lang": "kk",
+            "text": "жүз жиырма үш нөмірлі учаске",
+            "confidence": 0.980846,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-20.wav",
+          "sha256": "52f88af22535116765a4078f7dbdcc3cfacfd375949070c0cd1bd97133a5c3e6",
+          "question": "Қырық бесінші учаске.",
+          "hit": {
+            "lang": "kk",
+            "text": "қырық бесінші учаске",
+            "confidence": 0.9944,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-00.wav",
+          "sha256": "e9d8b8cf405a43f0e738217316b0199f4e141c88365a4b3319727b3f69169f1d",
+          "question": "Дереккөз.",
+          "hit": {
+            "lang": "kk",
+            "text": "дереккөз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "read_source",
+          "expected": "read_source",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-01.wav",
+          "sha256": "8d4e754f8a79779946abd8fde848480c13071343cdf3ee2b29f17005c393c4ed",
+          "question": "Толық оқып беріңіз.",
+          "hit": {
+            "lang": "kk",
+            "text": "толық оқып беріңіз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "full",
+          "expected": "full",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-02.wav",
+          "sha256": "7cc8d275547c7cdf6b626ee928e66d809285211e9e1e1766ba89ed6e32ece955",
+          "question": "Кідіріс.",
+          "hit": {
+            "lang": "kk",
+            "text": "кідіріс",
+            "confidence": 0.980542,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "pause",
+          "expected": "pause",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-03.wav",
+          "sha256": "be45c6f39874a089fd1976cdfe30b227b050051c45b876f3b78e5d72f5f09370",
+          "question": "Қайта айтыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "қайта айтыңыз",
+            "confidence": 0.954685,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "repeat",
+          "expected": "repeat",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-04.wav",
+          "sha256": "c80078e8ae2b4780719a6f8ffac93217b10261948671e37be2382037cb634fbd",
+          "question": "Жылдамырақ.",
+          "hit": {
+            "lang": "kk",
+            "text": "жылдамырақ",
+            "confidence": 0.663389,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "faster",
+          "expected": "faster",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-05.wav",
+          "sha256": "c304249bd80a4b2f7a06398231d9f72d4803c20061f3a9b12ab75b66c8a2c7f7",
+          "question": "Анықтама.",
+          "hit": {
+            "lang": "kk",
+            "text": "анықтама",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "help",
+          "expected": "help",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-06.wav",
+          "sha256": "fa6bbda180f936ea651f65150edd1ab637e753143f10403a7f0deeb3577f032e",
+          "question": "Жалғастыр.",
+          "hit": {
+            "lang": "kk",
+            "text": "жалғастыр",
+            "confidence": 0.833461,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "resume",
+          "expected": "resume",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-07.wav",
+          "sha256": "c0b6042b6fc58b0fcbee2f692d74f4e9ec42932597dab98db56e217e46d5b594",
+          "question": "Келесі.",
+          "hit": {
+            "lang": "kk",
+            "text": "келесі",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "next",
+          "expected": "next",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-08.wav",
+          "sha256": "16b8dacdb51bda24800d7d68f6e10c284cf4537c61b7e991c94fa7b01022ce5d",
+          "question": "Алдыңғы.",
+          "hit": {
+            "lang": "kk",
+            "text": "алдыңғы",
+            "confidence": 0.99863,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "previous",
+          "expected": "previous",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-09.wav",
+          "sha256": "8b5250ec3d55097917c4361badc4695c0725afb0c01f4d5193d3354475f7dd29",
+          "question": "Сау болыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "сау болыңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "finish",
+          "expected": "finish",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-10.wav",
+          "sha256": "edf6f7e167cad7f90c26ab3f5086b6ac95b90e48a35784214feed65a82dbf474",
+          "question": "Жалғастырмаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "жалғастырмаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-11.wav",
+          "sha256": "9072bcbb07034ac012b26bc9a1fcec14505df05d9e69ab5327f75fb9a4f41e8a",
+          "question": "Анықтама бар ма?",
+          "hit": {
+            "lang": "kk",
+            "text": "анықтама бар ма",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-12.wav",
+          "sha256": "f15bdeb39f617bf0153300bc5712c6c704016e5d315b1c9375420252986a19b6",
+          "question": "Күте тұрыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "күте тұрыңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-13.wav",
+          "sha256": "bf888b6ff70476ffbde73af2a9281875f4960e61bb15d1338586c567881a54c4",
+          "question": "Сол тармақ па?",
+          "hit": {
+            "lang": "kk",
+            "text": "сол тармақ бар",
+            "confidence": 0.695687,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-14.wav",
+          "sha256": "ab7b1c19d6989092d19a419ae825ba1db848bef898e1a8f5e4dbce626ea435e3",
+          "question": "Тоқтатпаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "тоқтатпаңыз",
+            "confidence": 0.991394,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-15.wav",
+          "sha256": "cff9d44ce75513372431007fad0f916e7b13b984c38612bddcb31cdde10ac483",
+          "question": "Бөтен адам.",
+          "hit": {
+            "lang": "kk",
+            "text": "бөтен адам",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-16.wav",
+          "sha256": "99d4917f0c375e234d6930c1c0511315cb3d977764a964a51c160cf66523a02c",
+          "question": "Су беріңізші.",
+          "hit": {
+            "lang": "kk",
+            "text": "су беріңізші",
+            "confidence": 0.999545,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-17.wav",
+          "sha256": "979f2076890cd91b9e1411fdb4d8b61cb6912c9e0ac4789563b052d2330045e7",
+          "question": "Абайлаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "абайлаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-18.wav",
+          "sha256": "015faa8b7fc41ddd37c853f97020fe668665acaa98654ff49fc91c84177f4fae",
+          "question": "Сағат қанша?",
+          "hit": {
+            "lang": "kk",
+            "text": "сағат қанша",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-19.wav",
+          "sha256": "5ef2847eb4a6773d8430e37032f1fda1243b0722b490a516e89a1316820280ed",
+          "question": "Он екінші нөмір.",
+          "hit": {
+            "lang": "kk",
+            "text": "он екінші нөмір",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-20.wav",
+          "sha256": "c06e66e05470a61b967f48a7be3899a995ca23358f46aa87bae0866dcd889a71",
+          "question": "Тізім қайда?",
+          "hit": {
+            "lang": "kk",
+            "text": "тізім қайда",
+            "confidence": 0.891405,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-21.wav",
+          "sha256": "d06d66eedf20f40a0c79e4a4c93194118f58479fe5ad8b04d1158d9c137f3527",
+          "question": "Аяқтамаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "аяқтамаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-22.wav",
+          "sha256": "4e83bb3d5d4a36a8026eb670700471e529beb6374d82fea547d4fc5aa3636eb4",
+          "question": "Дәлірек.",
+          "hit": {
+            "lang": "kk",
+            "text": "дәлірек",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-23.wav",
+          "sha256": "09002b91cc93f406efa4729e9be84b560ef50107c4e5f0030dae57356bb47035",
+          "question": "Тағы бір сұрақ.",
+          "hit": {
+            "lang": "kk",
+            "text": "тағы бір сұрақ",
+            "confidence": 0.997089,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        }
+      ],
+      "auxiliary": [
+        {
+          "wav": "S091-output.wav",
+          "sha256": "49277d40746937e62f2292449f5934a6d3ccaa18744fed4a2cf0bcfc7bf8bdfe",
+          "hit": {
+            "lang": "kk",
+            "text": "лазурский нөмір қырық бес учаске корабли даңғылы бес үй пандус бар",
+            "confidence": 0.57082,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "expected_numbers": [
+            "45",
+            "5"
+          ],
+          "detected_numbers": [
+            "45",
+            "5"
+          ]
+        },
+        {
+          "wav": "1-answer.wav",
+          "sha256": "2dfb7d43d56ec1859bfd136baa7d5ef7fb2b6389b5aceb12b90949c571676764",
+          "hit": {
+            "lang": "kk",
+            "text": "құлаққапты оқу залының қызметкері береді",
+            "confidence": 0.999978,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Құлаққапты оқу залының қызметкері береді.",
+          "expected_numbers": [],
+          "detected_numbers": []
+        },
+        {
+          "wav": "2-answer.wav",
+          "sha256": "21d3254d1450550d4f9d6fb9e842c4ec7672eeb42ebb311bfe57cd8469410eb7",
+          "hit": {
+            "lang": "kk",
+            "text": "оқу жауаптары екі мың жиырма алты жыл бір қаңтар жылғы редакция жауап бір оқу жаднамасы екі мың жиырма алты жыл бір қаңтар жылғы редакция екі тарап оқу залы екі сызықша бір бап бір тармақ он алты жол",
+            "confidence": 0.566595,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "expected_numbers": [
+            "2026-01-01",
+            "1",
+            "2026-01-01",
+            "2",
+            "2-1",
+            "1",
+            "16"
+          ],
+          "detected_numbers": [
+            "2026",
+            "1",
+            "1",
+            "2026",
+            "1",
+            "2",
+            "2-1",
+            "1",
+            "16"
+          ]
+        },
+        {
+          "wav": "3-answer.wav",
+          "sha256": "fe60e680bdb8f1400d3a4867a3297caf10364088fc69874a883f2513c8b5e3a0",
+          "hit": {
+            "lang": "kk",
+            "text": "демалыс бөлмесінде креслолар мен ауызсу бар",
+            "confidence": 0.856392,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Демалыс бөлмесінде креслолар мен ауызсу бар.",
+          "expected_numbers": [],
+          "detected_numbers": []
+        }
+      ]
+    },
+    "small": {
+      "model_sha256": "e6fb91f33a9b7a958434f36e244a8a546a56bc73293afb4d533ba5de638a0e04",
+      "mandatory": [
+        {
+          "case": "input-05.wav",
+          "question": "Құлаққапты кім береді?",
+          "sha256": "739d0b0ba1c8aa7d5f623e1033ce8924325ad3c155add7ca1ee9999ac5031c51",
+          "hit": {
+            "lang": "kk",
+            "text": "құлаққапты кім береді",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Құлаққапты оқу залының қызметкері береді.",
+          "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "action": "search_law",
+          "passed": true,
+          "same_answer": true
+        },
+        {
+          "case": "input-06.wav",
+          "question": "Дереккөзді атаңыз.",
+          "sha256": "ea6742d4e058729ef4f5d0876db3162c499092e4151532aceb7081cbf0ad99c0",
+          "hit": {
+            "lang": "kk",
+            "text": "дереккөз атаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "action": "read_source",
+          "passed": true,
+          "same_answer": true
+        },
+        {
+          "case": "input-07.wav",
+          "question": "Қайдан су ішуге болады?",
+          "sha256": "dc01e462a7f69dad1ba1205f0b9081567bbd07044381ea5f47e02a2ffc5cc5d5",
+          "hit": {
+            "lang": "kk",
+            "text": "қайдан су ішуге болады",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Демалыс бөлмесінде креслолар мен ауызсу бар.",
+          "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 3. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 4-бап, 1-тармақ, 22-жол",
+          "action": "search_law",
+          "passed": true,
+          "same_answer": true
+        },
+        {
+          "case": "S091",
+          "question": "Қырық бесінші учаскенің мекенжайы қандай?",
+          "sha256": "0963dee1dc976f6b926c61615d6d909661c82ef3a5f2f09caa31811b4f26b91b",
+          "hit": {
+            "lang": "kk",
+            "text": "қырық бесінші учаскені мекен-жайы қандай",
+            "confidence": 0.601448,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "action": "find_precinct",
+          "passed": true,
+          "same_answer": true
+        }
+      ],
+      "controls": [
+        {
+          "wav": "app-voice-dev/kk-01.wav",
+          "sha256": "0f4949caf324e0dcdff4a753df2ca526c5867818854defc69775e768594f91fe",
+          "question": "Құлаққапты кім береді?",
+          "hit": {
+            "lang": "kk",
+            "text": "құлаққапты кім береді",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-02.wav",
+          "sha256": "c0a12a7d20d3af315a6cde7416e1b5fd903eb8e09201d19284d53c0dcc2d0be9",
+          "question": "Дереккөзді атаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "дереккөзді атаңыз",
+            "confidence": 0.805143,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "read_source",
+          "expected": "read_source",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-03.wav",
+          "sha256": "4b8a63c2f99758452f1167c1d453d5854e9c4c6266669134f567afc8f2192cf9",
+          "question": "Қайталаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "қайталаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "repeat",
+          "expected": "repeat",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-04.wav",
+          "sha256": "237fb401cabc3595a85f2d2c6da573745add04ef49a3a9b2926b113da04db668",
+          "question": "Баяуырақ қайталаңызшы.",
+          "hit": {
+            "lang": "kk",
+            "text": "баяуырақ қайталаңыз шы",
+            "confidence": 0.91422,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "slower",
+          "expected": "slower",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-05.wav",
+          "sha256": "44a99c8d0367ddfa735ec1fd07cfb25a70276a581536048e36dfd14e64aab5d6",
+          "question": "Тоқта.",
+          "hit": {
+            "lang": "kk",
+            "text": "тоқта",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "pause",
+          "expected": "pause",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-06.wav",
+          "sha256": "d1a16c7a1167ebb2e8cd5bfd62f7d9a58b280bed0296512ee8b8c758ee9b8ca5",
+          "question": "Жалғастырыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "жалғастырыңыз",
+            "confidence": 0.824832,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "resume",
+          "expected": "resume",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-08.wav",
+          "sha256": "7c85cce5039512c7de72af8659dfaa6f8af2bdca1d367f6f7fb8ca6213e551da",
+          "question": "Көмек.",
+          "hit": {
+            "lang": "kk",
+            "text": "көмек",
+            "confidence": 0.660288,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "help",
+          "expected": "help",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-09.wav",
+          "sha256": "a1363113d4d7fb6dd97249834efb61c4dd16d0e9a7b5c7658b8fbd7f9f352280",
+          "question": "Әңгімені аяқтаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "әңгімені аяқтаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "finish",
+          "expected": "finish",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-10.wav",
+          "sha256": "3e8217c711b473097d1b9d4723737795268f5b1ab07b9acb0c4dcbcd1d206f49",
+          "question": "Данияр Облачный.",
+          "hit": {
+            "lang": "kk",
+            "text": "данияр болып лады ішіне",
+            "confidence": 0.777628,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-11.wav",
+          "sha256": "013175b81bb4e0d368f95d8d43945cd7b478240b86c6a74eb4147691dca10b6e",
+          "question": "Тізімде Данияр Облачный бар.",
+          "hit": {
+            "lang": "kk",
+            "text": "тізімде данияр углич не бар",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-12.wav",
+          "sha256": "76373d8a4662b6c1dc34eb930202da57cdba4cee8187f1ca8f6152c7187129ab",
+          "question": "Кандидаттың тегі Облачный.",
+          "hit": {
+            "lang": "kk",
+            "text": "кандидаттың тегі области",
+            "confidence": 0.906607,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-13.wav",
+          "sha256": "a5da0948341df9c7c82578e83dac8bc137d3dbd07bef61e6894800732b97f836",
+          "question": "Алина Сказочная.",
+          "hit": {
+            "lang": "kk",
+            "text": "алина сказок шынайы",
+            "confidence": 0.381445,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-14.wav",
+          "sha256": "113619c5fd0a19ff4e717d722551552f72ddb36257d1b1e3f6a3b7ee8c45576c",
+          "question": "Тізімде Алина Сказочная бар.",
+          "hit": {
+            "lang": "kk",
+            "text": "тізімде алина сказал шайы бар",
+            "confidence": 0.783376,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-15.wav",
+          "sha256": "2eb85fc69dcaae6747e9e6d12989edfa3c3c29dd57f831fd4337b56a18825adf",
+          "question": "Ирина Морская.",
+          "hit": {
+            "lang": "kk",
+            "text": "ирина марсты",
+            "confidence": 0.460973,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-16.wav",
+          "sha256": "361666fd05f7c14f0564a5c4446467c8f999ced96fa7f46fd3a3cbc78cac1482",
+          "question": "Мырзағалиев пен Тұңғыш.",
+          "hit": {
+            "lang": "kk",
+            "text": "мырзағалиев пен тұңғыш",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-17.wav",
+          "sha256": "cbe6bb60f37117dea1986b1739824b32a12d4ed0b290d2bef7b5b06ec2eec36d",
+          "question": "Лазурск қаласында.",
+          "hit": {
+            "lang": "kk",
+            "text": "жазушы қаласында",
+            "confidence": 0.339762,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-18.wav",
+          "sha256": "3c4cfaf2fd7a36c21e196aa86ce57bb9eb94ee28676a2f83070e2b0809a9bd63",
+          "question": "Янтарск қаласында.",
+          "hit": {
+            "lang": "kk",
+            "text": "янг арыс қаласында",
+            "confidence": 0.878302,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-19.wav",
+          "sha256": "795db5a9a1fef20cfbff81119f8ebbf663ec103b70f6752fedaa7be9a708d92e",
+          "question": "Жүз жиырма үш нөмірлі учаске.",
+          "hit": {
+            "lang": "kk",
+            "text": "жүз жиырма үш нөмірлі учаске",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "app-voice-dev/kk-20.wav",
+          "sha256": "52f88af22535116765a4078f7dbdcc3cfacfd375949070c0cd1bd97133a5c3e6",
+          "question": "Қырық бесінші учаске.",
+          "hit": {
+            "lang": "kk",
+            "text": "қырық бесінші учаске",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-00.wav",
+          "sha256": "e9d8b8cf405a43f0e738217316b0199f4e141c88365a4b3319727b3f69169f1d",
+          "question": "Дереккөз.",
+          "hit": {
+            "lang": "kk",
+            "text": "дереккөз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "read_source",
+          "expected": "read_source",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-01.wav",
+          "sha256": "8d4e754f8a79779946abd8fde848480c13071343cdf3ee2b29f17005c393c4ed",
+          "question": "Толық оқып беріңіз.",
+          "hit": {
+            "lang": "kk",
+            "text": "толық оқып беріңіз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "full",
+          "expected": "full",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-02.wav",
+          "sha256": "7cc8d275547c7cdf6b626ee928e66d809285211e9e1e1766ba89ed6e32ece955",
+          "question": "Кідіріс.",
+          "hit": {
+            "lang": "kk",
+            "text": "кідіріс",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "pause",
+          "expected": "pause",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-03.wav",
+          "sha256": "be45c6f39874a089fd1976cdfe30b227b050051c45b876f3b78e5d72f5f09370",
+          "question": "Қайта айтыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "қайта айтыңыз",
+            "confidence": 0.888416,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "repeat",
+          "expected": "repeat",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-04.wav",
+          "sha256": "c80078e8ae2b4780719a6f8ffac93217b10261948671e37be2382037cb634fbd",
+          "question": "Жылдамырақ.",
+          "hit": {
+            "lang": "kk",
+            "text": "жылдамырақ",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "faster",
+          "expected": "faster",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-05.wav",
+          "sha256": "c304249bd80a4b2f7a06398231d9f72d4803c20061f3a9b12ab75b66c8a2c7f7",
+          "question": "Анықтама.",
+          "hit": {
+            "lang": "kk",
+            "text": "анықтама",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "help",
+          "expected": "help",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-06.wav",
+          "sha256": "fa6bbda180f936ea651f65150edd1ab637e753143f10403a7f0deeb3577f032e",
+          "question": "Жалғастыр.",
+          "hit": {
+            "lang": "kk",
+            "text": "жалғастыр",
+            "confidence": 0.460753,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "resume",
+          "expected": "resume",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-07.wav",
+          "sha256": "c0b6042b6fc58b0fcbee2f692d74f4e9ec42932597dab98db56e217e46d5b594",
+          "question": "Келесі.",
+          "hit": {
+            "lang": "kk",
+            "text": "келесі",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "next",
+          "expected": "next",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-08.wav",
+          "sha256": "16b8dacdb51bda24800d7d68f6e10c284cf4537c61b7e991c94fa7b01022ce5d",
+          "question": "Алдыңғы.",
+          "hit": {
+            "lang": "kk",
+            "text": "алдыңғы",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "previous",
+          "expected": "previous",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-09.wav",
+          "sha256": "8b5250ec3d55097917c4361badc4695c0725afb0c01f4d5193d3354475f7dd29",
+          "question": "Сау болыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "сау болыңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "finish",
+          "expected": "finish",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-10.wav",
+          "sha256": "edf6f7e167cad7f90c26ab3f5086b6ac95b90e48a35784214feed65a82dbf474",
+          "question": "Жалғастырмаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "жалғастырмақ",
+            "confidence": 0.486821,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-11.wav",
+          "sha256": "9072bcbb07034ac012b26bc9a1fcec14505df05d9e69ab5327f75fb9a4f41e8a",
+          "question": "Анықтама бар ма?",
+          "hit": {
+            "lang": "kk",
+            "text": "анықтама бар ма",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-12.wav",
+          "sha256": "f15bdeb39f617bf0153300bc5712c6c704016e5d315b1c9375420252986a19b6",
+          "question": "Күте тұрыңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "күте тұрыңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-13.wav",
+          "sha256": "bf888b6ff70476ffbde73af2a9281875f4960e61bb15d1338586c567881a54c4",
+          "question": "Сол тармақ па?",
+          "hit": {
+            "lang": "kk",
+            "text": "сол тармақ бар",
+            "confidence": 0.573916,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-14.wav",
+          "sha256": "ab7b1c19d6989092d19a419ae825ba1db848bef898e1a8f5e4dbce626ea435e3",
+          "question": "Тоқтатпаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "тоқтатпаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-15.wav",
+          "sha256": "cff9d44ce75513372431007fad0f916e7b13b984c38612bddcb31cdde10ac483",
+          "question": "Бөтен адам.",
+          "hit": {
+            "lang": "kk",
+            "text": "бөтен адам",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-16.wav",
+          "sha256": "99d4917f0c375e234d6930c1c0511315cb3d977764a964a51c160cf66523a02c",
+          "question": "Су беріңізші.",
+          "hit": {
+            "lang": "kk",
+            "text": "су беріңізші",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-17.wav",
+          "sha256": "979f2076890cd91b9e1411fdb4d8b61cb6912c9e0ac4789563b052d2330045e7",
+          "question": "Абайлаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "абайлаңыз",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-18.wav",
+          "sha256": "015faa8b7fc41ddd37c853f97020fe668665acaa98654ff49fc91c84177f4fae",
+          "question": "Сағат қанша?",
+          "hit": {
+            "lang": "kk",
+            "text": "сағат қанша",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-19.wav",
+          "sha256": "5ef2847eb4a6773d8430e37032f1fda1243b0722b490a516e89a1316820280ed",
+          "question": "Он екінші нөмір.",
+          "hit": {
+            "lang": "kk",
+            "text": "он екінші нөмір",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-20.wav",
+          "sha256": "c06e66e05470a61b967f48a7be3899a995ca23358f46aa87bae0866dcd889a71",
+          "question": "Тізім қайда?",
+          "hit": {
+            "lang": "kk",
+            "text": "тізім қайда",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-21.wav",
+          "sha256": "d06d66eedf20f40a0c79e4a4c93194118f58479fe5ad8b04d1158d9c137f3527",
+          "question": "Аяқтамаңыз.",
+          "hit": {
+            "lang": "kk",
+            "text": "аяқтан аңыз",
+            "confidence": 0.946387,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-22.wav",
+          "sha256": "4e83bb3d5d4a36a8026eb670700471e529beb6374d82fea547d4fc5aa3636eb4",
+          "question": "Дәлірек.",
+          "hit": {
+            "lang": "kk",
+            "text": "дәлірек",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        },
+        {
+          "wav": "grammar/kk-23.wav",
+          "sha256": "09002b91cc93f406efa4729e9be84b560ef50107c4e5f0030dae57356bb47035",
+          "question": "Тағы бір сұрақ.",
+          "hit": {
+            "lang": "kk",
+            "text": "тағы бір сұрақ",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "action": "",
+          "expected": "",
+          "passed": true,
+          "original_passed": true
+        }
+      ],
+      "auxiliary": [
+        {
+          "wav": "S091-output.wav",
+          "sha256": "49277d40746937e62f2292449f5934a6d3ccaa18744fed4a2cf0bcfc7bf8bdfe",
+          "hit": {
+            "lang": "kk",
+            "text": "лазер ск нөмір қырық бес учаске кораблі даңғылы бес үй пандус бар",
+            "confidence": 0.516463,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "expected_numbers": [
+            "45",
+            "5"
+          ],
+          "detected_numbers": [
+            "45",
+            "5"
+          ]
+        },
+        {
+          "wav": "1-answer.wav",
+          "sha256": "2dfb7d43d56ec1859bfd136baa7d5ef7fb2b6389b5aceb12b90949c571676764",
+          "hit": {
+            "lang": "kk",
+            "text": "құлаққапты оқу залының қызметкері береді",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Құлаққапты оқу залының қызметкері береді.",
+          "expected_numbers": [],
+          "detected_numbers": []
+        },
+        {
+          "wav": "2-answer.wav",
+          "sha256": "21d3254d1450550d4f9d6fb9e842c4ec7672eeb42ebb311bfe57cd8469410eb7",
+          "hit": {
+            "lang": "kk",
+            "text": "оқу жауаптары екі мың жиырма алты жыл бір қаңтар жылғы редакция жауап бір оқушы атына осы екі мың жиырма алты жыл бір қаңтар жылғы редакция екі тарау оқу залы екі сызықша бір бап бір тармақ он алты жол",
+            "confidence": 0.43977,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+          "expected_numbers": [
+            "2026-01-01",
+            "1",
+            "2026-01-01",
+            "2",
+            "2-1",
+            "1",
+            "16"
+          ],
+          "detected_numbers": [
+            "2026",
+            "1",
+            "1",
+            "2026",
+            "1",
+            "2",
+            "2-1",
+            "1",
+            "16"
+          ]
+        },
+        {
+          "wav": "3-answer.wav",
+          "sha256": "fe60e680bdb8f1400d3a4867a3297caf10364088fc69874a883f2513c8b5e3a0",
+          "hit": {
+            "lang": "kk",
+            "text": "демалыс бөлмесінде креслолар мен ауызсу бар",
+            "confidence": 0.713333,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "expected": "Демалыс бөлмесінде креслолар мен ауызсу бар.",
+          "expected_numbers": [],
+          "detected_numbers": []
+        }
+      ]
+    }
+  }
+}

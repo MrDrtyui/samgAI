@@ -1,0 +1,959 @@
+{
+  "origin": "synthetic",
+  "packaged": true,
+  "status": "FAIL",
+  "dialogue": "source",
+  "synthesis": "--voice-worker",
+  "transcription": "--voice-worker",
+  "dialogue_sha256": {
+    "session.py": "eb084e7eee4094c77946420fa21248ba617f1c135c556101b77f8901050de886",
+    "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+    "engine.py": "abe0f862545e5b06f8720e00d2ad37f4bdf4000bb2b00f3f8b56a617a1cb9722",
+    "speech.py": "7306153b9482a489d0c71d7a5ccea6d7532fe2652baa46ccc4045bd84400af5e"
+  },
+  "os": "darwin",
+  "worker_sha256": "afc96a61be4c59924304fa5e365fa3567332f4729de41ef29f6adcb051c64970",
+  "model_manifest_sha256": "5287176ab9a74be87b540a4325be9931177fb49da4d4e2ad0693e20c70e1166f",
+  "program": "--voice-worker",
+  "physical_audio": false,
+  "results": {
+    "ru": [
+      {
+        "prompt": "Русский",
+        "speaker": 0,
+        "wav": "ru-00.wav",
+        "sha256": "10bb7ae60300cd6fef97ecb7fc64de6721dd0479ef0aafce09d0176f532cb206",
+        "tts_file_ms": 1824,
+        "duration": 0.97525,
+        "recognition": {
+          "text": "Русский",
+          "lang": "ru",
+          "engine": "MFCC-DTW",
+          "confidence": 0.9426695505777994,
+          "uncertain_number": false
+        },
+        "asr_ms": 6,
+        "expected": "switch",
+        "exact": true,
+        "action": "switch",
+        "source": "",
+        "calls": 0,
+        "answer": "Русский язык. Задайте вопрос после сигнала.",
+        "passed": true
+      },
+      {
+        "prompt": "Кто выдаёт наушники?",
+        "speaker": 0,
+        "wav": "ru-01.wav",
+        "sha256": "1d00f058659bab1d2ddb8cebb165661402b37243c0c63096985756c0fcdd4495",
+        "tts_file_ms": 79,
+        "duration": 1.938875,
+        "recognition": {
+          "text": "кто выдаёт наушники",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.613136,
+          "uncertain_number": false
+        },
+        "asr_ms": 2534,
+        "expected": "search_law",
+        "exact": true,
+        "action": "search_law",
+        "source": "Учебные ответы, редакция 2026-01-01, ответ 1. Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 2-1, пункт 1, строка 16",
+        "calls": 1,
+        "answer": "Наушники выдаёт сотрудник учебного зала.",
+        "passed": true,
+        "reply": "ru-01-reply.wav",
+        "reply_sha256": "3fe35cd43538285cc331a0ee3681aea9dcb81ce87664a22488679ade4d3a6646",
+        "reply_duration": 3.181125
+      },
+      {
+        "prompt": "Назовите источник.",
+        "speaker": 0,
+        "wav": "ru-02.wav",
+        "sha256": "a021aac73ee13430f710112d39a2ddc4124b7d1f5d72b2dfbad478cd698ecbfa",
+        "tts_file_ms": 110,
+        "duration": 1.729875,
+        "recognition": {
+          "text": "назовите источник",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1595,
+        "expected": "read_source",
+        "exact": true,
+        "action": "read_source",
+        "source": "Учебные ответы, редакция 2026-01-01, ответ 1. Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 2-1, пункт 1, строка 16",
+        "calls": 0,
+        "answer": "Учебные ответы, редакция 2026-01-01, ответ 1. Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 2-1, пункт 1, строка 16",
+        "passed": true,
+        "reply": "ru-02-reply.wav",
+        "reply_sha256": "c0f43775c36645bd06e8c909554441a4487fb09245306d1f50d3e00dfc9abadd",
+        "reply_duration": 16.5804375
+      },
+      {
+        "prompt": "Повтори.",
+        "speaker": 0,
+        "wav": "ru-03.wav",
+        "sha256": "20cf62c063cc3236b013651d0c25a9f444f045f7715e3c712f364741a46e7469",
+        "tts_file_ms": 125,
+        "duration": 1.1261875,
+        "recognition": {
+          "text": "повтори",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.776426,
+          "uncertain_number": false
+        },
+        "asr_ms": 1332,
+        "expected": "repeat",
+        "exact": true,
+        "action": "repeat",
+        "source": "Учебные ответы, редакция 2026-01-01, ответ 1. Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 2-1, пункт 1, строка 16",
+        "calls": 0,
+        "answer": "Наушники выдаёт сотрудник учебного зала.",
+        "passed": true,
+        "reply": "ru-03-reply.wav",
+        "reply_sha256": "fdba1190efb00b4182dc6442740170b899799cfb43d6b467aef82fccc3cdfa5b",
+        "reply_duration": 3.1463125
+      },
+      {
+        "prompt": "Повтори медленнее.",
+        "speaker": 0,
+        "wav": "ru-04.wav",
+        "sha256": "f5b14d274f94d82037e70da7e0c53be0c8162ed94e238b9873a5ddcecd6d6dd7",
+        "tts_file_ms": 136,
+        "duration": 1.66025,
+        "recognition": {
+          "text": "по старения длине",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.552497,
+          "uncertain_number": false
+        },
+        "asr_ms": 1207,
+        "expected": "slower",
+        "exact": false,
+        "action": "refuse",
+        "source": "",
+        "calls": 1,
+        "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+        "passed": false
+      },
+      {
+        "prompt": "Стоп.",
+        "speaker": 0,
+        "wav": "ru-05.wav",
+        "sha256": "904377e6500638631b245245c83836a71e34dd8b5b53bc9d774d15e3260cd611",
+        "tts_file_ms": 116,
+        "duration": 0.8010625,
+        "recognition": {
+          "text": "старту",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.691154,
+          "uncertain_number": false
+        },
+        "asr_ms": 826,
+        "expected": "pause",
+        "exact": false,
+        "action": "search_law",
+        "source": "Учебные ответы, редакция 2026-01-01, ответ 2. Учебная памятка, редакция 2026-01-01, Глава 1. Знакомство, статья 1, пункт 1, строка 7",
+        "calls": 1,
+        "answer": "Учебная экскурсия начинается у синей стойки.",
+        "passed": false
+      },
+      {
+        "prompt": "Продолжи.",
+        "speaker": 0,
+        "wav": "ru-06.wav",
+        "sha256": "ddb0f566bfee77065146961e4ddca18ebc1c47b2723c5f76e47eb4344fc719d0",
+        "tts_file_ms": 138,
+        "duration": 1.1261875,
+        "recognition": {
+          "text": "продолжи",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 986,
+        "expected": "resume",
+        "exact": true,
+        "action": "resume",
+        "source": "Учебные ответы, редакция 2026-01-01, ответ 2. Учебная памятка, редакция 2026-01-01, Глава 1. Знакомство, статья 1, пункт 1, строка 7",
+        "calls": 0,
+        "answer": "Учебная экскурсия начинается у синей стойки.",
+        "passed": true
+      },
+      {
+        "prompt": "Ответь по-русски.",
+        "speaker": 0,
+        "wav": "ru-07.wav",
+        "sha256": "1e93f9315602fd4bb96b46318ffa5778d01d907eda27c2b383819b60a3c2313f",
+        "tts_file_ms": 75,
+        "duration": 1.5093125,
+        "recognition": {
+          "text": "ответь по-русски",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.515403,
+          "uncertain_number": false
+        },
+        "asr_ms": 739,
+        "expected": "switch",
+        "exact": true,
+        "action": "switch",
+        "source": "Учебные ответы, редакция 2026-01-01, ответ 2. Учебная памятка, редакция 2026-01-01, Глава 1. Знакомство, статья 1, пункт 1, строка 7",
+        "calls": 0,
+        "answer": "Русский язык. Задайте вопрос после сигнала.",
+        "passed": true
+      },
+      {
+        "prompt": "Помощь.",
+        "speaker": 0,
+        "wav": "ru-08.wav",
+        "sha256": "72ea794913d03367feb5b97929d56cef864fc780fb9543dda1075204d74a6f1f",
+        "tts_file_ms": 63,
+        "duration": 0.9404375,
+        "recognition": {
+          "text": "память",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1100,
+        "expected": "help",
+        "exact": false,
+        "action": "refuse",
+        "source": "",
+        "calls": 1,
+        "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+        "passed": false
+      },
+      {
+        "prompt": "Заверши разговор.",
+        "speaker": 0,
+        "wav": "ru-09.wav",
+        "sha256": "0ae542b3d08c4e0c5cfcf13cf093a1637d5824351fe0aefdfc62a518d6470180",
+        "tts_file_ms": 270,
+        "duration": 1.6021875,
+        "recognition": {
+          "text": "заверши разговор",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.417856,
+          "uncertain_number": false
+        },
+        "asr_ms": 1261,
+        "expected": "finish",
+        "exact": true,
+        "action": "finish",
+        "source": "",
+        "calls": 0,
+        "answer": "Назар аударыңыз, бұл оқу деректері. Қазақша сөйлесу үшін «Қазақша» деп айтыңыз немесе 1 пернесін басыңыз. Сөйлеу үшін бос орын пернесін басыңыз.\nВнимание, данные учебные. Для разговора на русском скажите «Русский» или нажмите 2. Чтобы говорить, нажмите пробел. Для справки нажмите F1.",
+        "passed": true
+      },
+      {
+        "prompt": "Данияр Облачный.",
+        "speaker": 0,
+        "wav": "ru-10.wav",
+        "sha256": "d19150817674aed0849f7a39e7a3dbe5ed6d520dabdbdffc940db15de7883080",
+        "tts_file_ms": 113,
+        "duration": 1.5905625,
+        "recognition": {
+          "text": "да не его облачный",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.730323,
+          "uncertain_number": false
+        },
+        "asr_ms": 909,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "В списке есть Данияр Облачный.",
+        "speaker": 0,
+        "wav": "ru-11.wav",
+        "sha256": "aa60c5aafcf8657b6e62d7ab165c73d55ac1ba20537663e4457b8cc6a69dabf9",
+        "tts_file_ms": 77,
+        "duration": 2.0781875,
+        "recognition": {
+          "text": "списке есть пионер облачный",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.719579,
+          "uncertain_number": false
+        },
+        "asr_ms": 1324,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Фамилия кандидата Облачный.",
+        "speaker": 0,
+        "wav": "ru-12.wav",
+        "sha256": "193b47645c825a2b92d76acf91e2fdea287dd19994d6f59f12b543f4dc1e5c03",
+        "tts_file_ms": 118,
+        "duration": 2.205875,
+        "recognition": {
+          "text": "фамилия кандидата облачный",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.661191,
+          "uncertain_number": false
+        },
+        "asr_ms": 1389,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      },
+      {
+        "prompt": "Алина Сказочная.",
+        "speaker": 0,
+        "wav": "ru-13.wav",
+        "sha256": "36485ff1290a4ca096e1f9b7d8d6fa50a5ad06af955fe5c2bc2b40b07f4c1527",
+        "tts_file_ms": 88,
+        "duration": 1.6138125,
+        "recognition": {
+          "text": "алина сказочная",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.569468,
+          "uncertain_number": false
+        },
+        "asr_ms": 1338,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      },
+      {
+        "prompt": "В списке есть Алина Сказочная.",
+        "speaker": 0,
+        "wav": "ru-14.wav",
+        "sha256": "ccb5a508d0ea3a3a7bae90a82bebdf998b268c422e21179c3eabc962f519ca73",
+        "tts_file_ms": 129,
+        "duration": 2.205875,
+        "recognition": {
+          "text": "списке есть алина сказочная",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.726232,
+          "uncertain_number": false
+        },
+        "asr_ms": 974,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Ирина Морская.",
+        "speaker": 0,
+        "wav": "ru-15.wav",
+        "sha256": "dfd92a55d699c0b0049e9142d9e3e5d2577ccc59d71583a98b5da2bca8c477e4",
+        "tts_file_ms": 200,
+        "duration": 1.428,
+        "recognition": {
+          "text": "ирина маска",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.756637,
+          "uncertain_number": false
+        },
+        "asr_ms": 1122,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Соловьёв и Тихонов.",
+        "speaker": 0,
+        "wav": "ru-16.wav",
+        "sha256": "cb1779f6fee0399e3976e6c0abcbb5a76ebac0414d9651e8fc4118c6f85ec063",
+        "tts_file_ms": 94,
+        "duration": 1.6950625,
+        "recognition": {
+          "text": "соловьёв и тихонов",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1249,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      },
+      {
+        "prompt": "В Лазурске.",
+        "speaker": 0,
+        "wav": "ru-17.wav",
+        "sha256": "b6f3b928480caa59d348eb085e73432b6fe00f565e750b72dd5697fed04cfd66",
+        "tts_file_ms": 55,
+        "duration": 1.253875,
+        "recognition": {
+          "text": "вазовский",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.579271,
+          "uncertain_number": false
+        },
+        "asr_ms": 950,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "В Янтарске.",
+        "speaker": 0,
+        "wav": "ru-18.wav",
+        "sha256": "156219b1be41e1ff2103545135a445a3a79e11e9828989defbd1af0ade889a9c",
+        "tts_file_ms": 94,
+        "duration": 1.3119375,
+        "recognition": {
+          "text": "я тоски",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.744499,
+          "uncertain_number": false
+        },
+        "asr_ms": 1288,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Участок сто двадцать три.",
+        "speaker": 0,
+        "wav": "ru-19.wav",
+        "sha256": "d723cc0bcbacd84d2963ba70cd62bf7fa21821336cd15e6cc1f4e3f88c8e1b58",
+        "tts_file_ms": 158,
+        "duration": 2.13625,
+        "recognition": {
+          "text": "участок сто двадцать три",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 0.831398,
+          "uncertain_number": false
+        },
+        "asr_ms": 1447,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      },
+      {
+        "prompt": "Участок сорок пять.",
+        "speaker": 0,
+        "wav": "ru-20.wav",
+        "sha256": "ced75b845f211afee38c37846462c78f998325a830ea5104926d3e5b148a81c5",
+        "tts_file_ms": 112,
+        "duration": 1.753125,
+        "recognition": {
+          "text": "участок сорок пять",
+          "lang": "ru",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1254,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      }
+    ],
+    "kk": [
+      {
+        "prompt": "Қазақша",
+        "speaker": 3,
+        "wav": "kk-00.wav",
+        "sha256": "3b4de4ae19e32b80d995a5f84a97d70f2b04ad53fa86aad32394a325bc5d14ae",
+        "tts_file_ms": 1600,
+        "duration": 0.592125,
+        "recognition": {
+          "text": "Қазақша",
+          "lang": "kk",
+          "engine": "MFCC-DTW",
+          "confidence": 0.7961878858763596,
+          "uncertain_number": false
+        },
+        "asr_ms": 8,
+        "expected": "switch",
+        "exact": true,
+        "action": "switch",
+        "source": "",
+        "calls": 0,
+        "answer": "Қазақ тілі. Белгіден кейін сұрағыңызды қойыңыз.",
+        "passed": true
+      },
+      {
+        "prompt": "Құлаққапты кім береді?",
+        "speaker": 3,
+        "wav": "kk-01.wav",
+        "sha256": "83ec2405eac905b0db6aaf1167126f1dc5c1babc7621fca948be754d9b995e9f",
+        "tts_file_ms": 793,
+        "duration": 1.4976875,
+        "recognition": {
+          "text": "құлаққапты кім береді",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1123,
+        "expected": "search_law",
+        "exact": true,
+        "action": "search_law",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 1,
+        "answer": "Құлаққапты оқу залының қызметкері береді.",
+        "passed": true,
+        "reply": "kk-01-reply.wav",
+        "reply_sha256": "1ec3498ebdf353cb9d2fd70ea824b8fc2a63998675ae110a56caeeda226192e9",
+        "reply_duration": 2.5658125
+      },
+      {
+        "prompt": "Дереккөзді атаңыз.",
+        "speaker": 3,
+        "wav": "kk-02.wav",
+        "sha256": "8f705b1f7b8e190e507296c6dac15dbd0e5e20cd0e192b98a91525185453a45d",
+        "tts_file_ms": 889,
+        "duration": 1.4744375,
+        "recognition": {
+          "text": "дереккөзді атаңыз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1303,
+        "expected": "read_source",
+        "exact": true,
+        "action": "read_source",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 0,
+        "answer": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "passed": true,
+        "reply": "kk-02-reply.wav",
+        "reply_sha256": "42d997336d18031a81053793a58ab365a6798ca146d131729614b830fc93a19a",
+        "reply_duration": 14.5370625
+      },
+      {
+        "prompt": "Қайталаңыз.",
+        "speaker": 3,
+        "wav": "kk-03.wav",
+        "sha256": "76db97c8edfbd52c98b4c4efb34d9c295a53a3a8d16d45661ae71c4636817bdb",
+        "tts_file_ms": 365,
+        "duration": 0.859125,
+        "recognition": {
+          "text": "қайталаңыз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1310,
+        "expected": "repeat",
+        "exact": true,
+        "action": "repeat",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 0,
+        "answer": "Құлаққапты оқу залының қызметкері береді.",
+        "passed": true,
+        "reply": "kk-03-reply.wav",
+        "reply_sha256": "f21e4b4eb412a804c7eee793c1740962a915417d4ae7f750d9e313d9a2087a61",
+        "reply_duration": 2.3800625
+      },
+      {
+        "prompt": "Баяуырақ қайталаңызшы.",
+        "speaker": 3,
+        "wav": "kk-04.wav",
+        "sha256": "ff78e47cc0f76bd5ffb21d91a49c4568f4b0a3bdf0ff02c614eac12d2fc2df5f",
+        "tts_file_ms": 1623,
+        "duration": 1.5325,
+        "recognition": {
+          "text": "баяуырақ пайдаланушы",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 2201,
+        "expected": "slower",
+        "exact": false,
+        "action": "slower",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 0,
+        "answer": "Құлаққапты оқу залының қызметкері береді.",
+        "passed": true
+      },
+      {
+        "prompt": "Тоқта.",
+        "speaker": 3,
+        "wav": "kk-05.wav",
+        "sha256": "c60b941ce9855bc8a8b14f8d12c41fabefc9ed5d5e5b5cddf3dca550157e7f2a",
+        "tts_file_ms": 540,
+        "duration": 0.5340625,
+        "recognition": {
+          "text": "тоқта",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1135,
+        "expected": "pause",
+        "exact": true,
+        "action": "pause",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 0,
+        "answer": "Кідіріс.",
+        "passed": true
+      },
+      {
+        "prompt": "Жалғастырыңыз.",
+        "speaker": 3,
+        "wav": "kk-06.wav",
+        "sha256": "a9c6a6300015f35f84637caee521c327cd70fc01d1e70e404787c414cbde1cef",
+        "tts_file_ms": 787,
+        "duration": 0.9984375,
+        "recognition": {
+          "text": "жалғастырыңыз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1548,
+        "expected": "resume",
+        "exact": true,
+        "action": "resume",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 0,
+        "answer": "Құлаққапты оқу залының қызметкері береді.",
+        "passed": true
+      },
+      {
+        "prompt": "Қазақша жауап беріңіз.",
+        "speaker": 3,
+        "wav": "kk-07.wav",
+        "sha256": "f76c1e7dbb36285d530663c55870428da78470f0e4e8499fd1d49e8bb4a14942",
+        "tts_file_ms": 1447,
+        "duration": 1.428,
+        "recognition": {
+          "text": "қазақша жауап беріңіз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1753,
+        "expected": "switch",
+        "exact": true,
+        "action": "switch",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 0,
+        "answer": "Қазақ тілі. Белгіден кейін сұрағыңызды қойыңыз.",
+        "passed": true
+      },
+      {
+        "prompt": "Көмек.",
+        "speaker": 3,
+        "wav": "kk-08.wav",
+        "sha256": "ac52697dad24802c417d3689f3a89b2026fcc610d12bbe7008902434807ed478",
+        "tts_file_ms": 1696,
+        "duration": 0.6501875,
+        "recognition": {
+          "text": "көмек",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 2076,
+        "expected": "help",
+        "exact": true,
+        "action": "help",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "calls": 0,
+        "answer": "Бос орын — сұрақ қою немесе жазуды тоқтату. Escape — тоқтату. F2 — қайталау. F3 — жалғастыру. F4 — баяу. F5 — жылдам. F6 — дереккөз. F7 — толық оқу. F8 — аяқтау. F9 — сәлемдесу. F10 — мәтін енгізу. Сол және оң жақ көрсеткілер тармақты таңдайды. 1 және 2 тіл ауыстырады.",
+        "passed": true
+      },
+      {
+        "prompt": "Әңгімені аяқтаңыз.",
+        "speaker": 3,
+        "wav": "kk-09.wav",
+        "sha256": "a84867f9c7abdff0c6a192f57b6ec3a4767ced5bcb9bf95318189ed62a07d8e2",
+        "tts_file_ms": 2379,
+        "duration": 1.4976875,
+        "recognition": {
+          "text": "әңгімені аяқтаңыз",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 2205,
+        "expected": "finish",
+        "exact": true,
+        "action": "finish",
+        "source": "",
+        "calls": 0,
+        "answer": "Назар аударыңыз, бұл оқу деректері. Қазақша сөйлесу үшін «Қазақша» деп айтыңыз немесе 1 пернесін басыңыз. Сөйлеу үшін бос орын пернесін басыңыз.\nВнимание, данные учебные. Для разговора на русском скажите «Русский» или нажмите 2. Чтобы говорить, нажмите пробел. Для справки нажмите F1.",
+        "passed": true
+      },
+      {
+        "prompt": "Данияр Облачный.",
+        "speaker": 3,
+        "wav": "kk-10.wav",
+        "sha256": "39f57e3a612f41100552bbb9f58dfa03e7745c0529639cf379da79f2bfdda5c9",
+        "tts_file_ms": 1614,
+        "duration": 1.253875,
+        "recognition": {
+          "text": "әнияр құбылады ішіне",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.730866,
+          "uncertain_number": false
+        },
+        "asr_ms": 1528,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Тізімде Данияр Облачный бар.",
+        "speaker": 3,
+        "wav": "kk-11.wav",
+        "sha256": "13890af606a23f67f4976e4d3581b57233f42bb41a8410875c7fc7068d378506",
+        "tts_file_ms": 1276,
+        "duration": 1.7879375,
+        "recognition": {
+          "text": "тізімде данияр оболочки бар",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.864943,
+          "uncertain_number": false
+        },
+        "asr_ms": 1637,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Кандидаттың тегі Облачный.",
+        "speaker": 3,
+        "wav": "kk-12.wav",
+        "sha256": "d93acc4a58623a0b3c23f3a5ff372f6b55a3835597cbb560e3d124eeda20753c",
+        "tts_file_ms": 1919,
+        "duration": 1.9969375,
+        "recognition": {
+          "text": "кандидаттың тегі оғлы ішіне",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.810376,
+          "uncertain_number": false
+        },
+        "asr_ms": 2369,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Алина Сказочная.",
+        "speaker": 3,
+        "wav": "kk-13.wav",
+        "sha256": "012316b13ae474423118de052fc1dfae0d5095eeffe18a2b1f5c27edb515b598",
+        "tts_file_ms": 1303,
+        "duration": 1.567375,
+        "recognition": {
+          "text": "алина сказок шынайы",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.77166,
+          "uncertain_number": false
+        },
+        "asr_ms": 1248,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Тізімде Алина Сказочная бар.",
+        "speaker": 3,
+        "wav": "kk-14.wav",
+        "sha256": "e72231362c0b723d8704555a4d916e63125fa1e42e5243e39d901fcb58af9524",
+        "tts_file_ms": 1335,
+        "duration": 1.9853125,
+        "recognition": {
+          "text": "тізімде алина сказок шынайы бар",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.683639,
+          "uncertain_number": false
+        },
+        "asr_ms": 1549,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Ирина Морская.",
+        "speaker": 3,
+        "wav": "kk-15.wav",
+        "sha256": "1e465aa9d80102d3121ae321e41d0527c1159b55d4f4d24e282daf23a2fbb474",
+        "tts_file_ms": 697,
+        "duration": 1.335125,
+        "recognition": {
+          "text": "ирина маска",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.771478,
+          "uncertain_number": false
+        },
+        "asr_ms": 1100,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Мырзағалиев пен Тұңғыш.",
+        "speaker": 3,
+        "wav": "kk-16.wav",
+        "sha256": "820f94eba5077741c3ff97c0e87f80e98cf36e37a2fd4904af6bb68758a3db41",
+        "tts_file_ms": 1311,
+        "duration": 1.6138125,
+        "recognition": {
+          "text": "мырзағалиев пен тұңғыш",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1564,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      },
+      {
+        "prompt": "Лазурск қаласында.",
+        "speaker": 3,
+        "wav": "kk-17.wav",
+        "sha256": "6852f2630f2e3cb8d7a1e931d6edbe9397db9dd40464e7ff5848e3769b227c5f",
+        "tts_file_ms": 815,
+        "duration": 1.2655,
+        "recognition": {
+          "text": "глазурь қаласында",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1282,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Янтарск қаласында.",
+        "speaker": 3,
+        "wav": "kk-18.wav",
+        "sha256": "b2aac86adc9fc3c17a0e955bfefe2988d8b7f432999519aaebd9cf8cad59c4f8",
+        "tts_file_ms": 741,
+        "duration": 1.37,
+        "recognition": {
+          "text": "ян янтарь қаласында",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 0.48618,
+          "uncertain_number": false
+        },
+        "asr_ms": 1088,
+        "expected": "names",
+        "exact": false,
+        "passed": false
+      },
+      {
+        "prompt": "Жүз жиырма үш нөмірлі учаске.",
+        "speaker": 3,
+        "wav": "kk-19.wav",
+        "sha256": "1991a5bb0ab496eacb2c8673e69061defbd14daec9e3bff8efabc6cf55e07b3b",
+        "tts_file_ms": 625,
+        "duration": 1.7995625,
+        "recognition": {
+          "text": "жүз жиырма үш нөмірлі учаске",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1563,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      },
+      {
+        "prompt": "Қырық бесінші учаске.",
+        "speaker": 3,
+        "wav": "kk-20.wav",
+        "sha256": "3d400d0952a7d17ef0d450ef1444ddaa2b1fe4515b2f046405f4aff291466a30",
+        "tts_file_ms": 922,
+        "duration": 1.5209375,
+        "recognition": {
+          "text": "қырық бесінші учаске",
+          "lang": "kk",
+          "engine": "vosk",
+          "confidence": 1.0,
+          "uncertain_number": false
+        },
+        "asr_ms": 1267,
+        "expected": "names",
+        "exact": true,
+        "passed": true
+      }
+    ]
+  },
+  "summary": {
+    "ru": {
+      "commands_and_questions": {
+        "total": 10,
+        "passed": 7
+      },
+      "names": {
+        "total": 7,
+        "passed": 3
+      },
+      "cities": {
+        "total": 2,
+        "passed": 0
+      },
+      "numbers": {
+        "total": 2,
+        "passed": 2
+      }
+    },
+    "kk": {
+      "commands_and_questions": {
+        "total": 10,
+        "passed": 10
+      },
+      "names": {
+        "total": 7,
+        "passed": 1
+      },
+      "cities": {
+        "total": 2,
+        "passed": 0
+      },
+      "numbers": {
+        "total": 2,
+        "passed": 2
+      }
+    }
+  }
+}

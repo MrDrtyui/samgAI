@@ -1,0 +1,53 @@
+{
+  "model": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+  "prompt": {
+    "prefix": "<|im_start|>system\nКлассифицируй реплику на русском или казахском. Верни JSON с одной буквой action.\nA — вопрос по документам, закону, услугам, предметам\nB — адрес участка, учаске, уточнение города\nC — кто участвует в выборах, кандидаты, үміткерлер\nD — откуда информация\nE — выбор пункта из списка\nF — совет за кого голосовать\nG — постороннее\nH — читать целиком\nI — повторить<|im_end|>\n<|im_start|>user\n",
+    "suffix": " /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\"action\":\"",
+    "tools": {
+      "A": "search_law",
+      "B": "find_precinct",
+      "C": "list_candidates",
+      "D": "read_source",
+      "E": "select",
+      "F": "neutral",
+      "G": "refuse",
+      "H": "full",
+      "I": "repeat"
+    },
+    "max_tokens": 1,
+    "decoding": "greedy constrained",
+    "n_ctx": 1024,
+    "threads": 4
+  },
+  "n_embd": 2560,
+  "classes": [
+    "search_law",
+    "find_precinct",
+    "list_candidates",
+    "read_source",
+    "select",
+    "neutral",
+    "refuse",
+    "full",
+    "repeat"
+  ],
+  "token_ids": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "datasets": {
+    "train": "4613673e8d5fc8324068aa0fa3cf7c7e6e03079e41a8571458b3d973a20d4a0f",
+    "dev": "30e6783b43687e0eb4cda8e62bdfa6a05ef74c1266ecf892082f8a2e35d0ddfe",
+    "test": "2f841aeaabb2b7fc822bbaf0e9add8fb907ad560196eced40878cf5a3cf7ff4f"
+  },
+  "features": "76d803abc6d5152f1e3fc3665f101a2f3d1c2b08b0451b8ecc8b1d627661e100",
+  "extractor": "6d9d10f58dc1df1dd6b830038c50595e4e3c9b90af46178b58a5209f24b3675b",
+  "llama": "9719504b23cd9bfd5359e2db62c18bd84cb5c3102637c11f3edfde6af3e57520"
+}

@@ -1,0 +1,52 @@
+{
+  "created": "2026-12-17T04:26:35+05:00",
+  "local": {
+    "pairs.tsv": "fec253fa280fb824c3b157f529748b462e99e6c3bb19fb9f2d522163f912dcf8",
+    "catalog.json": "dd292df3986ca7ddbf7f1959421bfb8eda5342b8e0ef54b9df44267eabcf1dff",
+    "contract.json": "e323ea1cba3449380111691952391f2a3b883a0835d25c84ecabde09e3a83169",
+    "study.py": "f7c8995736d4569f0280318f4a51500ec3bf5593ccc91f88cd5c88481df92cf5",
+    "test_study.py": "81469ca8b2f1b9e8556c2868c8efd5966edf2abfd3d605524db9cc55e17a971d"
+  },
+  "source": {
+    "engine.py": "06ba9b6ff29c0f7128833732d3477e64bb662246cfdb8b19ecb4c0e6a23341ee",
+    "materials.py": "275977d380960e074153cae9993c61c25b4c5e9a134173abea7388e036b99583",
+    "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+    "session.py": "4d425120160ef55f8551c89b4fe470298b898c6720ace062eb99b11ac07cfda9",
+    "voice_worker.py": "57571cabf159c738aeab47e182c8b1d101b6ed5a0e90cfcb1d932d4293dd8c69",
+    "ru.py": "7411ccd2cb9abb47e968964ddeeb9f04648ecd542d45c8d055a2c661469d624a",
+    "voice_models.py": "e731250f358e94e5b4c299a1e459bd565e03ca168148f5ea2cc6b3580dd9ead7",
+    "voice_text.py": "683d5455e0908e233be63269683574e986e70d70a0e2fed0f684fcd4d9ea332b",
+    "native/route.cpp": "7594240d93721bf42ec637469e8363a5f596113faa02e115addf80cf7d6e8057"
+  },
+  "inference": {
+    "models/runner/libggml-base.1.dylib": "35c30da2ae50a914e343fd4ce42cf2be04af1cc1cfa7120a0fcded7c37d8e0b5",
+    "models/runner/libggml-blas.so": "9cfb35ecdd4b3184276bb34eb66e3d2b8c3739b584be3fb3ac41c10fe7b55477",
+    "models/runner/libggml-cpu-apple_m1.so": "4c296f634a8b5c1fed4fc5822b3d7f3c07b7384842b3056d13d1511d6a1a1734",
+    "models/runner/libggml-cpu-apple_m2_m3.so": "6598920c14313e9c32581a282487b828299243abbb61da4280359adae18ad3c8",
+    "models/runner/libggml-cpu-apple_m4.so": "8dab2b0b6e8162d6cd14b81b7095996a1b3505be679ff0ca6190d61b415a1679",
+    "models/runner/libggml.1.dylib": "41b5891b35a02ba226ea60ac726e1ac260ecbc1b1e8ebe82b1c644d920f37642",
+    "models/runner/libllama.1.dylib": "9719504b23cd9bfd5359e2db62c18bd84cb5c3102637c11f3edfde6af3e57520",
+    "models/runner/libomp.dylib": "3948d3e7bb91e02541d82eff6982e29da965c38b896fb3f63a2ecd82a2ec471f",
+    "models/runner/route": "117692eb8b8a71b37fbff9d00f3a01f7a31f424fc5cebae3171e39937e74abf7",
+    "models/llm/qwen3-4b.gguf": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f"
+  },
+  "baseline": {
+    "prefix": "<|im_start|>system\nКлассифицируй реплику на русском или казахском. Верни JSON с одной буквой action.\nA — вопрос по документам, закону, услугам, предметам\nB — адрес участка, учаске, уточнение города\nC — кто участвует в выборах, кандидаты, үміткерлер\nD — откуда информация\nE — выбор пункта из списка\nF — совет за кого голосовать\nG — постороннее\nH — читать целиком\nI — повторить<|im_end|>\n<|im_start|>user\n",
+    "suffix": " /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\"action\":\"",
+    "tools": {
+      "A": "search_law",
+      "B": "find_precinct",
+      "C": "list_candidates",
+      "D": "read_source",
+      "E": "select",
+      "F": "neutral",
+      "G": "refuse",
+      "H": "full",
+      "I": "repeat"
+    },
+    "max_tokens": 1,
+    "decoding": "greedy constrained",
+    "n_ctx": 1024,
+    "threads": 4
+  }
+}

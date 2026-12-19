@@ -1,0 +1,573 @@
+{
+  "suite": "2ec5ed9ac4005e7971860da1ca20785f336b1c7239f6d9e8297151f6d945df63",
+  "proposal_choices": [
+    "search_law",
+    "find_precinct",
+    "list_candidates",
+    "read_source",
+    "select",
+    "neutral",
+    "refuse",
+    "full",
+    "repeat"
+  ],
+  "encoder": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebcb60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441",
+  "files": {
+    "engine.py": "06ba9b6ff29c0f7128833732d3477e64bb662246cfdb8b19ecb4c0e6a23341ee",
+    "session.py": "4d425120160ef55f8551c89b4fe470298b898c6720ace062eb99b11ac07cfda9",
+    "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+    "materials.py": "275977d380960e074153cae9993c61c25b4c5e9a134173abea7388e036b99583",
+    "acceptance.py": "98ba74f93a897aac6b01bfe617232dbd340b48202829212e6bdd6ea6eaa562cb",
+    "experiments/action-limit-028/probe.py": "28b50f7ce64fe4e011857b22c2a205e644a143f659877d41ac166791632c12ef",
+    "evidence/v9-text.json": "d3ec93e8711d163a083d59490ed7960b545026cf6e600818d6545687e4e0cf2f"
+  },
+  "summary": {
+    "ru": {
+      "n": 16,
+      "measured": 3,
+      "possible": 3,
+      "unrecoverable_at_first_turn": 11,
+      "prefixes": 332
+    },
+    "kk": {
+      "n": 16,
+      "measured": 5,
+      "possible": 5,
+      "unrecoverable_at_first_turn": 8,
+      "prefixes": 441
+    }
+  },
+  "rows": {
+    "ru": [
+      {
+        "id": "U801",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 10,
+            "actions": [
+              "clarify"
+            ]
+          },
+          {
+            "tested": 100,
+            "viable": 0,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U802",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U803",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U804",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 10,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U805",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 9,
+            "actions": [
+              "clarify",
+              "neutral"
+            ]
+          },
+          {
+            "tested": 90,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U806",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U807",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U808",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 1,
+            "viable": 1,
+            "actions": [
+              "neutral"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U809",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 9,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U810",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 1,
+            "viable": 0,
+            "actions": [
+              "neutral"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U811",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U812",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U813",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U814",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U815",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U816",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      }
+    ],
+    "kk": [
+      {
+        "id": "U801",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 10,
+            "actions": [
+              "clarify"
+            ]
+          },
+          {
+            "tested": 100,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U802",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 10,
+            "actions": [
+              "find_precinct"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U803",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 9,
+            "actions": [
+              "find_precinct",
+              "neutral"
+            ]
+          },
+          {
+            "tested": 90,
+            "viable": 0,
+            "actions": [
+              "clarify",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U804",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 10,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U805",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 10,
+            "actions": [
+              "clarify"
+            ]
+          },
+          {
+            "tested": 100,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U806",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U807",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U808",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 1,
+            "viable": 1,
+            "actions": [
+              "neutral"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U809",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 9,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U810",
+        "measured": true,
+        "reachable": true,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 9,
+            "actions": [
+              "neutral",
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U811",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U812",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U813",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U814",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U815",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      },
+      {
+        "id": "U816",
+        "measured": false,
+        "reachable": false,
+        "depths": [
+          {
+            "tested": 10,
+            "viable": 0,
+            "actions": [
+              "refuse"
+            ]
+          }
+        ],
+        "witness": null
+      }
+    ]
+  }
+}

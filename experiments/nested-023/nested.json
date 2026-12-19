@@ -1,0 +1,5138 @@
+{
+  "files": {
+    "speech.py": "9fd9664680d52a22a21edf2ef20ded02b602a62a5aa85d7bedf9f2b933ae8dd5",
+    "engine.py": "0353148850251e30a38a4adcd49f47263df61f5b7c4fe0e9925a7f74f00548de",
+    "voice_worker.py": "6cfff44fae77759c4f71f768aaa4e9a69d8e7df18818715202e4b1403aa3ae13",
+    "voice_vosk.py": "4da4db6386d83cff03eba2847fa66dfd6a69c09b537242eb09c91770ae76edf6",
+    "experiments/number_agreement.py": "490eaf13ef21ca48565f27601549bcbaa76483b543774bf580356635dbfc2427",
+    "models/asr/config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+    "models/asr/model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "models/asr/tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "models/asr/vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "models/vosk-kk/README": "fbd3d0a02763566bc7fdda6086101ca9c4baaf7f6038f34c52a560f73c66ffa4",
+    "models/vosk-kk/am/final.mdl": "e6fb91f33a9b7a958434f36e244a8a546a56bc73293afb4d533ba5de638a0e04",
+    "models/vosk-kk/conf/mfcc.conf": "cdb0d516e5b8886092f1d840c628107703a65b571dc3b16b888a9a3978958b96",
+    "models/vosk-kk/conf/model.conf": "0dc8a54d695213538447bfb64d89114c651d9d7dd407bde59c6c68ddd22fca7c",
+    "models/vosk-kk/graph/Gr.fst": "a75e73747dc1ef68e02a535ea54cee4f44b10528201a6b35e1af9da5eb5f63bd",
+    "models/vosk-kk/graph/HCLr.fst": "0ff225370ce0b648e5175b3c9ceaaf87c2a1a53e737ca3210eab8152b8b72123",
+    "models/vosk-kk/graph/disambig_tid.int": "32d37c456e7611b95e33c8305f6ae863685608e3a2f0bcf8b6131132863bb722",
+    "models/vosk-kk/graph/phones/word_boundary.int": "27ee15c155e843da2c0f0d1af2cd6425e50d84f8ec8edd2a66ed6792dc08f69f",
+    "models/vosk-kk/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+    "models/vosk-kk/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+    "models/vosk-kk/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+    "models/vosk-kk/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+    "models/vosk-kk/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+    "models/vosk-kk/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+    "models/vosk-ru/README": "b662517cacda14945e159538d6dd8faff23bd706e024c4fb338b6013c9939b9e",
+    "models/vosk-ru/am/final.mdl": "36d67b53dc90d96ea48097f9e17e7c5937689ad76cb8bed25091317bbaf25919",
+    "models/vosk-ru/conf/mfcc.conf": "1e2228006d01d805ad1c267fee9f79709ca87ac51bd82b0e3f5c69ba543f0fc4",
+    "models/vosk-ru/conf/model.conf": "dd7178da0e99fdbe489816c1e9702c3daa28e02accacc2993e0becb7af33b80c",
+    "models/vosk-ru/graph/Gr.fst": "189b4f67c69eb34b9d8b47b12f184665e5445667ca5264579b61c6b9eb2cef1e",
+    "models/vosk-ru/graph/HCLr.fst": "0b096f4676f306aa3e60d2244ef1e24c5c699b8794acf3c3946b59bcc9dca831",
+    "models/vosk-ru/graph/disambig_tid.int": "c3af3dbc5eb301c4b282480d785c04b1642a8db83210a12332e9790e50146fd2",
+    "models/vosk-ru/graph/phones/word_boundary.int": "23081404fe1cc7338c013a4beec133637147d60472c06ab64ff88ee3d028a7b5",
+    "models/vosk-ru/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+    "models/vosk-ru/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+    "models/vosk-ru/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+    "models/vosk-ru/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+    "models/vosk-ru/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+    "models/vosk-ru/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+    "models/runner/vosk/libvosk.dyld": "82fdfba0dde392a7dbba70f9c1a17f6e3da27a50444a9f53939508525a1e6fdf"
+  },
+  "sources": {
+    "v4": {
+      "protocol": "v4-wav.json",
+      "sha256": "142b71b80ab1c8a628f5501e9e0527ed2c9ea7e43b3f89cc490f9ead90030063",
+      "fixture_sha256": "b42614061f11a213527e5cac073faaeabef57ef111ded325695aba556a45a0b5"
+    },
+    "final": {
+      "protocol": "final.json",
+      "sha256": "aae496d4f1a83870420a09dfb4eeb9f54e1bc6d95f49b86b59b0a451e73034be",
+      "fixture_sha256": "b70878084e3ef2340106541080dbb876bebf63acbb971b9a2fb31996c4f4a825"
+    },
+    "v3": {
+      "protocol": "previous-022/v3-wav.json",
+      "sha256": "33504a351927482eabf7300ad6ee177458ccd87e6c5202c42550ca3025ac4e42",
+      "fixture_sha256": "fea4a2a7d976d6d889ded2d94f6539ba6b9e369960f0295a27bc2650388ff21a"
+    },
+    "v2": {
+      "protocol": "previous-022/fresh-wav.json",
+      "sha256": "754952c81424bb39e002e899fd114934d2277076396ddd0dda3a78e27ba84945",
+      "fixture_sha256": "1f3ccfdd184d291f967f42cb2514dd9b505e26f757cc50da269174a55d61f913"
+    },
+    "v1": {
+      "protocol": "previous-022/unseen-wav.json",
+      "sha256": "3e0cb5c60e14b5d55eb12385f77828e4b4e640d30680f6fee8105189dcc4e802",
+      "fixture_sha256": "620690965e5b6453b3286c97d89f1faa54852af7b2b4572ced1ad0c7c5c8bf8d"
+    },
+    "alternate": {
+      "protocol": "previous-022/alternate.json",
+      "sha256": "a88ef369560d88855e6dd48108a0184076df64076e36260a8dcb7ea9035450bd",
+      "fixture_sha256": "1f3ccfdd184d291f967f42cb2514dd9b505e26f757cc50da269174a55d61f913"
+    }
+  },
+  "settings": {
+    "priority": "QOS_CLASS_UTILITY",
+    "threads": 2,
+    "device": "cpu",
+    "compute_type": "int8",
+    "worker_count": 1,
+    "prompt": null,
+    "hotwords": null,
+    "faster_whisper": "1.2.1",
+    "ctranslate2": "4.7.1"
+  },
+  "rows": {
+    "v4/kk/U313-1": {
+      "file": "build/external-v4/kk/U313-1.wav",
+      "sha256": "271d8da244b3b41936428355ef9de86c8a98ed5d655512d57e99e8b34dce88dc",
+      "lang": "kk",
+      "speaker": {
+        "id": "kk+m3",
+        "language_file_sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51",
+        "dictionary_sha256": "88dc0106629a57d0aca5073afb11db1a044799185355088a7ad4331c836affd3",
+        "variant_sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611",
+        "rate_wpm": 159,
+        "pitch": 51
+      },
+      "reference": {
+        "normalized": "жадынаманың 1 бабын ашыңызшы 2 тармақтың 2 тармақшасын ғана оқып беріңіз",
+        "numbers": [
+          "1",
+          "2",
+          "2"
+        ],
+        "context": "жадынаманың # бабын ашыңызшы # тармақтың # тармақшасын ғана оқып беріңіз"
+      },
+      "question": "Жадынаманың бірінші бабын ашыңызшы. Екінші тармақтың екінші тармақшасын ғана оқып беріңіз.",
+      "target": [
+        "law:1.2.2"
+      ],
+      "prior": {
+        "transcript": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+        "action": "search_law",
+        "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 1-тарау. Танысу, 1-бап, 2-тармақ, 3-тармақша, 11-жол",
+        "numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "confidence": 0.690771,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "бағдарламаның 1 бабы 2 тармағы 3 тармақшасы берген еді",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "бағдарламаның # бабы # тармағы # тармақшасы берген еді",
+          "raw": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 0.784961,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "бабы",
+              "probability": 0.683067,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "берген",
+              "probability": 0.756127,
+              "numbers": []
+            },
+            {
+              "token": "еді",
+              "probability": 0.756127,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+            "confidence": 0.683067,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "65218596c8d97a9225b76fd5ff1fcf0a5f0d7ddae4f527885a726279cdac1123",
+          "ms": 30328.82
+        },
+        "slow": {
+          "normalized": "жауап беруші ақша жоқ 2 тармақтың 2 тармақшасы берген жөн",
+          "numbers": [
+            "2",
+            "2"
+          ],
+          "context": "жауап беруші ақша жоқ # тармақтың # тармақшасы берген жөн",
+          "raw": "жауап беруші ақша жоқ екінші тармақтың екінші тармақшасы берген жөн",
+          "tokens": [
+            {
+              "token": "жауап",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "беруші",
+              "probability": 0.432719,
+              "numbers": []
+            },
+            {
+              "token": "ақша",
+              "probability": 0.549374,
+              "numbers": []
+            },
+            {
+              "token": "жоқ",
+              "probability": 0.975938,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармақтың",
+              "probability": 0.756408,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 0.845395,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 0.606066,
+              "numbers": []
+            },
+            {
+              "token": "берген",
+              "probability": 0.680669,
+              "numbers": []
+            },
+            {
+              "token": "жөн",
+              "probability": 0.588061,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "жауап беруші ақша жоқ екінші тармақтың екінші тармақшасы берген жөн",
+            "confidence": 0.432719,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 0.845395,
+          "speed": 0.9,
+          "pcm_sha256": "01f50bde3a4b1d8b6d1ade062e3df16a7a7f2e0f62a412563e9cece17a180898",
+          "ms": 32544.28
+        },
+        "fast": {
+          "normalized": "бағдарламаның 1 тұщы 2 тармағы 3 тармақшасы налогов беріңіз",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "бағдарламаның # тұщы # тармағы # тармақшасы налогов беріңіз",
+          "raw": "бағдарламаның бірінші тұщы екінші тармағы үшінші тармақшасы налогов беріңіз",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 0.857617,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 0.857617,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "тұщы",
+              "probability": 0.235408,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 0.548631,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 0.548631,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "налогов",
+              "probability": 0.557711,
+              "numbers": []
+            },
+            {
+              "token": "беріңіз",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "",
+            "confidence": 0.235408,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.548631,
+          "speed": 1.1,
+          "pcm_sha256": "1ab8447b970331f40fec4f1ce6af582b370d7e041102f19c513c3fc34516bdda",
+          "ms": 22346.2
+        },
+        "repeat1": {
+          "normalized": "бағдарламаның 1 бабы 2 тармағы 3 тармақшасы берген еді",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "бағдарламаның # бабы # тармағы # тармақшасы берген еді",
+          "raw": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 0.779423,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "бабы",
+              "probability": 0.685595,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "берген",
+              "probability": 0.741184,
+              "numbers": []
+            },
+            {
+              "token": "еді",
+              "probability": 0.741184,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+            "confidence": 0.685595,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "65218596c8d97a9225b76fd5ff1fcf0a5f0d7ddae4f527885a726279cdac1123",
+          "ms": 6088.09
+        },
+        "repeat2": {
+          "normalized": "бағдарламаның 1 бабы 2 тармағы 3 тармақшасы берген еді",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "бағдарламаның # бабы # тармағы # тармақшасы берген еді",
+          "raw": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 0.750291,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "бабы",
+              "probability": 0.692484,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "берген",
+              "probability": 0.734303,
+              "numbers": []
+            },
+            {
+              "token": "еді",
+              "probability": 0.734303,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+            "confidence": 0.692484,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "65218596c8d97a9225b76fd5ff1fcf0a5f0d7ddae4f527885a726279cdac1123",
+          "ms": 5687.1
+        },
+        "repeat3": {
+          "normalized": "бағдарламаның 1 бабы 2 тармағы 3 тармақшасы берген еді",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "бағдарламаның # бабы # тармағы # тармақшасы берген еді",
+          "raw": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 0.814269,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "бабы",
+              "probability": 0.680409,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "берген",
+              "probability": 0.737616,
+              "numbers": []
+            },
+            {
+              "token": "еді",
+              "probability": 0.737616,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+            "confidence": 0.680409,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "65218596c8d97a9225b76fd5ff1fcf0a5f0d7ddae4f527885a726279cdac1123",
+          "ms": 16366.8
+        },
+        "repeat4": {
+          "normalized": "бағдарламаның 1 бабы 2 тармағы 3 тармақшасы берген еді",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "бағдарламаның # бабы # тармағы # тармақшасы берген еді",
+          "raw": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 0.826295,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "бабы",
+              "probability": 0.695434,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "берген",
+              "probability": 0.760441,
+              "numbers": []
+            },
+            {
+              "token": "еді",
+              "probability": 0.760441,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бағдарламаның бірінші бабы екінші тармағы үшінші тармақшасы берген еді",
+            "confidence": 0.695434,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "65218596c8d97a9225b76fd5ff1fcf0a5f0d7ddae4f527885a726279cdac1123",
+          "ms": 23235.65
+        },
+        "whisper": {
+          "normalized": "жадығағағаң бігінші бағағағағағағағағағағағағағаға",
+          "numbers": [],
+          "context": "жадығағағаң бігінші бағағағағағағағағағағағағағаға",
+          "raw": "Жадығағағаң бігінші бағағағағағағағағағағағағағаға",
+          "tokens": [
+            {
+              "token": " Жадығағағаң",
+              "probability": 0.45002369582653046,
+              "numbers": []
+            },
+            {
+              "token": " бігінші",
+              "probability": 0.525387684504191,
+              "numbers": []
+            },
+            {
+              "token": " бағағағағағағағағағағағағағаға",
+              "probability": 0.7554973831230943,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "Жадығағағаң бігінші бағағағағағағағағағағағағағаға",
+            "confidence": 0.45002369582653046,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": null,
+          "segments": [
+            {
+              "no_speech_prob": 0.31939011812210083,
+              "avg_logprob": -0.4726634242317893,
+              "compression_ratio": 2.227272727272727,
+              "ids": [
+                50364,
+                18977,
+                2601,
+                698,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                96,
+                1268,
+                1827,
+                1906,
+                17113,
+                1198,
+                1827,
+                1268,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386,
+                142,
+                241,
+                386
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 26730.15,
+          "pcm_sha256": "65218596c8d97a9225b76fd5ff1fcf0a5f0d7ddae4f527885a726279cdac1123"
+        }
+      }
+    },
+    "final/kk/S009-1": {
+      "file": "build/final-in/kk/S009-1.wav",
+      "sha256": "1ffbfb74811688328b75c719e942bc31b51cc6622f1afe20a580ba7f266a9951",
+      "lang": "kk",
+      "speaker": {
+        "voice": "kk_KZ-issai-high",
+        "speaker": 0
+      },
+      "reference": {
+        "normalized": "1 баптың 2 тармағының 3 тармақшасы",
+        "numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "context": "# баптың # тармағының # тармақшасы"
+      },
+      "question": "Бірінші баптың екінші тармағының үшінші тармақшасы",
+      "target": [
+        "law:1.2.3"
+      ],
+      "prior": {
+        "transcript": "бірінші баптың екінші тармағының үшінші тармақшасы",
+        "action": "search_law",
+        "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 1-тарау. Танысу, 1-бап, 2-тармақ, 3-тармақша, 11-жол",
+        "numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "confidence": 1.0,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "1 баптың 2 тармағының 3 тармақшасы",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "# баптың # тармағының # тармақшасы",
+          "raw": "бірінші баптың екінші тармағының үшінші тармақшасы",
+          "tokens": [
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бірінші баптың екінші тармағының үшінші тармақшасы",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "960c3c3077434ea0a007e63b82fdbb61e9a6fde069575183107bf1db333168e6",
+          "ms": 9464.89
+        },
+        "slow": {
+          "normalized": "1 баптың 2 тармағының 3 тармақшасы",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "# баптың # тармағының # тармақшасы",
+          "raw": "бірінші баптың екінші тармағының үшінші тармақшасы",
+          "tokens": [
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бірінші баптың екінші тармағының үшінші тармақшасы",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 0.9,
+          "pcm_sha256": "80a9d2ff03463de27277088b2a1bf95ebe63242f567c4ddabb5f58b3463e5fbf",
+          "ms": 1307.95
+        },
+        "fast": {
+          "normalized": "1 баптың 2 тармағының 3 тармақшасы",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "# баптың # тармағының # тармақшасы",
+          "raw": "бірінші баптың екінші тармағының үшінші тармақшасы",
+          "tokens": [
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бірінші баптың екінші тармағының үшінші тармақшасы",
+            "confidence": 1.0,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "cfe441a6d61988789535489904afe3b3296556cabbc63c94a86eb7652c548395",
+          "ms": 3310.74
+        },
+        "whisper": {
+          "normalized": "бәрінші баттың 2 тармағының 3 тармақшасы",
+          "numbers": [
+            "2",
+            "3"
+          ],
+          "context": "бәрінші баттың # тармағының # тармақшасы",
+          "raw": "бәрінші баттың екінші тармағының үшінші тармақшасы.",
+          "tokens": [
+            {
+              "token": " бәрінші",
+              "probability": 0.6561495789459774,
+              "numbers": []
+            },
+            {
+              "token": " баттың",
+              "probability": 0.6425401270389557,
+              "numbers": []
+            },
+            {
+              "token": " екінші",
+              "probability": 0.8617769837379455,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": " тармағының",
+              "probability": 0.7915918562147353,
+              "numbers": []
+            },
+            {
+              "token": " үшінші",
+              "probability": 0.8933609894343785,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": " тармақшасы.",
+              "probability": 0.8407636199678693,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бәрінші баттың екінші тармағының үшінші тармақшасы.",
+            "confidence": 0.6425401270389557,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": 0.8617769837379455,
+          "segments": [
+            {
+              "no_speech_prob": 0.22588291764259338,
+              "avg_logprob": -0.35033500533212314,
+              "compression_ratio": 1.263157894736842,
+              "ids": [
+                50364,
+                1268,
+                143,
+                247,
+                481,
+                17113,
+                1198,
+                1827,
+                1268,
+                2134,
+                16759,
+                142,
+                96,
+                1997,
+                755,
+                17113,
+                1198,
+                1827,
+                1069,
+                2222,
+                14229,
+                142,
+                241,
+                698,
+                1834,
+                142,
+                96,
+                220,
+                142,
+                107,
+                1198,
+                17113,
+                1198,
+                1827,
+                1069,
+                2222,
+                14229,
+                49964,
+                1198,
+                2019,
+                698,
+                13,
+                50504
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 12251.65,
+          "pcm_sha256": "960c3c3077434ea0a007e63b82fdbb61e9a6fde069575183107bf1db333168e6"
+        }
+      }
+    },
+    "final/ru/S009-1": {
+      "file": "build/final-in/ru/S009-1.wav",
+      "sha256": "9e8771a80a433a83e377379e6509f0ba8c6798399adf3ec5b65f00357d411d64",
+      "lang": "ru",
+      "speaker": {
+        "voice": "ru_RU-denis-medium",
+        "speaker": 0
+      },
+      "reference": {
+        "normalized": "подпункт 3 пункта 2 статьи 1",
+        "numbers": [
+          "3",
+          "2",
+          "1"
+        ],
+        "context": "подпункт # пункта # статьи #"
+      },
+      "question": "Подпункт три пункта два статьи один",
+      "target": [
+        "law:1.2.3"
+      ],
+      "prior": {
+        "transcript": "подпункт три пункта два статья один",
+        "action": "search_law",
+        "source": "Учебная памятка, редакция 2026-01-01, Глава 1. Знакомство, статья 1, пункт 2, подпункт 3, строка 11",
+        "numbers": [
+          "3",
+          "2",
+          "1"
+        ],
+        "confidence": 0.45558,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "подпункт 3 пункта 2 статья 1",
+          "numbers": [
+            "3",
+            "2",
+            "1"
+          ],
+          "context": "подпункт # пункта # статья #",
+          "raw": "подпункт три пункта два статья один",
+          "tokens": [
+            {
+              "token": "подпункт",
+              "probability": 0.452955,
+              "numbers": []
+            },
+            {
+              "token": "три",
+              "probability": 0.671512,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "пункта",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "два",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "статья",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "один",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "подпункт три пункта два статья один",
+            "confidence": 0.452955,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 0.671512,
+          "speed": 1.0,
+          "pcm_sha256": "cee5bacdffae6e7876f75ffde455128c04d88149953a75720dd00406c8a9dec3",
+          "ms": 18796.26
+        },
+        "slow": {
+          "normalized": "потом 3 пункта 2 статья 1",
+          "numbers": [
+            "3",
+            "2",
+            "1"
+          ],
+          "context": "потом # пункта # статья #",
+          "raw": "потом три пункта два статья один",
+          "tokens": [
+            {
+              "token": "потом",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "три",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "пункта",
+              "probability": 0.734886,
+              "numbers": []
+            },
+            {
+              "token": "два",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "статья",
+              "probability": 0.871512,
+              "numbers": []
+            },
+            {
+              "token": "один",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "потом три пункта два статья один",
+            "confidence": 0.734886,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 0.9,
+          "pcm_sha256": "fd148b70e7dd1b3118e1ae4c4653f3392821f2dbe444c8de474b6bdb49a5a447",
+          "ms": 2917.09
+        },
+        "fast": {
+          "normalized": "подпункт 3 пункта 2 статья 1",
+          "numbers": [
+            "3",
+            "2",
+            "1"
+          ],
+          "context": "подпункт # пункта # статья #",
+          "raw": "подпункт три пункта два статья один",
+          "tokens": [
+            {
+              "token": "подпункт",
+              "probability": 0.82836,
+              "numbers": []
+            },
+            {
+              "token": "три",
+              "probability": 0.82836,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "пункта",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "два",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "статья",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "один",
+              "probability": 0.686928,
+              "numbers": [
+                "1"
+              ]
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "подпункт три пункта два статья один",
+            "confidence": 0.686928,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 0.686928,
+          "speed": 1.1,
+          "pcm_sha256": "b47c6c5b5390371c414894f1bdd4b064e8c5796bcf12a57beadbeb7597552f64",
+          "ms": 11941.87
+        },
+        "whisper": {
+          "normalized": "подпомб 3 2 статьи 1",
+          "numbers": [
+            "3",
+            "2",
+            "1"
+          ],
+          "context": "подпомб # # статьи #",
+          "raw": "Подпомб 3.2 статьи 1.",
+          "tokens": [
+            {
+              "token": " Подпомб",
+              "probability": 0.8003584742546082,
+              "numbers": []
+            },
+            {
+              "token": " 3",
+              "probability": 0.6900699734687805,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": ".2",
+              "probability": 0.8435584604740143,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": " статьи",
+              "probability": 0.6961502432823181,
+              "numbers": []
+            },
+            {
+              "token": " 1.",
+              "probability": 0.7266924977302551,
+              "numbers": [
+                "1"
+              ]
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "Подпомб 3.2 статьи 1.",
+            "confidence": 0.6900699734687805,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": 0.6900699734687805,
+          "segments": [
+            {
+              "no_speech_prob": 0.08756515383720398,
+              "avg_logprob": -0.4387729380811964,
+              "compression_ratio": 0.7906976744186046,
+              "ids": [
+                50364,
+                23120,
+                1354,
+                1253,
+                1552,
+                805,
+                13,
+                17,
+                36415,
+                435,
+                502,
+                13,
+                50480
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 23492.71,
+          "pcm_sha256": "cee5bacdffae6e7876f75ffde455128c04d88149953a75720dd00406c8a9dec3"
+        }
+      }
+    },
+    "v4/kk/U316-1": {
+      "file": "build/external-v4/kk/U316-1.wav",
+      "sha256": "4e5ab16de0fb236d3ad5dbbc822f9ca3e91304a6d70996880222fa2e3d43ef2d",
+      "lang": "kk",
+      "speaker": {
+        "id": "kk+m3",
+        "language_file_sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51",
+        "dictionary_sha256": "88dc0106629a57d0aca5073afb11db1a044799185355088a7ad4331c836affd3",
+        "variant_sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611",
+        "rate_wpm": 159,
+        "pitch": 51
+      },
+      "reference": {
+        "normalized": "жадынамадан 4 бапты тауып оның 1 тармағын сөзбе-сөз оқып беріңізші",
+        "numbers": [
+          "4",
+          "1"
+        ],
+        "context": "жадынамадан # бапты тауып оның # тармағын сөзбе-сөз оқып беріңізші"
+      },
+      "question": "Жадынамадан төртінші бапты тауып, оның бірінші тармағын сөзбе-сөз оқып беріңізші.",
+      "target": [
+        "law:4.1"
+      ],
+      "prior": {
+        "transcript": "анадан төртінші баптың бірінші тармағы рөл футболка беріңізші",
+        "action": "search_law",
+        "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 4-бап, 1-тармақ, 22-жол",
+        "numbers": [
+          "4",
+          "1"
+        ],
+        "confidence": 0.582742,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "анадан 4 баптың 1 тармағы рөл футболка беріңізші",
+          "numbers": [
+            "4",
+            "1"
+          ],
+          "context": "анадан # баптың # тармағы рөл футболка беріңізші",
+          "raw": "анадан төртінші баптың бірінші тармағы рөл футболка беріңізші",
+          "tokens": [
+            {
+              "token": "анадан",
+              "probability": 0.586755,
+              "numbers": []
+            },
+            {
+              "token": "төртінші",
+              "probability": 1.0,
+              "numbers": [
+                "4"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "рөл",
+              "probability": 0.612931,
+              "numbers": []
+            },
+            {
+              "token": "футболка",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "беріңізші",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "анадан төртінші баптың бірінші тармағы рөл футболка беріңізші",
+            "confidence": 0.586755,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "bc74675089b45cf2480ca8a5f67a01ee06613d6c9253f81055c8c26f5a2805ba",
+          "ms": 15144.65
+        },
+        "slow": {
+          "normalized": "амал жоқ тілші болып табылады ол 1 тармақ рөл сызықпен белгіленеді",
+          "numbers": [
+            "1"
+          ],
+          "context": "амал жоқ тілші болып табылады ол # тармақ рөл сызықпен белгіленеді",
+          "raw": "амал жоқ тілші болып табылады ол бірінші тармақ рөл сызықпен белгіленеді",
+          "tokens": [
+            {
+              "token": "амал",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "жоқ",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "тілші",
+              "probability": 0.69493,
+              "numbers": []
+            },
+            {
+              "token": "болып",
+              "probability": 0.578108,
+              "numbers": []
+            },
+            {
+              "token": "табылады",
+              "probability": 0.870633,
+              "numbers": []
+            },
+            {
+              "token": "ол",
+              "probability": 0.334335,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 0.81604,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "тармақ",
+              "probability": 0.615325,
+              "numbers": []
+            },
+            {
+              "token": "рөл",
+              "probability": 0.659927,
+              "numbers": []
+            },
+            {
+              "token": "сызықпен",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "белгіленеді",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "",
+            "confidence": 0.334335,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.81604,
+          "speed": 0.9,
+          "pcm_sha256": "cf367ac56e0e653b59df6a288f7f69000327ce5679084a8cbdae11e3b541c5ca",
+          "ms": 3005.31
+        },
+        "fast": {
+          "normalized": "жағдайда анадан 4 бабының 1 тармағы экология тілші",
+          "numbers": [
+            "4",
+            "1"
+          ],
+          "context": "жағдайда анадан # бабының # тармағы экология тілші",
+          "raw": "жағдайда анадан төртінші бабының бірінші тармағы экология тілші",
+          "tokens": [
+            {
+              "token": "жағдайда",
+              "probability": 0.533007,
+              "numbers": []
+            },
+            {
+              "token": "анадан",
+              "probability": 0.870766,
+              "numbers": []
+            },
+            {
+              "token": "төртінші",
+              "probability": 1.0,
+              "numbers": [
+                "4"
+              ]
+            },
+            {
+              "token": "бабының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "экология",
+              "probability": 0.546675,
+              "numbers": []
+            },
+            {
+              "token": "тілші",
+              "probability": 0.325292,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "жағдайда анадан төртінші бабының бірінші тармағы экология тілші",
+            "confidence": 0.325292,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "f7645f4abafa0f4f42dd720962646057ca9b50f0e5853eff483dc9ae92a29a2c",
+          "ms": 2186.18
+        },
+        "whisper": {
+          "normalized": "жадың ама дандыртінші бақты тауы оның бедінші тарма ңын сұмпе сұмпе бененші",
+          "numbers": [],
+          "context": "жадың ама дандыртінші бақты тауы оның бедінші тарма ңын сұмпе сұмпе бененші",
+          "raw": "Жадың ама дандыртінші бақты тауы, оның бедінші тарма ңын сұмпе сұмпе бененші.",
+          "tokens": [
+            {
+              "token": " Жадың",
+              "probability": 0.45229728817939757,
+              "numbers": []
+            },
+            {
+              "token": " ама",
+              "probability": 0.5516977459192276,
+              "numbers": []
+            },
+            {
+              "token": " дандыртінші",
+              "probability": 0.5211692489683628,
+              "numbers": []
+            },
+            {
+              "token": " бақты",
+              "probability": 0.6532531678676605,
+              "numbers": []
+            },
+            {
+              "token": " тауы,",
+              "probability": 0.6292350590229034,
+              "numbers": []
+            },
+            {
+              "token": " оның",
+              "probability": 0.7316254451870918,
+              "numbers": []
+            },
+            {
+              "token": " бедінші",
+              "probability": 0.77906032204628,
+              "numbers": []
+            },
+            {
+              "token": " тарма",
+              "probability": 0.43806307514508563,
+              "numbers": []
+            },
+            {
+              "token": " ңын",
+              "probability": 0.4574362516403198,
+              "numbers": []
+            },
+            {
+              "token": " сұмпе",
+              "probability": 0.35006986061731976,
+              "numbers": []
+            },
+            {
+              "token": " сұмпе",
+              "probability": 0.5267751291394234,
+              "numbers": []
+            },
+            {
+              "token": " бененші.",
+              "probability": 0.5910732507705688,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "Жадың ама дандыртінші бақты тауы, оның бедінші тарма ңын сұмпе сұмпе бененші.",
+            "confidence": 0.35006986061731976,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": null,
+          "segments": [
+            {
+              "no_speech_prob": 0.2721879780292511,
+              "avg_logprob": -0.705751754583851,
+              "compression_ratio": 1.3689320388349515,
+              "ids": [
+                50364,
+                18977,
+                2601,
+                698,
+                142,
+                96,
+                2559,
+                14229,
+                1070,
+                12551,
+                698,
+                481,
+                403,
+                17113,
+                1198,
+                1827,
+                1268,
+                386,
+                49964,
+                16759,
+                1069,
+                386,
+                585,
+                698,
+                11,
+                1000,
+                1834,
+                142,
+                96,
+                1268,
+                2229,
+                17113,
+                1198,
+                1827,
+                1069,
+                2222,
+                14229,
+                220,
+                142,
+                96,
+                698,
+                489,
+                776,
+                142,
+                109,
+                919,
+                1354,
+                387,
+                776,
+                142,
+                109,
+                919,
+                1354,
+                387,
+                1268,
+                1008,
+                1008,
+                1198,
+                1827,
+                13,
+                50648
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 18157.4,
+          "pcm_sha256": "bc74675089b45cf2480ca8a5f67a01ee06613d6c9253f81055c8c26f5a2805ba"
+        }
+      }
+    },
+    "final/kk/S008-1": {
+      "file": "build/final-in/kk/S008-1.wav",
+      "sha256": "d36c179c5ca928d7537596c4c21b1e2c8ee4917e1e03a868364c8b90b7ccd76d",
+      "lang": "kk",
+      "speaker": {
+        "voice": "kk_KZ-issai-high",
+        "speaker": 0
+      },
+      "reference": {
+        "normalized": "1 баптың 2 тармағы",
+        "numbers": [
+          "1",
+          "2"
+        ],
+        "context": "# баптың # тармағы"
+      },
+      "question": "Бірінші баптың екінші тармағы",
+      "target": [
+        "law:1.2"
+      ],
+      "prior": {
+        "transcript": "бірінші баптың екінші тармағы",
+        "action": "search_law",
+        "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 1-тарау. Танысу, 1-бап, 2-тармақ, 8-жол",
+        "numbers": [
+          "1",
+          "2"
+        ],
+        "confidence": 0.781023,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "1 баптың 2 тармағы",
+          "numbers": [
+            "1",
+            "2"
+          ],
+          "context": "# баптың # тармағы",
+          "raw": "бірінші баптың екінші тармағы",
+          "tokens": [
+            {
+              "token": "бірінші",
+              "probability": 0.788601,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бірінші баптың екінші тармағы",
+            "confidence": 0.788601,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 0.788601,
+          "speed": 1.0,
+          "pcm_sha256": "2b126bae5ec93e002b88d268ed70dafa343328d04f286a77d1cb2fe1175976cb",
+          "ms": 2243.32
+        },
+        "slow": {
+          "normalized": "4 баптың 2 тармағы",
+          "numbers": [
+            "4",
+            "2"
+          ],
+          "context": "# баптың # тармағы",
+          "raw": "төртінші баптың екінші тармағы",
+          "tokens": [
+            {
+              "token": "төртінші",
+              "probability": 0.538324,
+              "numbers": [
+                "4"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "",
+            "confidence": 0.538324,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.538324,
+          "speed": 0.9,
+          "pcm_sha256": "1b5861bbf1ac080b20c87882749f9ad5b65e0fc541eb512fc7e88578188c011a",
+          "ms": 9869.68
+        },
+        "fast": {
+          "normalized": "тайынша баптың 2 тармағы",
+          "numbers": [
+            "2"
+          ],
+          "context": "тайынша баптың # тармағы",
+          "raw": "тайынша баптың екінші тармағы",
+          "tokens": [
+            {
+              "token": "тайынша",
+              "probability": 0.304892,
+              "numbers": []
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "тайынша баптың екінші тармағы",
+            "confidence": 0.304892,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "bcef76813139c007dda7cb5d2ff0aab143932ef34c2273b814672a56449c6338",
+          "ms": 2372.24
+        },
+        "whisper": {
+          "normalized": "үнші баптың екін жатармаға",
+          "numbers": [],
+          "context": "үнші баптың екін жатармаға",
+          "raw": "үнші баптың екін жатармаға.",
+          "tokens": [
+            {
+              "token": " үнші",
+              "probability": 0.47014059126377106,
+              "numbers": []
+            },
+            {
+              "token": " баптың",
+              "probability": 0.739452576637268,
+              "numbers": []
+            },
+            {
+              "token": " екін",
+              "probability": 0.7126731276512146,
+              "numbers": []
+            },
+            {
+              "token": " жатармаға.",
+              "probability": 0.7874892141137805,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "үнші баптың екін жатармаға.",
+            "confidence": 0.47014059126377106,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": null,
+          "segments": [
+            {
+              "no_speech_prob": 0.5000211596488953,
+              "avg_logprob": -0.48361936569213865,
+              "compression_ratio": 0.819672131147541,
+              "ids": [
+                50364,
+                220,
+                142,
+                107,
+                489,
+                1198,
+                1827,
+                1268,
+                4219,
+                16759,
+                142,
+                96,
+                1997,
+                755,
+                17113,
+                2989,
+                2134,
+                2222,
+                14229,
+                142,
+                241,
+                386,
+                13,
+                50464
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 10139.73,
+          "pcm_sha256": "2b126bae5ec93e002b88d268ed70dafa343328d04f286a77d1cb2fe1175976cb"
+        }
+      }
+    },
+    "final/kk/S012-1": {
+      "file": "build/final-in/kk/S012-1.wav",
+      "sha256": "9053696b5bcc4ec2767f931343b3af2e589e7be9245155620cc284b190babf67",
+      "lang": "kk",
+      "speaker": {
+        "voice": "kk_KZ-issai-high",
+        "speaker": 0
+      },
+      "reference": {
+        "normalized": "2-1 баптың 1 тармағын оқыңыз",
+        "numbers": [
+          "2-1",
+          "1"
+        ],
+        "context": "# баптың # тармағын оқыңыз"
+      },
+      "question": "Екі дефис бір баптың бірінші тармағын оқыңыз",
+      "target": [
+        "law:2-1.1"
+      ],
+      "prior": {
+        "transcript": "екі дефис бір баптың бірінші тармағын оқыңыз",
+        "action": "search_law",
+        "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "numbers": [
+          "2-1",
+          "1"
+        ],
+        "confidence": 0.864131,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "2-1 баптың 1 тармағын оқыңыз",
+          "numbers": [
+            "2-1",
+            "1"
+          ],
+          "context": "# баптың # тармағын оқыңыз",
+          "raw": "екі дефис бір баптың бірінші тармағын оқыңыз",
+          "tokens": [
+            {
+              "token": "екі",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "дефис",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бір",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "тармағын",
+              "probability": 0.864154,
+              "numbers": []
+            },
+            {
+              "token": "оқыңыз",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "екі дефис бір баптың бірінші тармағын оқыңыз",
+            "confidence": 0.864154,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "fbd472b8bceddd22943d104ed7d5e4e99f5c32e26c7b0f7e987779ff4b057846",
+          "ms": 5870.62
+        },
+        "slow": {
+          "normalized": "2-1 баптың 1 тармағын оқыңыз",
+          "numbers": [
+            "2-1",
+            "1"
+          ],
+          "context": "# баптың # тармағын оқыңыз",
+          "raw": "екі дефис бір баптың бірінші тармағын оқыңыз",
+          "tokens": [
+            {
+              "token": "екі",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "дефис",
+              "probability": 0.81548,
+              "numbers": []
+            },
+            {
+              "token": "бір",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "тармағын",
+              "probability": 0.623796,
+              "numbers": []
+            },
+            {
+              "token": "оқыңыз",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "екі дефис бір баптың бірінші тармағын оқыңыз",
+            "confidence": 0.623796,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 0.9,
+          "pcm_sha256": "cb8ef1469bc90301bcb21c8e5b207843346a925791c6fe2706c5764bcabb9a0a",
+          "ms": 1549.02
+        },
+        "fast": {
+          "normalized": "2-1 баптың 1 тармағын оқыңыз",
+          "numbers": [
+            "2-1",
+            "1"
+          ],
+          "context": "# баптың # тармағын оқыңыз",
+          "raw": "екі дефис бір баптың бірінші тармағын оқыңыз",
+          "tokens": [
+            {
+              "token": "екі",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "дефис",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бір",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "тармағын",
+              "probability": 0.576716,
+              "numbers": []
+            },
+            {
+              "token": "оқыңыз",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "екі дефис бір баптың бірінші тармағын оқыңыз",
+            "confidence": 0.576716,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "6c96b5966ca5569d2a1c18e7b67efcd3f9340ab7c94ec25aa634158b3c4c7ee2",
+          "ms": 10624.59
+        },
+        "whisper": {
+          "normalized": "екедіғес 1 баптың 1 тармағыңыңыңыңыңыңыңыңыңыңыңыңыңы",
+          "numbers": [
+            "1",
+            "1"
+          ],
+          "context": "екедіғес # баптың # тармағыңыңыңыңыңыңыңыңыңыңыңыңыңы",
+          "raw": "Екедіғес бір баптың бірінші тармағыңыңыңыңыңыңыңыңыңыңыңыңыңы",
+          "tokens": [
+            {
+              "token": " Екедіғес",
+              "probability": 0.5884556727749961,
+              "numbers": []
+            },
+            {
+              "token": " бір",
+              "probability": 0.8104429543018341,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": " баптың",
+              "probability": 0.6963067889213562,
+              "numbers": []
+            },
+            {
+              "token": " бірінші",
+              "probability": 0.6355331838130951,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": " тармағыңыңыңыңыңыңыңыңыңыңыңыңыңы",
+              "probability": 0.8438084456655714,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "Екедіғес бір баптың бірінші тармағыңыңыңыңыңыңыңыңыңыңыңыңыңы",
+            "confidence": 0.5884556727749961,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": 0.6355331838130951,
+          "segments": [
+            {
+              "no_speech_prob": 0.2861938178539276,
+              "avg_logprob": -0.3031534114570329,
+              "compression_ratio": 1.6164383561643836,
+              "ids": [
+                50364,
+                6538,
+                755,
+                2229,
+                1827,
+                142,
+                241,
+                2292,
+                1268,
+                36154,
+                1268,
+                4219,
+                16759,
+                142,
+                96,
+                1268,
+                36154,
+                17113,
+                1198,
+                1827,
+                1069,
+                2222,
+                14229,
+                142,
+                241,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698,
+                142,
+                96,
+                698
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 40136.43,
+          "pcm_sha256": "fbd472b8bceddd22943d104ed7d5e4e99f5c32e26c7b0f7e987779ff4b057846"
+        }
+      }
+    },
+    "v3/kk/U215-1": {
+      "file": "build/external-v3/kk/U215-1.wav",
+      "sha256": "a3c528992429cdc3eb573e83ae25dd14cbbb0ec0962501cddea9ae3d1bb755ab",
+      "lang": "kk",
+      "speaker": {
+        "id": "kk+f2",
+        "language_file_sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51",
+        "dictionary_sha256": "88dc0106629a57d0aca5073afb11db1a044799185355088a7ad4331c836affd3",
+        "variant_sha256": "62b17f6c8f94add0310db032f5e463c13510c5ff83ef1f21e8894ccbf00b00e3",
+        "rate_wpm": 157,
+        "pitch": 48
+      },
+      "reference": {
+        "normalized": "жадынаманың 1 бабындағы 2 тармақты ашыңыз 2 тармақшада не жазылған",
+        "numbers": [
+          "1",
+          "2",
+          "2"
+        ],
+        "context": "жадынаманың # бабындағы # тармақты ашыңыз # тармақшада не жазылған"
+      },
+      "question": "Жадынаманың бірінші бабындағы екінші тармақты ашыңыз. Екінші тармақшада не жазылған?",
+      "target": [
+        "law:1.2.2"
+      ],
+      "prior": {
+        "transcript": "бағдарламаның бірінші бабының екінші тармағы жөнелді екінші тармақшадағы не жазылған",
+        "action": "refuse",
+        "source": "",
+        "numbers": [
+          "1",
+          "2",
+          "2"
+        ],
+        "confidence": 0.581324,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "бағдарламаның 1 бабының 2 тармағы жөнелді 2 тармақшадағы не жазылған",
+          "numbers": [
+            "1",
+            "2",
+            "2"
+          ],
+          "context": "бағдарламаның # бабының # тармағы жөнелді # тармақшадағы не жазылған",
+          "raw": "бағдарламаның бірінші бабының екінші тармағы жөнелді екінші тармақшадағы не жазылған",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "бабының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "жөнелді",
+              "probability": 0.927284,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармақшадағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "не",
+              "probability": 0.576358,
+              "numbers": []
+            },
+            {
+              "token": "жазылған",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бағдарламаның бірінші бабының екінші тармағы жөнелді екінші тармақшадағы не жазылған",
+            "confidence": 0.576358,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "bf2842b60e56a8df7ac058c06cb88ba4651bc22d00ae9df3ff424924f826324e",
+          "ms": 22776.1
+        },
+        "slow": {
+          "normalized": "жауап бергенше бабының 2 тармағы және 2 тармақшадағы не жазылған",
+          "numbers": [
+            "2",
+            "2"
+          ],
+          "context": "жауап бергенше бабының # тармағы және # тармақшадағы не жазылған",
+          "raw": "жауап бергенше бабының екінші тармағы және екінші тармақшадағы не жазылған",
+          "tokens": [
+            {
+              "token": "жауап",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бергенше",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бабының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 0.893283,
+              "numbers": []
+            },
+            {
+              "token": "және",
+              "probability": 0.629167,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармақшадағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "не",
+              "probability": 0.504114,
+              "numbers": []
+            },
+            {
+              "token": "жазылған",
+              "probability": 0.879785,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "жауап бергенше бабының екінші тармағы және екінші тармақшадағы не жазылған",
+            "confidence": 0.504114,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 0.9,
+          "pcm_sha256": "2580f125abbf8fd950d92c46e4147ac5b9dbc0762b1f4a72c6126db16ececcbf",
+          "ms": 21009.93
+        },
+        "fast": {
+          "normalized": "бағдарламаның ананың 1 бабының 2 тармағы жөнелді 2 тармақшадағы не жазылған",
+          "numbers": [
+            "1",
+            "2",
+            "2"
+          ],
+          "context": "бағдарламаның ананың # бабының # тармағы жөнелді # тармақшадағы не жазылған",
+          "raw": "бағдарламаның ананың бірінші бабының екінші тармағы жөнелді екінші тармақшадағы не жазылған",
+          "tokens": [
+            {
+              "token": "бағдарламаның",
+              "probability": 0.49088,
+              "numbers": []
+            },
+            {
+              "token": "ананың",
+              "probability": 0.50912,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "бабының",
+              "probability": 0.668193,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 0.650832,
+              "numbers": []
+            },
+            {
+              "token": "жөнелді",
+              "probability": 0.629592,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармақшадағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "не",
+              "probability": 0.606548,
+              "numbers": []
+            },
+            {
+              "token": "жазылған",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "бағдарламаның ананың бірінші бабының екінші тармағы жөнелді екінші тармақшадағы не жазылған",
+            "confidence": 0.49088,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "8b0bf629b5f6166819623f8035637bb7879f2012163e2c46a49f6108f44a1b6d",
+          "ms": 3025.21
+        },
+        "whisper": {
+          "normalized": "жадыға маңың бігінші бағындағы 2 таға мақты ашыңын 2 таға ма құл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл",
+          "numbers": [
+            "2",
+            "2"
+          ],
+          "context": "жадыға маңың бігінші бағындағы # таға мақты ашыңын # таға ма құл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл",
+          "raw": "Жадыға маңың бігінші бағындағы, екінші таға мақты ашыңын, екінші таға ма Құл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл �",
+          "tokens": [
+            {
+              "token": " Жадыға",
+              "probability": 0.4645021955172221,
+              "numbers": []
+            },
+            {
+              "token": " маңың",
+              "probability": 0.5594187762056079,
+              "numbers": []
+            },
+            {
+              "token": " бігінші",
+              "probability": 0.593182216087977,
+              "numbers": []
+            },
+            {
+              "token": " бағындағы,",
+              "probability": 0.650981217622757,
+              "numbers": []
+            },
+            {
+              "token": " екінші",
+              "probability": 0.7502934813499451,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": " таға",
+              "probability": 0.5387747824192047,
+              "numbers": []
+            },
+            {
+              "token": " мақты",
+              "probability": 0.5978513956069946,
+              "numbers": []
+            },
+            {
+              "token": " ашыңын,",
+              "probability": 0.7949221772806985,
+              "numbers": []
+            },
+            {
+              "token": " екінші",
+              "probability": 0.9892329096794128,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": " таға",
+              "probability": 0.974684989452362,
+              "numbers": []
+            },
+            {
+              "token": " ма",
+              "probability": 0.9356647729873657,
+              "numbers": []
+            },
+            {
+              "token": " Құл",
+              "probability": 0.3860703619817893,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.37095941230654716,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.6040410399436951,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.7492230236530304,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.7885325700044632,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.8326545208692551,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.8396704941987991,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.8779860585927963,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.9069525748491287,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.9222522526979446,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.9515363276004791,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.9576097428798676,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.9694499224424362,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.9739453494548798,
+              "numbers": []
+            },
+            {
+              "token": " ұл",
+              "probability": 0.9757161289453506,
+              "numbers": []
+            },
+            {
+              "token": " �",
+              "probability": 0.9777960479259491,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "Жадыға маңың бігінші бағындағы, екінші таға мақты ашыңын, екінші таға ма Құл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл ұл �",
+            "confidence": 0.37095941230654716,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": 0.7502934813499451,
+          "segments": [
+            {
+              "no_speech_prob": 0.1483069658279419,
+              "avg_logprob": -0.4629339368054361,
+              "compression_ratio": 1.5,
+              "ids": [
+                50364,
+                18977,
+                2601,
+                698,
+                142,
+                241,
+                386,
+                1084,
+                386,
+                142,
+                96,
+                698,
+                142,
+                96,
+                1268,
+                1827,
+                1906,
+                17113,
+                1198,
+                1827,
+                1268,
+                386,
+                142,
+                241,
+                698,
+                489,
+                3444,
+                142,
+                241,
+                698,
+                11,
+                1997,
+                755,
+                17113,
+                1198,
+                1827,
+                1069,
+                386,
+                142,
+                241,
+                386,
+                1084,
+                386,
+                49964,
+                16759,
+                2559,
+                1198,
+                698,
+                142,
+                96,
+                698,
+                489,
+                11,
+                1997,
+                755,
+                17113,
+                1198,
+                1827,
+                1069,
+                386,
+                142,
+                241,
+                386,
+                1084,
+                386
+              ],
+              "rejected": false
+            },
+            {
+              "no_speech_prob": 0.6553266048431396,
+              "avg_logprob": -0.31050037931312213,
+              "compression_ratio": 3.8095238095238093,
+              "ids": [
+                50364,
+                220,
+                142,
+                248,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142,
+                109,
+                693,
+                220,
+                142
+              ],
+              "rejected": true
+            }
+          ],
+          "segments_ok": false,
+          "ms": 45318.88,
+          "pcm_sha256": "bf2842b60e56a8df7ac058c06cb88ba4651bc22d00ae9df3ff424924f826324e"
+        }
+      }
+    },
+    "v2/kk/U116-1": {
+      "file": "build/external-v2/kk/U116-1.wav",
+      "sha256": "547045ac30b1a9ac94a482a4e7693be1a0979bcb026f5a7344edd8182e525adc",
+      "lang": "kk",
+      "speaker": {
+        "id": "kk+m2",
+        "language_file_sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51",
+        "dictionary_sha256": "88dc0106629a57d0aca5073afb11db1a044799185355088a7ad4331c836affd3",
+        "variant_sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd",
+        "rate_wpm": 165,
+        "pitch": 55
+      },
+      "reference": {
+        "normalized": "мәтінін салыстырып көрейін 1 баптың 2 тармағының 3 тармақшасын оқып беріңізші",
+        "numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "context": "мәтінін салыстырып көрейін # баптың # тармағының # тармақшасын оқып беріңізші"
+      },
+      "question": "Мәтінін салыстырып көрейін. Бірінші баптың екінші тармағының үшінші тармақшасын оқып беріңізші.",
+      "target": [
+        "law:1.2.3"
+      ],
+      "prior": {
+        "transcript": "мәселен жағдай жоқ екен бірінші және екінші тармағы үшінші тармақшасы белгіленеді",
+        "action": "refuse",
+        "source": "",
+        "numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "confidence": 0.420963,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "мәселен жағдай жоқ ел 1 және 2 тармағы 3 тармақшасы белгіленеді",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "мәселен жағдай жоқ ел # және # тармағы # тармақшасы белгіленеді",
+          "raw": "мәселен жағдай жоқ ел бірінші және екінші тармағы үшінші тармақшасы белгіленеді",
+          "tokens": [
+            {
+              "token": "мәселен",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "жағдай",
+              "probability": 0.787493,
+              "numbers": []
+            },
+            {
+              "token": "жоқ",
+              "probability": 0.493825,
+              "numbers": []
+            },
+            {
+              "token": "ел",
+              "probability": 0.206691,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "және",
+              "probability": 0.71389,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "белгіленеді",
+              "probability": 0.36379,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "",
+            "confidence": 0.206691,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "7326f29ce093786c1f63514a477b202b7801fa8ca3ce6be9b145d26ef4f60354",
+          "ms": 13297.49
+        },
+        "slow": {
+          "normalized": "мәпелеп өсіреді 22 тармағы 3 тармақшасы берген еді",
+          "numbers": [
+            "22",
+            "3"
+          ],
+          "context": "мәпелеп өсіреді # тармағы # тармақшасы берген еді",
+          "raw": "мәпелеп өсіреді жиырма екінші тармағы үшінші тармақшасы берген еді",
+          "tokens": [
+            {
+              "token": "мәпелеп",
+              "probability": 0.544313,
+              "numbers": []
+            },
+            {
+              "token": "өсіреді",
+              "probability": 0.544313,
+              "numbers": []
+            },
+            {
+              "token": "жиырма",
+              "probability": 0.513821,
+              "numbers": [
+                "20"
+              ]
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "берген",
+              "probability": 0.808656,
+              "numbers": []
+            },
+            {
+              "token": "еді",
+              "probability": 0.808656,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "",
+            "confidence": 0.513821,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.513821,
+          "speed": 0.9,
+          "pcm_sha256": "b257ef3e7a0ff027cc9dd23bbaa55bfb198c108a1d6ff7215b01e41c373c378e",
+          "ms": 16376.43
+        },
+        "fast": {
+          "normalized": "мәселен жағдайды тілін үйрен мейлінше нақты 2 тармағы 3 тармақшасы мемлекет",
+          "numbers": [
+            "2",
+            "3"
+          ],
+          "context": "мәселен жағдайды тілін үйрен мейлінше нақты # тармағы # тармақшасы мемлекет",
+          "raw": "мәселен жағдайды тілін үйрен мейлінше нақты екінші тармағы үшінші тармақшасы мемлекет",
+          "tokens": [
+            {
+              "token": "мәселен",
+              "probability": 0.846065,
+              "numbers": []
+            },
+            {
+              "token": "жағдайды",
+              "probability": 0.257056,
+              "numbers": []
+            },
+            {
+              "token": "тілін",
+              "probability": 0.710504,
+              "numbers": []
+            },
+            {
+              "token": "үйрен",
+              "probability": 0.638423,
+              "numbers": []
+            },
+            {
+              "token": "мейлінше",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "нақты",
+              "probability": 0.813573,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасы",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "мемлекет",
+              "probability": 0.406448,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "мәселен жағдайды тілін үйрен мейлінше нақты екінші тармағы үшінші тармақшасы мемлекет",
+            "confidence": 0.257056,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "60db9fffb50b717be95aa99bdef79545831485fa4ffd3972198c2026b34a75a8",
+          "ms": 2114.73
+        },
+        "whisper": {
+          "normalized": "мәтін ұн қалысты қып көп көп ең медінші бапты не күнші таңағынышынші таңаға шасынуғы беңінші",
+          "numbers": [],
+          "context": "мәтін ұн қалысты қып көп көп ең медінші бапты не күнші таңағынышынші таңаға шасынуғы беңінші",
+          "raw": "Мәтін ұн қалысты қып көп көп ең. Медінші бапты не күнші таңағынышынші таңаға шасынуғы беңінші.",
+          "tokens": [
+            {
+              "token": " Мәтін",
+              "probability": 0.580877298116684,
+              "numbers": []
+            },
+            {
+              "token": " ұн",
+              "probability": 0.5545889139175415,
+              "numbers": []
+            },
+            {
+              "token": " қалысты",
+              "probability": 0.4690912316242854,
+              "numbers": []
+            },
+            {
+              "token": " қып",
+              "probability": 0.5783880278468132,
+              "numbers": []
+            },
+            {
+              "token": " көп",
+              "probability": 0.5867532342672348,
+              "numbers": []
+            },
+            {
+              "token": " көп",
+              "probability": 0.6179940067231655,
+              "numbers": []
+            },
+            {
+              "token": " ең.",
+              "probability": 0.4908263385295868,
+              "numbers": []
+            },
+            {
+              "token": " Медінші",
+              "probability": 0.41393613517284394,
+              "numbers": []
+            },
+            {
+              "token": " бапты",
+              "probability": 0.4379717806975047,
+              "numbers": []
+            },
+            {
+              "token": " не",
+              "probability": 0.20443008840084076,
+              "numbers": []
+            },
+            {
+              "token": " күнші",
+              "probability": 0.7873934557040533,
+              "numbers": []
+            },
+            {
+              "token": " таңағынышынші",
+              "probability": 0.5620768346956798,
+              "numbers": []
+            },
+            {
+              "token": " таңаға",
+              "probability": 0.8346151560544968,
+              "numbers": []
+            },
+            {
+              "token": " шасынуғы",
+              "probability": 0.5482424795627594,
+              "numbers": []
+            },
+            {
+              "token": " беңінші.",
+              "probability": 0.5784353720290321,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "Мәтін ұн қалысты қып көп көп ең. Медінші бапты не күнші таңағынышынші таңаға шасынуғы беңінші.",
+            "confidence": 0.20443008840084076,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": null,
+          "segments": [
+            {
+              "no_speech_prob": 0.44266173243522644,
+              "avg_logprob": -0.6849421786539482,
+              "compression_ratio": 1.3131313131313131,
+              "ids": [
+                50364,
+                3493,
+                143,
+                247,
+                403,
+                17113,
+                220,
+                142,
+                109,
+                489,
+                220,
+                49964,
+                1218,
+                698,
+                982,
+                698,
+                220,
+                49964,
+                698,
+                1354,
+                981,
+                143,
+                102,
+                1354,
+                981,
+                143,
+                102,
+                1354,
+                1997,
+                142,
+                96,
+                13,
+                50454
+              ],
+              "rejected": false
+            },
+            {
+              "no_speech_prob": 0.5434757471084595,
+              "avg_logprob": -0.6340352947061713,
+              "compression_ratio": 1.2808988764044944,
+              "ids": [
+                50364,
+                3493,
+                2229,
+                17113,
+                1198,
+                1827,
+                1268,
+                4219,
+                16759,
+                1725,
+                981,
+                142,
+                107,
+                489,
+                1198,
+                1827,
+                1069,
+                386,
+                142,
+                96,
+                386,
+                142,
+                241,
+                698,
+                1834,
+                1198,
+                698,
+                489,
+                1198,
+                1827,
+                1069,
+                386,
+                142,
+                96,
+                386,
+                142,
+                241,
+                386,
+                5941,
+                2019,
+                698,
+                7537,
+                142,
+                241,
+                698,
+                1268,
+                387,
+                142,
+                96,
+                17113,
+                1198,
+                1827,
+                13,
+                50614
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 25526.71,
+          "pcm_sha256": "7326f29ce093786c1f63514a477b202b7801fa8ca3ce6be9b145d26ef4f60354"
+        }
+      }
+    },
+    "alternate/kk/U116-1": {
+      "file": "build/alternate-voices/kk/U116-1.wav",
+      "sha256": "2c00fec1b3d4cc353a674d132f448cfcc561031bec55bca6ee74337f0dc99718",
+      "lang": "kk",
+      "speaker": {
+        "language": "kk",
+        "rate": 0,
+        "speaker": 5,
+        "model": "kk_KZ-issai-high",
+        "duration_s": 6.0030625,
+        "sha256": "2c00fec1b3d4cc353a674d132f448cfcc561031bec55bca6ee74337f0dc99718"
+      },
+      "reference": {
+        "normalized": "мәтінін салыстырып көрейін 1 баптың 2 тармағының 3 тармақшасын оқып беріңізші",
+        "numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "context": "мәтінін салыстырып көрейін # баптың # тармағының # тармақшасын оқып беріңізші"
+      },
+      "question": "Мәтінін салыстырып көрейін. Бірінші баптың екінші тармағының үшінші тармақшасын оқып беріңізші.",
+      "target": [
+        "law:1.2.3"
+      ],
+      "prior": {
+        "transcript": "мәтіннің салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+        "action": "search_law",
+        "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 1-тарау. Танысу, 1-бап, 2-тармақ, 3-тармақша, 11-жол",
+        "numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "confidence": 0.344797,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "мәтіннің салыстырып көрейін 1 баптың 2 тармағының 3 тармақшасына оқып беріңізші",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "мәтіннің салыстырып көрейін # баптың # тармағының # тармақшасына оқып беріңізші",
+          "raw": "мәтіннің салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+          "tokens": [
+            {
+              "token": "мәтіннің",
+              "probability": 0.343767,
+              "numbers": []
+            },
+            {
+              "token": "салыстырып",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "көрейін",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасына",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "оқып",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "беріңізші",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "мәтіннің салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+            "confidence": 0.343767,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "c7559bc4f014251f5502e243ddbc8157d91d6cae7c8528f77f2b5c2695dbac29",
+          "ms": 1310.72
+        },
+        "slow": {
+          "normalized": "мәтінмен салыстырып көрейін 1 баптың 2 тармағының 3 тармақшасына оқып беріңізші",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "мәтінмен салыстырып көрейін # баптың # тармағының # тармақшасына оқып беріңізші",
+          "raw": "мәтінмен салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+          "tokens": [
+            {
+              "token": "мәтінмен",
+              "probability": 0.331959,
+              "numbers": []
+            },
+            {
+              "token": "салыстырып",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "көрейін",
+              "probability": 0.808217,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасына",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "оқып",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "беріңізші",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "мәтінмен салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+            "confidence": 0.331959,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 0.9,
+          "pcm_sha256": "01d68ca5db230b2b1b90282127b75b309231be7bb630d09a98c09efc9a134564",
+          "ms": 5025.54
+        },
+        "fast": {
+          "normalized": "мәтінмен салыстырып көрейін 1 баптың 2 тармағының 3 тармақшасына оқып беріңізші",
+          "numbers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "мәтінмен салыстырып көрейін # баптың # тармағының # тармақшасына оқып беріңізші",
+          "raw": "мәтінмен салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+          "tokens": [
+            {
+              "token": "мәтінмен",
+              "probability": 0.329429,
+              "numbers": []
+            },
+            {
+              "token": "салыстырып",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "көрейін",
+              "probability": 0.872107,
+              "numbers": []
+            },
+            {
+              "token": "бірінші",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "баптың",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағының",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "үшінші",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "тармақшасына",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "оқып",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "беріңізші",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "мәтінмен салыстырып көрейін бірінші баптың екінші тармағының үшінші тармақшасына оқып беріңізші",
+            "confidence": 0.329429,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "2daa725374b6f3de87cf200d0af03f196b0494f5663d17ab2c9940b0c35f110e",
+          "ms": 8855.13
+        },
+        "whisper": {
+          "normalized": "мәйтін үсалстар қуриен бірүші баптың еңші тармағының 3 тармақша сұғып бірмыші",
+          "numbers": [
+            "3"
+          ],
+          "context": "мәйтін үсалстар қуриен бірүші баптың еңші тармағының # тармақша сұғып бірмыші",
+          "raw": "Мәйтін үсалстар қуриен, бірүші баптың еңші тармағының үшінші тармақша сұғып бірмыші.",
+          "tokens": [
+            {
+              "token": " Мәйтін",
+              "probability": 0.621222473680973,
+              "numbers": []
+            },
+            {
+              "token": " үсалстар",
+              "probability": 0.5854131025927407,
+              "numbers": []
+            },
+            {
+              "token": " қуриен,",
+              "probability": 0.6457353949546814,
+              "numbers": []
+            },
+            {
+              "token": " бірүші",
+              "probability": 0.7282538960377375,
+              "numbers": []
+            },
+            {
+              "token": " баптың",
+              "probability": 0.6647348642349243,
+              "numbers": []
+            },
+            {
+              "token": " еңші",
+              "probability": 0.7282843887805939,
+              "numbers": []
+            },
+            {
+              "token": " тармағының",
+              "probability": 0.7102314025163651,
+              "numbers": []
+            },
+            {
+              "token": " үшінші",
+              "probability": 0.8809630870819092,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": " тармақша",
+              "probability": 0.7171501278877258,
+              "numbers": []
+            },
+            {
+              "token": " сұғып",
+              "probability": 0.4967435087476458,
+              "numbers": []
+            },
+            {
+              "token": " бірмыші.",
+              "probability": 0.40775422006845474,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "Мәйтін үсалстар қуриен, бірүші баптың еңші тармағының үшінші тармақша сұғып бірмыші.",
+            "confidence": 0.40775422006845474,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": 0.8809630870819092,
+          "segments": [
+            {
+              "no_speech_prob": 0.6097024083137512,
+              "avg_logprob": -0.4812379000764905,
+              "compression_ratio": 1.3333333333333333,
+              "ids": [
+                50364,
+                3493,
+                143,
+                247,
+                1644,
+                403,
+                17113,
+                220,
+                142,
+                107,
+                461,
+                1218,
+                982,
+                2222,
+                220,
+                49964,
+                585,
+                4679,
+                1008,
+                11,
+                1268,
+                36154,
+                142,
+                107,
+                1198,
+                1827,
+                1268,
+                4219,
+                16759,
+                142,
+                96,
+                1997,
+                142,
+                96,
+                1198,
+                1827,
+                1069,
+                2222,
+                14229,
+                142,
+                241,
+                698,
+                489,
+                698,
+                142,
+                96,
+                220,
+                142,
+                107,
+                1198,
+                17113,
+                1198,
+                1827,
+                1069,
+                2222,
+                14229,
+                49964,
+                47247,
+                776,
+                142,
+                109,
+                142,
+                241,
+                698,
+                1354
+              ],
+              "rejected": false
+            },
+            {
+              "no_speech_prob": 0.44236382842063904,
+              "avg_logprob": -0.892165289984809,
+              "compression_ratio": 0.625,
+              "ids": [
+                50364,
+                1268,
+                36154,
+                919,
+                12533,
+                1827,
+                13,
+                50464
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 20968.95,
+          "pcm_sha256": "c7559bc4f014251f5502e243ddbc8157d91d6cae7c8528f77f2b5c2695dbac29"
+        }
+      }
+    },
+    "alternate/ru/U116-1": {
+      "file": "build/alternate-voices/ru/U116-1.wav",
+      "sha256": "0a8a4984c34d2efa1114e7aa0d1590fd9b5e708cbb9b658c9fd434c4f4c0de84",
+      "lang": "ru",
+      "speaker": {
+        "language": "ru",
+        "rate": -1,
+        "speaker": 0,
+        "model": "ru_RU-denis-medium",
+        "duration_s": 6.0959375,
+        "sha256": "0a8a4984c34d2efa1114e7aa0d1590fd9b5e708cbb9b658c9fd434c4f4c0de84"
+      },
+      "reference": {
+        "normalized": "хочу сверить формулировку прочтите 3 подпункт 2 пункта 1 статьи",
+        "numbers": [
+          "3",
+          "2",
+          "1"
+        ],
+        "context": "хочу сверить формулировку прочтите # подпункт # пункта # статьи"
+      },
+      "question": "Хочу сверить формулировку. Прочтите третий подпункт второго пункта первой статьи.",
+      "target": [
+        "law:1.2.3"
+      ],
+      "prior": {
+        "transcript": "хотелось верить формулировку прочтите третий пункт второго пункта первой статьи",
+        "action": "refuse",
+        "source": "",
+        "numbers": [
+          "3",
+          "2",
+          "1"
+        ],
+        "confidence": 0.840017,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "хотелось верить формулировку прочтите 3 пункт 2 пункта 1 статьи",
+          "numbers": [
+            "3",
+            "2",
+            "1"
+          ],
+          "context": "хотелось верить формулировку прочтите # пункт # пункта # статьи",
+          "raw": "хотелось верить формулировку прочтите третий пункт второго пункта первой статьи",
+          "tokens": [
+            {
+              "token": "хотелось",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "верить",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "формулировку",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "прочтите",
+              "probability": 0.836747,
+              "numbers": []
+            },
+            {
+              "token": "третий",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "пункт",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "второго",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "пункта",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "первой",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "статьи",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "хотелось верить формулировку прочтите третий пункт второго пункта первой статьи",
+            "confidence": 0.836747,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "96b9a9ecba83d9305e8197871da9a1a04b33454f3d9c953cdf75acdfe9d381d0",
+          "ms": 2887.4
+        },
+        "slow": {
+          "normalized": "хотелось верить формулировку прочтите 3 подпункт 2 пункты 1 статьи",
+          "numbers": [
+            "3",
+            "2",
+            "1"
+          ],
+          "context": "хотелось верить формулировку прочтите # подпункт # пункты # статьи",
+          "raw": "хотелось верить формулировку прочтите третий подпункт второго пункты первой статьи",
+          "tokens": [
+            {
+              "token": "хотелось",
+              "probability": 0.803624,
+              "numbers": []
+            },
+            {
+              "token": "верить",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "формулировку",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "прочтите",
+              "probability": 0.53928,
+              "numbers": []
+            },
+            {
+              "token": "третий",
+              "probability": 0.817407,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "подпункт",
+              "probability": 0.819856,
+              "numbers": []
+            },
+            {
+              "token": "второго",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "пункты",
+              "probability": 0.510469,
+              "numbers": []
+            },
+            {
+              "token": "первой",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "статьи",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "хотелось верить формулировку прочтите третий подпункт второго пункты первой статьи",
+            "confidence": 0.510469,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 0.817407,
+          "speed": 0.9,
+          "pcm_sha256": "600d111ca2fdc67e17c0417a779545abba8e07021f0941955116998b03459d31",
+          "ms": 1427.14
+        },
+        "fast": {
+          "normalized": "хотелось верить формулировку простите 3 подпунктом а пункта 1 статьи",
+          "numbers": [
+            "3",
+            "1"
+          ],
+          "context": "хотелось верить формулировку простите # подпунктом а пункта # статьи",
+          "raw": "хотелось верить формулировку простите третий подпунктом а пункта первой статьи",
+          "tokens": [
+            {
+              "token": "хотелось",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "верить",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "формулировку",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "простите",
+              "probability": 0.633142,
+              "numbers": []
+            },
+            {
+              "token": "третий",
+              "probability": 1.0,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "подпунктом",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "а",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "пункта",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "первой",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "статьи",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "хотелось верить формулировку простите третий подпунктом а пункта первой статьи",
+            "confidence": 0.633142,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.1,
+          "pcm_sha256": "20709bb6c29866221231bba6002097babc31fb0d7622a22d0a5e8f8ee1e19809",
+          "ms": 10356.19
+        },
+        "whisper": {
+          "normalized": "хочу сверить формулировку прочтите 3 пакпункт орова пункта 1 статьи",
+          "numbers": [
+            "3",
+            "1"
+          ],
+          "context": "хочу сверить формулировку прочтите # пакпункт орова пункта # статьи",
+          "raw": "Хочу сверить формулировку. Прочтите третий пакпункт орова пункта первой статьи.",
+          "tokens": [
+            {
+              "token": " Хочу",
+              "probability": 0.9249054590861002,
+              "numbers": []
+            },
+            {
+              "token": " сверить",
+              "probability": 0.9497202436129252,
+              "numbers": []
+            },
+            {
+              "token": " формулировку.",
+              "probability": 0.9363325238227844,
+              "numbers": []
+            },
+            {
+              "token": " Прочтите",
+              "probability": 0.6326316148042679,
+              "numbers": []
+            },
+            {
+              "token": " третий",
+              "probability": 0.8166501323382059,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": " пакпункт",
+              "probability": 0.7083964169025421,
+              "numbers": []
+            },
+            {
+              "token": " орова",
+              "probability": 0.3708895742893219,
+              "numbers": []
+            },
+            {
+              "token": " пункта",
+              "probability": 0.7557480831940969,
+              "numbers": []
+            },
+            {
+              "token": " первой",
+              "probability": 0.8569055497646332,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": " статьи.",
+              "probability": 0.9099006652832031,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "Хочу сверить формулировку. Прочтите третий пакпункт орова пункта первой статьи.",
+            "confidence": 0.3708895742893219,
+            "engine": "faster-whisper-small",
+            "uncertain_number": false
+          },
+          "number_min": 0.8166501323382059,
+          "segments": [
+            {
+              "no_speech_prob": 0.022413380444049835,
+              "avg_logprob": -0.47536420822143555,
+              "compression_ratio": 1.4,
+              "ids": [
+                50364,
+                9456,
+                4492,
+                585,
+                4155,
+                1135,
+                3258,
+                22817,
+                28646,
+                6680,
+                4401,
+                13,
+                50472
+              ],
+              "rejected": false
+            },
+            {
+              "no_speech_prob": 0.022413380444049835,
+              "avg_logprob": -0.47536420822143555,
+              "compression_ratio": 1.4,
+              "ids": [
+                50472,
+                8567,
+                4492,
+                403,
+                5878,
+                7550,
+                1094,
+                6251,
+                713,
+                1272,
+                1354,
+                26533,
+                403,
+                1000,
+                6680,
+                386,
+                713,
+                26533,
+                10788,
+                11922,
+                1700,
+                36415,
+                435,
+                13,
+                50656
+              ],
+              "rejected": false
+            }
+          ],
+          "segments_ok": true,
+          "ms": 7952.21,
+          "pcm_sha256": "96b9a9ecba83d9305e8197871da9a1a04b33454f3d9c953cdf75acdfe9d381d0"
+        }
+      }
+    },
+    "v4/ru/U313-1": {
+      "file": "build/external-v4/ru/U313-1.wav",
+      "sha256": "064427aca1f58a4b22a8fbc60ac030525b31274a57558c234f5c2e474858effc",
+      "lang": "ru",
+      "speaker": {
+        "id": "ru+f1",
+        "language_file_sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a",
+        "dictionary_sha256": "ad087eb02abe6eb061d74e8cb438aab322443bd6dd3620e76497c5694310fe6c",
+        "variant_sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f",
+        "rate_wpm": 160,
+        "pitch": 49
+      },
+      "reference": {
+        "normalized": "откройте в памятке 1 статью прочтите только 2 подпункт 2 пункта",
+        "numbers": [
+          "1",
+          "2",
+          "2"
+        ],
+        "context": "откройте в памятке # статью прочтите только # подпункт # пункта"
+      },
+      "question": "Откройте в памятке первую статью. Прочтите только второй подпункт второго пункта.",
+      "target": [
+        "law:1.2.2"
+      ],
+      "prior": {
+        "transcript": "",
+        "action": "retry",
+        "source": "",
+        "numbers": [],
+        "confidence": 0.561673,
+        "uncertain": true
+      },
+      "asr": {
+        "native": {
+          "normalized": "откройте памятка теперь будет и простите полка 2 подпункт 2 пункта",
+          "numbers": [
+            "2",
+            "2"
+          ],
+          "context": "откройте памятка теперь будет и простите полка # подпункт # пункта",
+          "raw": "откройте памятка теперь будет и простите полка второй подпункт второго пункта",
+          "tokens": [
+            {
+              "token": "откройте",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "памятка",
+              "probability": 0.598673,
+              "numbers": []
+            },
+            {
+              "token": "теперь",
+              "probability": 0.996647,
+              "numbers": []
+            },
+            {
+              "token": "будет",
+              "probability": 0.996647,
+              "numbers": []
+            },
+            {
+              "token": "и",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "простите",
+              "probability": 0.996647,
+              "numbers": []
+            },
+            {
+              "token": "полка",
+              "probability": 0.78747,
+              "numbers": []
+            },
+            {
+              "token": "второй",
+              "probability": 0.677633,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "подпункт",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "второго",
+              "probability": 0.592584,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "пункта",
+              "probability": 0.925451,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "",
+            "confidence": 0.592584,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.592584,
+          "speed": 1.0,
+          "pcm_sha256": "ae5116e6c618745218191fbccf33f4651942f50a042a9686a0295ef93e237062",
+          "ms": 17545.8
+        }
+      }
+    },
+    "v4/ru/U316-1": {
+      "file": "build/external-v4/ru/U316-1.wav",
+      "sha256": "472d79d3551f6b476d53524c531f39f097e9c0eb7eb10612ed2f55a2ffa933ed",
+      "lang": "ru",
+      "speaker": {
+        "id": "ru+f1",
+        "language_file_sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a",
+        "dictionary_sha256": "ad087eb02abe6eb061d74e8cb438aab322443bd6dd3620e76497c5694310fe6c",
+        "variant_sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f",
+        "rate_wpm": 160,
+        "pitch": 49
+      },
+      "reference": {
+        "normalized": "найдите в памятке 4 статью и прочитайте ее 1 пункт дословно",
+        "numbers": [
+          "4",
+          "1"
+        ],
+        "context": "найдите в памятке # статью и прочитайте ее # пункт дословно"
+      },
+      "question": "Найдите в памятке четвёртую статью и прочитайте её первый пункт дословно.",
+      "target": [
+        "law:4.1"
+      ],
+      "prior": {
+        "transcript": "а если памятники тварь проект её всетаки лет не любит будут основные",
+        "action": "refuse",
+        "source": "",
+        "numbers": [],
+        "confidence": 0.432335,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "а если памятники тварь проект ее всетаки лет не любит будут основные",
+          "numbers": [],
+          "context": "а если памятники тварь проект ее всетаки лет не любит будут основные",
+          "raw": "а если памятники тварь проект её всетаки лет не любит будут основные",
+          "tokens": [
+            {
+              "token": "а",
+              "probability": 0.479097,
+              "numbers": []
+            },
+            {
+              "token": "если",
+              "probability": 0.924756,
+              "numbers": []
+            },
+            {
+              "token": "памятники",
+              "probability": 0.428736,
+              "numbers": []
+            },
+            {
+              "token": "тварь",
+              "probability": 0.393767,
+              "numbers": []
+            },
+            {
+              "token": "проект",
+              "probability": 0.393767,
+              "numbers": []
+            },
+            {
+              "token": "её",
+              "probability": 0.562267,
+              "numbers": []
+            },
+            {
+              "token": "всетаки",
+              "probability": 0.42654,
+              "numbers": []
+            },
+            {
+              "token": "лет",
+              "probability": 0.591334,
+              "numbers": []
+            },
+            {
+              "token": "не",
+              "probability": 0.854004,
+              "numbers": []
+            },
+            {
+              "token": "любит",
+              "probability": 0.552939,
+              "numbers": []
+            },
+            {
+              "token": "будут",
+              "probability": 0.460262,
+              "numbers": []
+            },
+            {
+              "token": "основные",
+              "probability": 0.661535,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "а если памятники тварь проект её всетаки лет не любит будут основные",
+            "confidence": 0.393767,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": null,
+          "speed": 1.0,
+          "pcm_sha256": "365bb0787bb17fe41ef2ab7219df2660a05b9b33952bda49ede1eb7ca6dc78e2",
+          "ms": 13773.24
+        }
+      }
+    },
+    "final/ru/S008-1": {
+      "file": "build/final-in/ru/S008-1.wav",
+      "sha256": "8b7c5d754cfa588a661acdbabdd0091ef73d85abe8b971d58c5e55b7538b61a4",
+      "lang": "ru",
+      "speaker": {
+        "voice": "ru_RU-denis-medium",
+        "speaker": 0
+      },
+      "reference": {
+        "normalized": "пункт 2 статьи 1",
+        "numbers": [
+          "2",
+          "1"
+        ],
+        "context": "пункт # статьи #"
+      },
+      "question": "Пункт два статьи один",
+      "target": [
+        "law:1.2"
+      ],
+      "prior": {
+        "transcript": "помпы два статья день",
+        "action": "refuse",
+        "source": "",
+        "numbers": [
+          "2"
+        ],
+        "confidence": 0.431026,
+        "uncertain": false
+      },
+      "asr": {
+        "native": {
+          "normalized": "помпы 2 статья день",
+          "numbers": [
+            "2"
+          ],
+          "context": "помпы # статья день",
+          "raw": "помпы два статья день",
+          "tokens": [
+            {
+              "token": "помпы",
+              "probability": 0.750746,
+              "numbers": []
+            },
+            {
+              "token": "два",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "статья",
+              "probability": 0.86875,
+              "numbers": []
+            },
+            {
+              "token": "день",
+              "probability": 0.46031,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "помпы два статья день",
+            "confidence": 0.46031,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "number_min": 1.0,
+          "speed": 1.0,
+          "pcm_sha256": "9c4f9cfdbba15deac18f7cfa906b80be465a5beba62484d88db9c67c55632a83",
+          "ms": 6475.03
+        }
+      }
+    },
+    "final/ru/S012-1": {
+      "file": "build/final-in/ru/S012-1.wav",
+      "sha256": "f4a303cef344cf48fab8a161298cc21469baab0cc073b45b6f116d4d9a79222c",
+      "lang": "ru",
+      "speaker": {
+        "voice": "ru_RU-denis-medium",
+        "speaker": 0
+      },
+      "reference": {
+        "normalized": "прочти пункт 1 статьи 2-1",
+        "numbers": [
+          "1",
+          "2-1"
+        ],
+        "context": "прочти пункт # статьи #"
+      },
+      "question": "Прочти пункт один статьи два дефис один",
+      "target": [
+        "law:2-1.1"
+      ],
+      "prior": {
+        "transcript": "",
+        "action": "retry",
+        "source": "",
+        "numbers": [],
+        "confidence": 0.310113,
+        "uncertain": true
+      },
+      "asr": {
+        "native": {
+          "normalized": "проекте пункты 1 статьи 2-среди",
+          "numbers": [
+            "1",
+            "2"
+          ],
+          "context": "проекте пункты # статьи #-среди",
+          "raw": "проекте пункты один статьи два дефис среди",
+          "tokens": [
+            {
+              "token": "проекте",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "пункты",
+              "probability": 0.586393,
+              "numbers": []
+            },
+            {
+              "token": "один",
+              "probability": 1.0,
+              "numbers": [
+                "1"
+              ]
+            },
+            {
+              "token": "статьи",
+              "probability": 0.60906,
+              "numbers": []
+            },
+            {
+              "token": "два",
+              "probability": 0.680576,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "дефис",
+              "probability": 0.302882,
+              "numbers": []
+            },
+            {
+              "token": "среди",
+              "probability": 0.694213,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "",
+            "confidence": 0.302882,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.680576,
+          "speed": 1.0,
+          "pcm_sha256": "14e07791d81687d15cf06b3965716737402eb2ad6ef3730afca593d68830cdf9",
+          "ms": 2700.43
+        }
+      }
+    },
+    "v3/ru/U215-1": {
+      "file": "build/external-v3/ru/U215-1.wav",
+      "sha256": "129c7de136de8127cdd345624dbec8158ab1f5483a50bf707aa8943a5aae522c",
+      "lang": "ru",
+      "speaker": {
+        "id": "ru+m4",
+        "language_file_sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a",
+        "dictionary_sha256": "ad087eb02abe6eb061d74e8cb438aab322443bd6dd3620e76497c5694310fe6c",
+        "variant_sha256": "6bef82cea3538da1246b7a2c203206e90155cbb4af86faa8ef03366c3119ceee",
+        "rate_wpm": 163,
+        "pitch": 53
+      },
+      "reference": {
+        "normalized": "откройте в памятке 1 статью 2 пункт что записано во 2 подпункте",
+        "numbers": [
+          "1",
+          "2",
+          "2"
+        ],
+        "context": "откройте в памятке # статью # пункт что записано во # подпункте"
+      },
+      "question": "Откройте в памятке первую статью, второй пункт. Что записано во втором подпункте?",
+      "target": [
+        "law:1.2.2"
+      ],
+      "prior": {
+        "transcript": "",
+        "action": "retry",
+        "source": "",
+        "numbers": [],
+        "confidence": 0.25866,
+        "uncertain": true
+      },
+      "asr": {
+        "native": {
+          "normalized": "руки памятка теперь будет так и 2 будет чтобы и садам от 2 подпункте",
+          "numbers": [
+            "2",
+            "2"
+          ],
+          "context": "руки памятка теперь будет так и # будет чтобы и садам от # подпункте",
+          "raw": "руки памятка теперь будет так и второй будет чтобы и садам от втором подпункте",
+          "tokens": [
+            {
+              "token": "руки",
+              "probability": 0.718742,
+              "numbers": []
+            },
+            {
+              "token": "памятка",
+              "probability": 0.503344,
+              "numbers": []
+            },
+            {
+              "token": "теперь",
+              "probability": 0.921731,
+              "numbers": []
+            },
+            {
+              "token": "будет",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "так",
+              "probability": 0.747063,
+              "numbers": []
+            },
+            {
+              "token": "и",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "второй",
+              "probability": 0.494652,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "будет",
+              "probability": 0.817809,
+              "numbers": []
+            },
+            {
+              "token": "чтобы",
+              "probability": 0.649518,
+              "numbers": []
+            },
+            {
+              "token": "и",
+              "probability": 0.95125,
+              "numbers": []
+            },
+            {
+              "token": "садам",
+              "probability": 0.256025,
+              "numbers": []
+            },
+            {
+              "token": "от",
+              "probability": 0.968823,
+              "numbers": []
+            },
+            {
+              "token": "втором",
+              "probability": 0.792289,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "подпункте",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "",
+            "confidence": 0.256025,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.494652,
+          "speed": 1.0,
+          "pcm_sha256": "139ba3e1e3cc74e82c2394304e34be3934736dff95a7799c0d9017143399194a",
+          "ms": 10029.27
+        }
+      }
+    },
+    "v2/ru/U116-1": {
+      "file": "build/external-v2/ru/U116-1.wav",
+      "sha256": "86f916c67230bf8266a60a2add80ae7f0e871df252ac070cfb033d8e64339576",
+      "lang": "ru",
+      "speaker": {
+        "id": "ru+f3",
+        "language_file_sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a",
+        "dictionary_sha256": "ad087eb02abe6eb061d74e8cb438aab322443bd6dd3620e76497c5694310fe6c",
+        "variant_sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc",
+        "rate_wpm": 153,
+        "pitch": 47
+      },
+      "reference": {
+        "normalized": "хочу сверить формулировку прочтите 3 подпункт 2 пункта 1 статьи",
+        "numbers": [
+          "3",
+          "2",
+          "1"
+        ],
+        "context": "хочу сверить формулировку прочтите # подпункт # пункта # статьи"
+      },
+      "question": "Хочу сверить формулировку. Прочтите третий подпункт второго пункта первой статьи.",
+      "target": [
+        "law:1.2.3"
+      ],
+      "prior": {
+        "transcript": "",
+        "action": "retry",
+        "source": "",
+        "numbers": [],
+        "confidence": 0.2007,
+        "uncertain": true
+      },
+      "asr": {
+        "native": {
+          "normalized": "отец америки формулировку предотвратить и 3 подпункт 2 этапа и от ей",
+          "numbers": [
+            "3",
+            "2"
+          ],
+          "context": "отец америки формулировку предотвратить и # подпункт # этапа и от ей",
+          "raw": "отец америки формулировку предотвратить и третий подпункт второго этапа и от ей",
+          "tokens": [
+            {
+              "token": "отец",
+              "probability": 1.0,
+              "numbers": []
+            },
+            {
+              "token": "америки",
+              "probability": 0.374789,
+              "numbers": []
+            },
+            {
+              "token": "формулировку",
+              "probability": 0.420283,
+              "numbers": []
+            },
+            {
+              "token": "предотвратить",
+              "probability": 0.349024,
+              "numbers": []
+            },
+            {
+              "token": "и",
+              "probability": 0.465366,
+              "numbers": []
+            },
+            {
+              "token": "третий",
+              "probability": 0.597991,
+              "numbers": [
+                "3"
+              ]
+            },
+            {
+              "token": "подпункт",
+              "probability": 0.703239,
+              "numbers": []
+            },
+            {
+              "token": "второго",
+              "probability": 0.682855,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "этапа",
+              "probability": 0.536766,
+              "numbers": []
+            },
+            {
+              "token": "и",
+              "probability": 0.216822,
+              "numbers": []
+            },
+            {
+              "token": "от",
+              "probability": 0.564656,
+              "numbers": []
+            },
+            {
+              "token": "ей",
+              "probability": 1.0,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "",
+            "confidence": 0.216822,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.597991,
+          "speed": 1.0,
+          "pcm_sha256": "cd2dcee58642e93c72dd7f25d75992a8943773a479ba9b45c087067103d25ffa",
+          "ms": 14663.08
+        }
+      }
+    },
+    "v1/kk/U015-1": {
+      "file": "build/external/kk/U015-1.wav",
+      "sha256": "3dc643c5f611964e078789dd64cefb56e408e3b69248e9350c0ef87a2fa63129",
+      "lang": "kk",
+      "speaker": {
+        "id": "kk",
+        "language_file_sha256": "2219f4d6de0fbb1dc9982157c6f3cc5f4c8abe5fcb605908a9d1054b9880cd51",
+        "dictionary_sha256": "88dc0106629a57d0aca5073afb11db1a044799185355088a7ad4331c836affd3"
+      },
+      "reference": {
+        "normalized": "2-1 деп нөмірленген баптың 2 тармағында не жазылған",
+        "numbers": [
+          "2-1",
+          "2"
+        ],
+        "context": "# деп нөмірленген баптың # тармағында не жазылған"
+      },
+      "question": "Екі сызықша бір деп нөмірленген баптың екінші тармағында не жазылған?",
+      "target": [
+        "law:2-1.2"
+      ],
+      "prior": {
+        "transcript": "",
+        "action": "retry",
+        "source": "",
+        "numbers": [],
+        "confidence": 0.462186,
+        "uncertain": true
+      },
+      "asr": {
+        "native": {
+          "normalized": "2 баптан 2 тармағы дания жазылған",
+          "numbers": [
+            "2",
+            "2"
+          ],
+          "context": "# баптан # тармағы дания жазылған",
+          "raw": "екі баптан екінші тармағы дания жазылған",
+          "tokens": [
+            {
+              "token": "екі",
+              "probability": 0.685533,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "баптан",
+              "probability": 0.335427,
+              "numbers": []
+            },
+            {
+              "token": "екінші",
+              "probability": 1.0,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "тармағы",
+              "probability": 0.895832,
+              "numbers": []
+            },
+            {
+              "token": "дания",
+              "probability": 0.501595,
+              "numbers": []
+            },
+            {
+              "token": "жазылған",
+              "probability": 0.732619,
+              "numbers": []
+            }
+          ],
+          "recognition": {
+            "lang": "kk",
+            "text": "",
+            "confidence": 0.335427,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.685533,
+          "speed": 1.0,
+          "pcm_sha256": "f20032aae59718e2d274996f3695e6a206ed4279c2d13643246e7103ed4227f1",
+          "ms": 13383.01
+        }
+      }
+    },
+    "v1/ru/U015-1": {
+      "file": "build/external/ru/U015-1.wav",
+      "sha256": "1301efa885eda2f64c796875e75661d12cb6177bb6f425f144f899bb68c8d42d",
+      "lang": "ru",
+      "speaker": {
+        "id": "ru",
+        "language_file_sha256": "9f52d00a279aaeaa45a786b4fd3a98b34e95fedbf823f8cdb9fecc1339751d3a",
+        "dictionary_sha256": "ad087eb02abe6eb061d74e8cb438aab322443bd6dd3620e76497c5694310fe6c"
+      },
+      "reference": {
+        "normalized": "что говорится во 2 пункте статьи 2-1",
+        "numbers": [
+          "2",
+          "2-1"
+        ],
+        "context": "что говорится во # пункте статьи #"
+      },
+      "question": "Что говорится во втором пункте статьи два дефис один?",
+      "target": [
+        "law:2-1.2"
+      ],
+      "prior": {
+        "transcript": "",
+        "action": "retry",
+        "source": "",
+        "numbers": [],
+        "confidence": 0.28095,
+        "uncertain": true
+      },
+      "asr": {
+        "native": {
+          "normalized": "что сам от 2 пунктик так едва гед и 1",
+          "numbers": [
+            "2",
+            "1"
+          ],
+          "context": "что сам от # пунктик так едва гед и #",
+          "raw": "что сам от втором пунктик так едва гед и один",
+          "tokens": [
+            {
+              "token": "что",
+              "probability": 0.743643,
+              "numbers": []
+            },
+            {
+              "token": "сам",
+              "probability": 0.285653,
+              "numbers": []
+            },
+            {
+              "token": "от",
+              "probability": 0.642838,
+              "numbers": []
+            },
+            {
+              "token": "втором",
+              "probability": 0.958676,
+              "numbers": [
+                "2"
+              ]
+            },
+            {
+              "token": "пунктик",
+              "probability": 0.631652,
+              "numbers": []
+            },
+            {
+              "token": "так",
+              "probability": 0.435447,
+              "numbers": []
+            },
+            {
+              "token": "едва",
+              "probability": 0.986637,
+              "numbers": []
+            },
+            {
+              "token": "гед",
+              "probability": 0.528232,
+              "numbers": []
+            },
+            {
+              "token": "и",
+              "probability": 0.85829,
+              "numbers": []
+            },
+            {
+              "token": "один",
+              "probability": 0.302329,
+              "numbers": [
+                "1"
+              ]
+            }
+          ],
+          "recognition": {
+            "lang": "ru",
+            "text": "",
+            "confidence": 0.285653,
+            "engine": "vosk",
+            "uncertain_number": true
+          },
+          "number_min": 0.302329,
+          "speed": 1.0,
+          "pcm_sha256": "086edd14b8b80874ac1044e925c598f5353aae3871c88f31cd0eb44b1973d929",
+          "ms": 2905.17
+        }
+      }
+    }
+  }
+}

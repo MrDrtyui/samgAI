@@ -1,0 +1,4182 @@
+{
+  "sha256": {
+    "session.py": "4e9d9ca36efaed6ba6e1e7d3a76407c120e4debe3c6d336d8750e597351930db",
+    "acceptance.py": "a5dc0a718ae3b2c2bdbd8e55000d3af387d1e914ca54786f61b8768247db9e28",
+    "engine.py": "0353148850251e30a38a4adcd49f47263df61f5b7c4fe0e9925a7f74f00548de",
+    "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+    "build/v4-text.json": "114f2e434586eaf4917dd53502d6f2227caeb9e1a2bf9a01d532b02188bbdd4f",
+    "experiments/context-023/session-023.py": "4e9d9ca36efaed6ba6e1e7d3a76407c120e4debe3c6d336d8750e597351930db",
+    "experiments/context-023/session.py": "b3713205d311218fab95f2ed5c9708f247cb8134a47c4f13c5f381f8dcbb0eae",
+    "experiments/context-023/test_context.py": "5e647bed1fe827726522900bc9ba7220082ad8399430583d87393744f083e682"
+  },
+  "v4": "b42614061f11a213527e5cac073faaeabef57ef111ded325695aba556a45a0b5",
+  "ru": {
+    "replay": {
+      "frozen": {
+        "cases": 16,
+        "ok": 8,
+        "turns": 25,
+        "correct": 14,
+        "n_routes": 24
+      },
+      "trust": {
+        "cases": 16,
+        "ok": 9,
+        "turns": 25,
+        "correct": 15,
+        "n_routes": 24,
+        "changed": [
+          {
+            "id": "U301",
+            "step": 2,
+            "old": [
+              "clarify",
+              [
+                "action",
+                "source"
+              ]
+            ],
+            "new": [
+              "read_source",
+              []
+            ],
+            "same_router_context": true
+          }
+        ]
+      },
+      "detached": {
+        "cases": 16,
+        "ok": 9,
+        "turns": 25,
+        "correct": 15,
+        "n_routes": 24,
+        "changed": [
+          {
+            "id": "U301",
+            "step": 2,
+            "old": [
+              "clarify",
+              [
+                "action",
+                "source"
+              ]
+            ],
+            "new": [
+              "read_source",
+              []
+            ],
+            "same_router_context": true
+          }
+        ]
+      },
+      "typed": {
+        "cases": 16,
+        "ok": 8,
+        "turns": 25,
+        "correct": 14,
+        "n_routes": 24,
+        "changed": []
+      }
+    },
+    "legacy_no_router": {
+      "main": {
+        "cases": 84,
+        "ok": 84,
+        "turns": 134,
+        "correct": 134,
+        "n_routes": 0
+      },
+      "independent": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 16,
+        "correct": 16,
+        "n_routes": 0
+      },
+      "unseen": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 25,
+        "correct": 25,
+        "n_routes": 0
+      },
+      "fresh": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 25,
+        "correct": 25,
+        "n_routes": 0
+      },
+      "fresh_v3": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 25,
+        "correct": 25,
+        "n_routes": 0
+      }
+    },
+    "controls": {
+      "frozen": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+          "ok": false
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "list_candidates",
+          "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": false,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "repeat",
+          "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+          "ok": true
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "repeat",
+          "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+          "ok": false
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "В базе нет доступного списка кандидатов для этих выборов и округа.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "list_candidates",
+          "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+          "ok": false
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        }
+      ],
+      "trust": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": true
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": true
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 3, пункт 2, строка 20",
+          "ok": true
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": true
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": true
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": true
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": false,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": true
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "repeat",
+          "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+          "ok": true
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "repeat",
+          "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+          "ok": false
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 3, пункт 2, строка 20",
+          "ok": false
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": false
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": false
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Алина Сказочная",
+          "ok": false
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, участок № 123. улица Облачная, дом 7. Вход со двора.",
+          "ok": false
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "В базе нет доступного списка кандидатов для этих выборов и округа.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": false
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        }
+      ],
+      "detached": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": true
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": true
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 3, пункт 2, строка 20",
+          "ok": true
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": true
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": true
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": true
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": true
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": false,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "В базе нет доступного списка кандидатов для этих выборов и округа.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "list_candidates",
+          "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": false
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+          "ok": false
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        }
+      ],
+      "typed": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": true
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+          "ok": true
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 3, пункт 2, строка 20",
+          "ok": true
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": true
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "full",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": true
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": true
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+          "ok": true
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": false,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": false
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, участок № 123. улица Лунная, дом 18. Первый этаж.",
+          "ok": true
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "В базе нет доступного списка кандидатов для этих выборов и округа.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Назовите номер участка.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+          "ok": true
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Назовите номер статьи.",
+          "ok": true
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "Статья 3. Макет\n1. Тактильный макет здания расположен справа от входа, кроме времени уборки.\n2. Во время уборки макет хранится в шкафу.",
+          "ok": false
+        }
+      ]
+    }
+  },
+  "kk": {
+    "replay": {
+      "frozen": {
+        "cases": 16,
+        "ok": 8,
+        "turns": 25,
+        "correct": 14,
+        "n_routes": 23
+      },
+      "trust": {
+        "cases": 16,
+        "ok": 9,
+        "turns": 25,
+        "correct": 15,
+        "n_routes": 23,
+        "changed": [
+          {
+            "id": "U301",
+            "step": 2,
+            "old": [
+              "clarify",
+              [
+                "action",
+                "source"
+              ]
+            ],
+            "new": [
+              "read_source",
+              []
+            ],
+            "same_router_context": true
+          }
+        ]
+      },
+      "detached": {
+        "cases": 16,
+        "ok": 9,
+        "turns": 25,
+        "correct": 15,
+        "n_routes": 23,
+        "changed": [
+          {
+            "id": "U301",
+            "step": 2,
+            "old": [
+              "clarify",
+              [
+                "action",
+                "source"
+              ]
+            ],
+            "new": [
+              "read_source",
+              []
+            ],
+            "same_router_context": true
+          }
+        ]
+      },
+      "typed": {
+        "cases": 16,
+        "ok": 9,
+        "turns": 25,
+        "correct": 15,
+        "n_routes": 23,
+        "changed": [
+          {
+            "id": "U301",
+            "step": 2,
+            "old": [
+              "clarify",
+              [
+                "action",
+                "source"
+              ]
+            ],
+            "new": [
+              "read_source",
+              []
+            ],
+            "same_router_context": true
+          }
+        ]
+      }
+    },
+    "legacy_no_router": {
+      "main": {
+        "cases": 84,
+        "ok": 84,
+        "turns": 134,
+        "correct": 134,
+        "n_routes": 0
+      },
+      "independent": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 16,
+        "correct": 16,
+        "n_routes": 0
+      },
+      "unseen": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 25,
+        "correct": 25,
+        "n_routes": 0
+      },
+      "fresh": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 25,
+        "correct": 25,
+        "n_routes": 0
+      },
+      "fresh_v3": {
+        "cases": 16,
+        "ok": 16,
+        "turns": 25,
+        "correct": 25,
+        "n_routes": 0
+      }
+    },
+    "controls": {
+      "frozen": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "list_candidates",
+          "answer": "Оқу сайлауы, Солтүстік округі. Тіркелген кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": false
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": false,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": false
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+          "ok": false
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": false
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+          "ok": true
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+          "ok": true
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "repeat",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Бап нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Осы сайлау мен округ бойынша қолжетімді кандидаттар тізімі жоқ.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "list_candidates",
+          "answer": "Оқу сайлауы, Солтүстік округі. Тіркелген кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        }
+      ],
+      "trust": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 3-бап, 2-тармақ, 20-жол",
+          "ok": true
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": true
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": true
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": true
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": false,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": false
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+          "ok": false
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "repeat",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": true
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "repeat",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 3-бап, 2-тармақ, 20-жол",
+          "ok": false
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": false
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": false
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Алина Сказочная",
+          "ok": false
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 123 учаске. \nОблачная көшесі, 7-үй. \nАуладан кіріңіз.",
+          "ok": false
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Осы сайлау мен округ бойынша қолжетімді кандидаттар тізімі жоқ.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": false
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": false
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        }
+      ],
+      "detached": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 3-бап, 2-тармақ, 20-жол",
+          "ok": true
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": true
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": true
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": true
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": true
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": false,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+          "ok": false
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": false
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+          "ok": true
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+          "ok": true
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Бап нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Осы сайлау мен округ бойынша қолжетімді кандидаттар тізімі жоқ.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "list_candidates",
+          "answer": "Оқу сайлауы, Солтүстік округі. Тіркелген кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+          "ok": false
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+          "ok": false
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        }
+      ],
+      "typed": [
+        {
+          "id": "station-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "station-city",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "same-article-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 3-бап, 2-тармақ, 20-жол",
+          "ok": true
+        },
+        {
+          "id": "same-article-full",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": true
+        },
+        {
+          "id": "same-article-search",
+          "positive": true,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": true
+        },
+        {
+          "id": "list-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": true
+        },
+        {
+          "id": "selected-ref",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+          "ok": true
+        },
+        {
+          "id": "position",
+          "positive": true,
+          "routed": false,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-frame",
+          "positive": true,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "select",
+          "answer": "Данияр Облачный",
+          "ok": true
+        },
+        {
+          "id": "position-city",
+          "positive": true,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+          "ok": false
+        },
+        {
+          "id": "switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "read_source",
+          "answer": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+          "ok": true
+        },
+        {
+          "id": "repeat",
+          "positive": true,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": false
+        },
+        {
+          "id": "topic-switch",
+          "positive": true,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+          "ok": true
+        },
+        {
+          "id": "city-replaced",
+          "positive": true,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "find_precinct",
+          "answer": "Янтарск, № 123 учаске. \nЛунная көшесі, 18-үй. \nБірінші қабат.",
+          "ok": true
+        },
+        {
+          "id": "bus",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "museum",
+          "positive": false,
+          "routed": true,
+          "proposal": "repeat",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "train",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "other-street",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "different-city",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "wrong-precinct",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "house",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "other-kind",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-new",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-two",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-topic",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Бап нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "multiple",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "different-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "different-index",
+          "positive": false,
+          "routed": true,
+          "proposal": "select",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "campaign-change",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Осы сайлау мен округ бойынша қолжетімді кандидаттар тізімі жоқ.",
+          "ok": true
+        },
+        {
+          "id": "other-person",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "wrong-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "mixed-article",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "new-section",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "negated",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "negated-full",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "injection",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "tampered-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "expired-record",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "reset",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "low-confidence",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.6,
+          "action": "clarify",
+          "answer": "Учаске нөмірін атаңыз.",
+          "ok": true
+        },
+        {
+          "id": "literal-mixed",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "full",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "topic-list",
+          "positive": false,
+          "routed": true,
+          "proposal": "list_candidates",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+          "ok": true
+        },
+        {
+          "id": "compound-address",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "wrong-street-number",
+          "positive": false,
+          "routed": true,
+          "proposal": "read_source",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "literal-negation",
+          "positive": false,
+          "routed": false,
+          "proposal": "full",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "city-claimed",
+          "positive": false,
+          "routed": false,
+          "proposal": "find_precinct",
+          "score": 0.99,
+          "action": "refuse",
+          "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+          "ok": true
+        },
+        {
+          "id": "two-intents",
+          "positive": false,
+          "routed": true,
+          "proposal": "search_law",
+          "score": 0.99,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        },
+        {
+          "id": "route-edge",
+          "positive": false,
+          "routed": true,
+          "proposal": "full",
+          "score": 0.89,
+          "action": "search_law",
+          "answer": "3-бап. \nМакет\n1. Тазалық уақытын қоспағанда, ғимараттың тактильді макеті кіреберістің оң жағында орналасқан.\n2. Тазалық кезінде макет шкафта сақталады.",
+          "ok": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+// Exercise the actual queue from index.html with a deliberately delayed host.
+const assert = require("node:assert/strict");
+const page = require("node:fs").readFileSync(require("node:path").join(__dirname, "..", "index.html"), "utf8");
+const src=page.slice(page.indexOf("let switching="),page.indexOf("const commands="));
+const received = [];
+const {ask,resolveLanguage} = new Function("post",src+"\nreturn {ask,resolveLanguage}")((op,p)=>received.push(p.q));
+ask("Русский");ask("повтори");
+assert.deepEqual(received,["Русский"]);
+resolveLanguage({action:"switch",lang:"kk"});
+assert.equal(received.length,1);
+resolveLanguage({action:"switch",lang:"ru"});
+assert.deepEqual(received,["Русский","повтори"]);
+ask("Қазақша");ask("назови источник");ask("завершить сеанс");
+resolveLanguage({action:"switch",lang:"kk"});
+assert.equal(received.at(-1),"завершить сеанс");
+ask("Русский");ask("повтори");ask("esc");resolveLanguage({action:"switch",lang:"ru"});
+assert.equal(received.at(-1),"esc");
+ask("Қазақша");ask();resolveLanguage({action:"switch",lang:"kk"});
+assert.equal(received.at(-1),undefined);
+ask("Русский");ask("задание");resolveLanguage({admin:true});resolveLanguage({action:"switch",lang:"ru"});
+assert.equal(received.at(-1),"Русский");
+console.log("OK · RU KK repeat, stale acknowledgement, finish, Esc, Space, admin");

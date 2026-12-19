@@ -1,0 +1,279 @@
+{
+  "graph": "5f584553e20db1af7e0fff98728b6904b670eb6488b88da8e87cda7870a6235f",
+  "tokens": "9b5df7987cb4ca52c1a468649ce897fab1cd182067416e29fef49dfaa7a856c2",
+  "decoder": "d25fb418d8fdb791d975eaa537f140e766862b8ee8114cdcfbd5da1e5418a517",
+  "python": "3.12.16",
+  "cpu": "arm64",
+  "numpy": "2.5.4",
+  "onnxruntime": "1.31.1",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "threads": 2,
+  "inputs": [
+    [
+      "features",
+      "tensor(float)",
+      [
+        "batch_size",
+        64,
+        "seq_len"
+      ]
+    ],
+    [
+      "feature_lengths",
+      "tensor(int64)",
+      [
+        "batch_size"
+      ]
+    ]
+  ],
+  "outputs": [
+    [
+      "log_probs",
+      "tensor(float)",
+      [
+        "batch_size",
+        "seq_len",
+        71
+      ]
+    ],
+    [
+      "encoded_lengths",
+      "tensor(int32)",
+      [
+        "batch_size"
+      ]
+    ]
+  ],
+  "metadata": {
+    "onnx.infer": "onnxruntime.quant",
+    "vocab_size": "71",
+    "model_author": "https://github.com/salute-developers/GigaAM",
+    "subsampling_factor": "4",
+    "is_giga_am": "1",
+    "normalize_type": "",
+    "model_type": "EncDecCTCModel",
+    "version": "1",
+    "license": "https://github.com/salute-developers/GigaAM/blob/main/LICENSE",
+    "language": "Russian,English,Kazakh,Kyrgyz,Uzbek"
+  },
+  "load_including_hash_s": 4.211,
+  "feature_dft": {
+    "mse": 1.6640715964832886e-14,
+    "max_error": 7.784398867727305e-07,
+    "elements": 1536
+  },
+  "examples": [
+    {
+      "path": "demo/audio/kk/input-05.wav",
+      "voice": "kk_KZ-issai-high",
+      "sha256": "739d0b0ba1c8aa7d5f623e1033ce8924325ad3c155add7ca1ee9999ac5031c51",
+      "expected": "Құлаққапты кім береді?",
+      "samples": 24892,
+      "feature_frames": 154,
+      "output_frames": 39,
+      "text": "құлақ қатты кім береді",
+      "normalized_match": false,
+      "words": [
+        [
+          "құлақ",
+          0.7955062813577728
+        ],
+        [
+          "қатты",
+          0.8691907047609079
+        ],
+        [
+          "кім",
+          0.9841264738636748
+        ],
+        [
+          "береді",
+          0.9042899855388268
+        ]
+      ],
+      "ms": 307.688
+    },
+    {
+      "path": "demo/audio/kk/input-06.wav",
+      "voice": "kk_KZ-issai-high",
+      "sha256": "ea6742d4e058729ef4f5d0876db3162c499092e4151532aceb7081cbf0ad99c0",
+      "expected": "Дереккөзді атаңыз.",
+      "samples": 21548,
+      "feature_frames": 133,
+      "output_frames": 34,
+      "text": "дереккөзді атаңыз",
+      "normalized_match": true,
+      "words": [
+        [
+          "дереккөзді",
+          0.8515586284101031
+        ],
+        [
+          "атаңыз",
+          0.7960566132775285
+        ]
+      ],
+      "ms": 380.908
+    },
+    {
+      "path": "demo/audio/kk/input-07.wav",
+      "voice": "kk_KZ-issai-high",
+      "sha256": "dc01e462a7f69dad1ba1205f0b9081567bbd07044381ea5f47e02a2ffc5cc5d5",
+      "expected": "Қайдан су ішуге болады?",
+      "samples": 22477,
+      "feature_frames": 139,
+      "output_frames": 35,
+      "text": "қайдан су ішуге болады",
+      "normalized_match": true,
+      "words": [
+        [
+          "қайдан",
+          0.9736867888233948
+        ],
+        [
+          "су",
+          0.6185777843835126
+        ],
+        [
+          "ішуге",
+          0.6661267564491047
+        ],
+        [
+          "болады",
+          0.748647977489116
+        ]
+      ],
+      "ms": 446.167
+    },
+    {
+      "path": "demo/audio/ru/input-05.wav",
+      "voice": "ru_RU-denis-medium",
+      "sha256": "fd68a699a4b274aace93a7b7f276900f56378b6219d9a78d06e30bad75bcfa6a",
+      "expected": "Кто выдаёт наушники?",
+      "samples": 31022,
+      "feature_frames": 192,
+      "output_frames": 48,
+      "text": "кто выдает наушники",
+      "normalized_match": true,
+      "words": [
+        [
+          "кто",
+          0.9996525360262136
+        ],
+        [
+          "выдает",
+          0.9685120092503803
+        ],
+        [
+          "наушники",
+          0.8664980983662701
+        ]
+      ],
+      "ms": 571.724
+    },
+    {
+      "path": "demo/audio/ru/input-06.wav",
+      "voice": "ru_RU-denis-medium",
+      "sha256": "14c0a9516be65cdc91f6a3f31823c3289ca99a60162ef8ae41a7a522004cb722",
+      "expected": "Назови источник.",
+      "samples": 25263,
+      "feature_frames": 156,
+      "output_frames": 39,
+      "text": "назови источник",
+      "normalized_match": true,
+      "words": [
+        [
+          "назови",
+          0.9969219540919206
+        ],
+        [
+          "источник",
+          0.7303275205259376
+        ]
+      ],
+      "ms": 344.575
+    },
+    {
+      "path": "demo/audio/ru/input-07.wav",
+      "voice": "ru_RU-denis-medium",
+      "sha256": "b92900c391af5082680cdad1d72731b6a04cc9f852d338054c3a50689da34715",
+      "expected": "Где можно попить воды?",
+      "samples": 29722,
+      "feature_frames": 184,
+      "output_frames": 46,
+      "text": "где можно попить воды",
+      "normalized_match": true,
+      "words": [
+        [
+          "где",
+          0.896022925939173
+        ],
+        [
+          "можно",
+          0.9447739333941209
+        ],
+        [
+          "попить",
+          0.9938373009275081
+        ],
+        [
+          "воды",
+          0.992581449803638
+        ]
+      ],
+      "ms": 279.052
+    }
+  ],
+  "lengths": [
+    [
+      319,
+      0,
+      0
+    ],
+    [
+      320,
+      1,
+      1
+    ],
+    [
+      479,
+      1,
+      1
+    ],
+    [
+      480,
+      2,
+      1
+    ],
+    [
+      640,
+      3,
+      1
+    ],
+    [
+      800,
+      4,
+      1
+    ],
+    [
+      960,
+      5,
+      2
+    ],
+    [
+      16000,
+      99,
+      25
+    ],
+    [
+      16001,
+      99,
+      25
+    ]
+  ],
+  "max_error_exp_sum": 4.26681564302811e-07,
+  "repeat_exact": 6,
+  "normalized_matches": 5
+}

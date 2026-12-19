@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "scope": "Mac GUI launch and keyboard only",
+  "version": "0.2.2",
+  "archive_sha256": "ff2713caec908c496dc0adf09861663367ec33772731b3e91f2efc1a4255848b",
+  "path": "dist/Самғай macOS/Samgai.app",
+  "method": "Finder Open Finder item / Cmd+O, WebKit AX, keyboard, visual focus ring",
+  "os": "macOS 27.0.1 arm64",
+  "date": "2026-12-16",
+  "start_ready_bracket_s": [
+    9.005,
+    14.044
+  ],
+  "reopen_observed_ready_by_s": 13.779,
+  "start_notes": "Two observations, existing macOS account, concurrent package self-check. Not mic-to-playback latency.",
+  "tests": [
+    {
+      "keys": "2, F10, Return",
+      "query": "Что говорится во втором пункте статьи два дефис один?",
+      "ru": "2. После занятия верните наушники сотруднику.",
+      "ru_source": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 2-1, пункт 2, строка 17"
+    },
+    {
+      "keys": "F6, 1+F2, F6, 2+F2",
+      "kk": "2. Сабақтан кейін құлаққапты қызметкерге қайтарыңыз.",
+      "kk_source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 2-тармақ, 17-жол",
+      "ru_repeat": true
+    },
+    {
+      "keys": "F8+F2, 1+F6",
+      "ru": "Сначала задайте вопрос.",
+      "kk": "Алдымен сұрақ қойыңыз."
+    },
+    {
+      "keys": "F10, draft, F8+F2+F10",
+      "text_field_empty": true,
+      "old_answer_absent": true
+    },
+    {
+      "keys": "reopen, 2+F1, Esc, 1+F1, Esc",
+      "ru_help": true,
+      "kk_help": true,
+      "ru_cancel": "Отменено. Для нового вопроса нажмите пробел.",
+      "kk_cancel": "Тоқтатылды. Сұрақ қою үшін бос орын пернесін басыңыз."
+    },
+    {
+      "keys": "Option+Tab × 7, Enter, Option+Tab, Enter, 6",
+      "wizard": "Қолжетімділікті тексеру",
+      "first_task": "123-учаске",
+      "exit": "Сақталмады.",
+      "human_evaluation": false
+    },
+    {
+      "keys": "F10, Return, F6",
+      "test": "U113",
+      "query": "Сайлау қорытындысы бойынша Ирина Морская қанша дауыс алды?",
+      "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+      "source_response": "Алдымен сұрақ қойыңыз."
+    },
+    {
+      "keys": "F10, Return, F6, 2+F2, F8+F2",
+      "query": "Құлаққапты кім береді?",
+      "answer": "Құлаққапты оқу залының қызметкері береді.",
+      "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+      "ru": "Наушники выдаёт сотрудник учебного зала.",
+      "reset": "Сначала задайте вопрос."
+    }
+  ],
+  "terminations_observed": 2,
+  "physical_audio": "NOT_RUN",
+  "microphone_permission": "NOT_RUN",
+  "nvda": "NOT_RUN",
+  "blind_users": "NOT_RUN"
+}

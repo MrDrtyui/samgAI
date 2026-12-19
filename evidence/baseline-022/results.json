@@ -1,0 +1,4428 @@
+{
+  "version": "0.2.2",
+  "date": "2026-12-16",
+  "eligible": false,
+  "archives": {
+    "Samgai-Windows-x64.zip": {
+      "bytes": 3850282327,
+      "sha256": "7aee1252dd1c2d6fe4403dbb48fc07d0249faa256edf78b24d8d17249a040f1d",
+      "files": 3089,
+      "inventory_sha256": "39a60a3436f7401c770555f0cdba1c8471a766c01f4dfa007a7fb26de2e04c86",
+      "static": {
+        "static": "pass",
+        "architecture": "amd64",
+        "native": "NOT_RUN",
+        "checked_pe": 171,
+        "missing": []
+      },
+      "native": "BLOCKED",
+      "demo_sha256": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+      "manifest_sha256": "07f6350bbbc1936dae3eaab3be103845659f10074c7611d32028f6e87d5ca0b2",
+      "shared_files": 50
+    },
+    "Samgai-macOS-arm64.zip": {
+      "bytes": 3719676687,
+      "sha256": "ff2713caec908c496dc0adf09861663367ec33772731b3e91f2efc1a4255848b",
+      "files": 922,
+      "inventory_sha256": "1aa6ddead7a9a6b00925778a47fc30f5182fd4c41dc49089f8dbaf4516179822",
+      "signature": "ad hoc",
+      "runtime_sha256": "3cbc01e6488602995229767992c9a246a6d9a0c291699e966ef3883a3c9bd6c3",
+      "demo_sha256": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+      "manifest_sha256": "29690816ac8deef43f54525aa9ac8127be580d3f9a41bdb538a15e8f8d187027",
+      "shared_files": 50
+    }
+  },
+  "suite_sha256": "b70878084e3ef2340106541080dbb876bebf63acbb971b9a2fb31996c4f4a825",
+  "unseen_sha256": "fea4a2a7d976d6d889ded2d94f6539ba6b9e369960f0295a27bc2650388ff21a",
+  "requirements": {
+    "physical_audio": "BLOCKED",
+    "native_windows": "BLOCKED",
+    "network_isolation": "BLOCKED",
+    "nvda": "BLOCKED",
+    "native_speakers": "BLOCKED",
+    "blind_users": "BLOCKED",
+    "approved_data": "BLOCKED",
+    "distribution_rights": "BLOCKED",
+    "mac_gui": "PASS",
+    "local_checks": "PASS",
+    "installed_mac": "PASS",
+    "fresh_phrases": "FAIL"
+  },
+  "sections": [
+    [
+      "1",
+      "План, контрольные точки и повторные прогоны",
+      "PASS",
+      "PLAN.md, STATUS.md, evidence"
+    ],
+    [
+      "2",
+      "Два языка во всех испытаниях",
+      "FAIL",
+      "Ошибки речи и переключения, см. протоколы RU и KK"
+    ],
+    [
+      "3",
+      "Архитектура в приложении",
+      "PARTIAL",
+      "Локальные процессы и типизированный выбор действия, ограничения голоса"
+    ],
+    [
+      "4",
+      "Веса и лицензии",
+      "PARTIAL",
+      "Веса сверены, права на внешнюю передачу всего комплекта не подтверждены"
+    ],
+    [
+      "5",
+      "Локальная модель и эксперимент",
+      "PASS",
+      "Исходный Qwen3, опыт с rank 4 отклонён, experiments/results.json"
+    ],
+    [
+      "6",
+      "Реальные данные",
+      "PARTIAL",
+      "Подлинники проверены по SHA, редакции и кампания требуют утверждения"
+    ],
+    [
+      "7",
+      "Доступность без экрана",
+      "BLOCKED",
+      "Часть контроллера проверена на виртуальном PCM, нужны реальные устройства и участники"
+    ],
+    [
+      "8",
+      "100/100 для каждого языка",
+      "FAIL",
+      "Нет подтверждения по каждому сценарию"
+    ],
+    [
+      "9",
+      "Поставка",
+      "PARTIAL",
+      "Два архива распакованы, нативная проверка Windows заблокирована"
+    ],
+    [
+      "10",
+      "Эксплуатация",
+      "BLOCKED",
+      "Открыты внутренние дефекты и внешние подтверждения"
+    ]
+  ],
+  "acceptance": {
+    "Samgai-macOS-arm64.zip": {
+      "ru": {
+        "PASS": 16,
+        "FAIL": 23,
+        "BLOCKED": 61,
+        "NOT_RUN": 0
+      },
+      "kk": {
+        "PASS": 15,
+        "FAIL": 14,
+        "BLOCKED": 71,
+        "NOT_RUN": 0
+      }
+    },
+    "Samgai-Windows-x64.zip": {
+      "ru": {
+        "PASS": 0,
+        "FAIL": 0,
+        "BLOCKED": 100,
+        "NOT_RUN": 0
+      },
+      "kk": {
+        "PASS": 0,
+        "FAIL": 0,
+        "BLOCKED": 100,
+        "NOT_RUN": 0
+      }
+    }
+  },
+  "mac_cases": {
+    "ru": [
+      {
+        "id": "S001",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:наушник"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S002",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S003",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S004",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S005",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S006",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "PASS"
+        ],
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S007",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S008",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "asr_entity",
+          "action",
+          "source",
+          "missing:карт",
+          "missing:стекл",
+          "missing:буклет"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S009",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S010",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "asr_uncertain"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S011",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S012",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "asr_entity",
+          "action",
+          "source",
+          "missing:наушник"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S013",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S014",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S015",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S016",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S017",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S018",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "PASS"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:наушник",
+          "source",
+          "spoken_source"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S019",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "PASS"
+        ],
+        "errors": [
+          "asr_uncertain",
+          "source",
+          "spoken_source"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S020",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S021",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S022",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S023",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S024",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S025",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "asr_uncertain"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S026",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Кораблей",
+          "missing:5"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S027",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [
+          "asr_entity",
+          "action",
+          "source",
+          "missing:Кораблей",
+          "missing:5"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S028",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S029",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S030",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S031",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S032",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S033",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S034",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL",
+          "PASS"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18",
+          "source",
+          "spoken_source"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S035",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL",
+          "PASS"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7",
+          "source",
+          "spoken_source"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S036",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S037",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S038",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Алина",
+          "missing:Сказочная",
+          "missing:Данияр",
+          "missing:Облачный"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S039",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S040",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S041",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S042",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S043",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S044",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S045",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S046",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S047",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S048",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S049",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S050",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S051",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S052",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "asr_uncertain"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S053",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "PASS",
+          "FAIL"
+        ],
+        "errors": [
+          "asr_uncertain"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S054",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S055",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S056",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S057",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [
+          "asr_entity",
+          "action",
+          "source",
+          "missing:Данияр",
+          "missing:Облачный"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S058",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S059",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S060",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S061",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7",
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S062",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S063",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S064",
+        "group": "dialogue",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S065",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S066",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S067",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S068",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S069",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S070",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S071",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S072",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S073",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S074",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "PASS",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S075",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "PASS"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S076",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [
+          "step 1 action",
+          "step 1 source",
+          "step 1 missing:син",
+          "step 1 missing:карт",
+          "step 1 missing:стекл",
+          "step 1 missing:буклет",
+          "emit 1 finish"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S077",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S078",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S079",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S080",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S081",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S082",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S083",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S084",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S085",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S086",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S087",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S088",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S089",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S090",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S091",
+        "group": "failures",
+        "layer": "system",
+        "content": true,
+        "reason": "Внешний контроль всех попыток подключения не подтверждён",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S092",
+        "group": "failures",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "PASS"
+        ],
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S093",
+        "group": "failures",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S094",
+        "group": "failures",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S095",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S096",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S097",
+        "group": "failures",
+        "layer": "system",
+        "evidence": "installed-mac.json",
+        "status": "PASS"
+      },
+      {
+        "id": "S098",
+        "group": "failures",
+        "layer": "system",
+        "evidence": "installed-mac.json",
+        "shared_bilingual_index": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S099",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S100",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      }
+    ],
+    "kk": [
+      {
+        "id": "S001",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S002",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S003",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S004",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S005",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S006",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S007",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S008",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S009",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S010",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S011",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S012",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S013",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S014",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S015",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S016",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S017",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S018",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S019",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S020",
+        "group": "law",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S021",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S022",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S023",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S024",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S025",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S026",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Кораблей",
+          "missing:5"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S027",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S028",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S029",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S030",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S031",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S032",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S033",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S034",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "BLOCKED"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18",
+          "source",
+          "spoken_source"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S035",
+        "group": "stations",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "BLOCKED"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7",
+          "source",
+          "spoken_source"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S036",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S037",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S038",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S039",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S040",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S041",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S042",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S043",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S044",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S045",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S046",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S047",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S048",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S049",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S050",
+        "group": "candidates",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S051",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S052",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S053",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S054",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S055",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S056",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S057",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S058",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S059",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S060",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "BLOCKED",
+          "PASS"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:оң",
+          "missing:кіреберіс",
+          "missing:тазалық",
+          "missing:шкаф",
+          "source",
+          "spoken_source"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S061",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7",
+          "action",
+          "source",
+          "missing:Лунная",
+          "missing:18"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S062",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Облачная",
+          "missing:7"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S063",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S064",
+        "group": "dialogue",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S065",
+        "group": "dialogue",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [
+          "action",
+          "source",
+          "missing:Кораблей",
+          "missing:5"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S066",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S067",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S068",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S069",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S070",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S071",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S072",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S073",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S074",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S075",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S076",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S077",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S078",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S079",
+        "group": "access",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S080",
+        "group": "access",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "FAIL",
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S081",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S082",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S083",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S084",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S085",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S086",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S087",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S088",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S089",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S090",
+        "group": "reliability",
+        "layer": "speech",
+        "pipeline": "FAIL",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [
+          "asr_entity"
+        ],
+        "status": "FAIL"
+      },
+      {
+        "id": "S091",
+        "group": "failures",
+        "layer": "system",
+        "content": true,
+        "reason": "Внешний контроль всех попыток подключения не подтверждён",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S092",
+        "group": "failures",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S093",
+        "group": "failures",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S094",
+        "group": "failures",
+        "layer": "speech",
+        "pipeline": "PASS",
+        "reverse": [
+          "FAIL",
+          "BLOCKED"
+        ],
+        "errors": [],
+        "reason": "Требуется контрольное прослушивание, независимая транскрипция не подтвердила все фрагменты",
+        "status": "BLOCKED"
+      },
+      {
+        "id": "S095",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S096",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S097",
+        "group": "failures",
+        "layer": "system",
+        "evidence": "installed-mac.json",
+        "status": "PASS"
+      },
+      {
+        "id": "S098",
+        "group": "failures",
+        "layer": "system",
+        "evidence": "installed-mac.json",
+        "shared_bilingual_index": true,
+        "status": "PASS"
+      },
+      {
+        "id": "S099",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "id": "S100",
+        "group": "failures",
+        "layer": "interactive",
+        "virtual_device": true,
+        "errors": [],
+        "status": "PASS"
+      }
+    ]
+  },
+  "windows_cases": "All 100 IDs blocked for both languages. No Windows session.",
+  "physical_tests": "BLOCKED",
+  "text": {
+    "ru": {
+      "PASS": 84,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 16,
+      "understood": 134,
+      "attempts": 134,
+      "source_correct": 87,
+      "source_required": 87,
+      "confident_wrong": 0,
+      "sourced_responses": 93,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 108,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 34804.685,
+          "warm_n": 107,
+          "p50": 3263.625,
+          "p95": 4627.525
+        },
+        "search_ms": {
+          "first": 118.342,
+          "warm_n": 103,
+          "p50": 0.267,
+          "p95": 48.757
+        },
+        "dialogue_ms": {
+          "first": 34930.418,
+          "warm_n": 133,
+          "p50": 3010.439,
+          "p95": 4453.556
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    },
+    "kk": {
+      "PASS": 84,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 16,
+      "understood": 134,
+      "attempts": 134,
+      "source_correct": 87,
+      "source_required": 87,
+      "confident_wrong": 0,
+      "sourced_responses": 93,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 108,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 3139.538,
+          "warm_n": 107,
+          "p50": 3329.507,
+          "p95": 4882.153
+        },
+        "search_ms": {
+          "first": 39.364,
+          "warm_n": 103,
+          "p50": 0.18,
+          "p95": 20.092
+        },
+        "dialogue_ms": {
+          "first": 3179.13,
+          "warm_n": 133,
+          "p50": 2831.085,
+          "p95": 4748.961
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    }
+  },
+  "wav": {
+    "ru": {
+      "PASS": 62,
+      "FAIL": 22,
+      "BLOCKED": 0,
+      "NOT_RUN": 16,
+      "understood": 111,
+      "attempts": 134,
+      "source_correct": 60,
+      "source_required": 87,
+      "confident_wrong": 0,
+      "sourced_responses": 66,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 17,
+      "llm_calls": 104,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 1946.633,
+          "warm_n": 133,
+          "p50": 1642.638,
+          "p95": 2709.011
+        },
+        "llm_ms": {
+          "first": 19335.33,
+          "warm_n": 103,
+          "p50": 3434.025,
+          "p95": 5437.173
+        },
+        "search_ms": {
+          "first": 89.137,
+          "warm_n": 102,
+          "p50": 0.3305,
+          "p95": 70.375
+        },
+        "dialogue_ms": {
+          "first": 19427.774,
+          "warm_n": 128,
+          "p50": 3235.7945,
+          "p95": 5435.52
+        },
+        "tts_file_ms": {
+          "first": 2546.19,
+          "warm_n": 133,
+          "p50": 491.9,
+          "p95": 2706.887
+        }
+      },
+      "asr_number": {
+        "n": 47,
+        "errors": 9
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      },
+      "independent_asr": 0
+    },
+    "kk": {
+      "PASS": 70,
+      "FAIL": 14,
+      "BLOCKED": 0,
+      "NOT_RUN": 16,
+      "understood": 120,
+      "attempts": 134,
+      "source_correct": 70,
+      "source_required": 87,
+      "confident_wrong": 0,
+      "sourced_responses": 75,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 13,
+      "llm_calls": 108,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 1277.492,
+          "warm_n": 133,
+          "p50": 1932.322,
+          "p95": 3776.877
+        },
+        "llm_ms": {
+          "first": 5304.679,
+          "warm_n": 107,
+          "p50": 5942.518,
+          "p95": 10178.864
+        },
+        "search_ms": {
+          "first": 35.214,
+          "warm_n": 102,
+          "p50": 0.706,
+          "p95": 136.822
+        },
+        "dialogue_ms": {
+          "first": 5340.086,
+          "warm_n": 133,
+          "p50": 5411.59,
+          "p95": 10142.037
+        },
+        "tts_file_ms": {
+          "first": 2027.438,
+          "warm_n": 133,
+          "p50": 2659.484,
+          "p95": 8145.09
+        }
+      },
+      "asr_number": {
+        "n": 47,
+        "errors": 1
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      },
+      "independent_asr": 0
+    }
+  },
+  "interactive": {
+    "ru": {
+      "PASS": 12,
+      "FAIL": 1,
+      "BLOCKED": 0,
+      "NOT_RUN": 0
+    },
+    "kk": {
+      "PASS": 13,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0
+    }
+  },
+  "previous_holdout_text": {
+    "ru": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 25,
+      "attempts": 25,
+      "source_correct": 19,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 19,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 23,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 31358.021,
+          "warm_n": 22,
+          "p50": 5033.108,
+          "p95": 9553.646
+        },
+        "search_ms": {
+          "first": 6.266,
+          "warm_n": 18,
+          "p50": 0.5985,
+          "p95": 297.932
+        },
+        "dialogue_ms": {
+          "first": 31372.914,
+          "warm_n": 24,
+          "p50": 4947.3369999999995,
+          "p95": 9555.429
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    },
+    "kk": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 25,
+      "attempts": 25,
+      "source_correct": 19,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 19,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 23,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 13631.423,
+          "warm_n": 22,
+          "p50": 5614.6815,
+          "p95": 10408.561
+        },
+        "search_ms": {
+          "first": 0.587,
+          "warm_n": 18,
+          "p50": 0.22949999999999998,
+          "p95": 40.403
+        },
+        "dialogue_ms": {
+          "first": 13632.468,
+          "warm_n": 24,
+          "p50": 5189.1005000000005,
+          "p95": 10408.877
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    }
+  },
+  "previous_holdout_wav": {
+    "ru": {
+      "PASS": 2,
+      "FAIL": 14,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 5,
+      "attempts": 25,
+      "source_correct": 2,
+      "source_required": 19,
+      "confident_wrong": 1,
+      "sourced_responses": 2,
+      "confident_text_wrong": 1,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 18,
+      "llm_calls": 23,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 7831.545,
+          "warm_n": 24,
+          "p50": 3424.6425,
+          "p95": 6880.479
+        },
+        "llm_ms": {
+          "first": 42676.28,
+          "warm_n": 22,
+          "p50": 4430.473,
+          "p95": 10667.651
+        },
+        "search_ms": {
+          "first": 35.225,
+          "warm_n": 22,
+          "p50": 6.4544999999999995,
+          "p95": 42.763
+        },
+        "dialogue_ms": {
+          "first": 42717.026,
+          "warm_n": 22,
+          "p50": 4472.2375,
+          "p95": 10694.818
+        },
+        "tts_file_ms": {
+          "first": 3916.908,
+          "warm_n": 24,
+          "p50": 682.4425,
+          "p95": 993.472
+        }
+      },
+      "asr_number": {
+        "n": 12,
+        "errors": 10
+      },
+      "asr_surname": {
+        "n": 4,
+        "errors": 3
+      },
+      "independent_asr": 0
+    },
+    "kk": {
+      "PASS": 0,
+      "FAIL": 16,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 6,
+      "attempts": 25,
+      "source_correct": 1,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 1,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 15,
+      "llm_calls": 21,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 5077.185,
+          "warm_n": 24,
+          "p50": 4047.316,
+          "p95": 6809.209
+        },
+        "llm_ms": {
+          "first": 5680.495,
+          "warm_n": 20,
+          "p50": 5183.9265,
+          "p95": 8081.558
+        },
+        "search_ms": {
+          "first": 13.745,
+          "warm_n": 20,
+          "p50": 58.501000000000005,
+          "p95": 142.938
+        },
+        "dialogue_ms": {
+          "first": 5694.542,
+          "warm_n": 20,
+          "p50": 5203.174000000001,
+          "p95": 8216.423
+        },
+        "tts_file_ms": {
+          "first": 4767.976,
+          "warm_n": 24,
+          "p50": 2318.2574999999997,
+          "p95": 4616.376
+        }
+      },
+      "asr_number": {
+        "n": 12,
+        "errors": 8
+      },
+      "asr_surname": {
+        "n": 4,
+        "errors": 4
+      },
+      "independent_asr": 0
+    }
+  },
+  "v2_text": {
+    "ru": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 25,
+      "attempts": 25,
+      "source_correct": 19,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 19,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 23,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 32530.088,
+          "warm_n": 22,
+          "p50": 8086.434,
+          "p95": 14113.491
+        },
+        "search_ms": {
+          "first": 6.801,
+          "warm_n": 17,
+          "p50": 0.742,
+          "p95": 504.972
+        },
+        "dialogue_ms": {
+          "first": 32546.475,
+          "warm_n": 24,
+          "p50": 7494.4455,
+          "p95": 14117.042
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    },
+    "kk": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 25,
+      "attempts": 25,
+      "source_correct": 19,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 19,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 21,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 13170.052,
+          "warm_n": 20,
+          "p50": 8577.8335,
+          "p95": 11993.311
+        },
+        "search_ms": {
+          "first": 0.306,
+          "warm_n": 17,
+          "p50": 0.601,
+          "p95": 264.29
+        },
+        "dialogue_ms": {
+          "first": 13170.623,
+          "warm_n": 24,
+          "p50": 7735.021500000001,
+          "p95": 11994.01
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    }
+  },
+  "v2_wav": {
+    "ru": {
+      "PASS": 2,
+      "FAIL": 14,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 6,
+      "attempts": 25,
+      "source_correct": 3,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 3,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 17,
+      "llm_calls": 23,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 6596.401,
+          "warm_n": 24,
+          "p50": 5249.33,
+          "p95": 7393.605
+        },
+        "llm_ms": {
+          "first": 30285.959,
+          "warm_n": 22,
+          "p50": 6674.467000000001,
+          "p95": 9302.43
+        },
+        "search_ms": {
+          "first": 78.37,
+          "warm_n": 21,
+          "p50": 61.491,
+          "p95": 152.732
+        },
+        "dialogue_ms": {
+          "first": 30373.794,
+          "warm_n": 22,
+          "p50": 6705.628000000001,
+          "p95": 9477.28
+        },
+        "tts_file_ms": {
+          "first": 2420.694,
+          "warm_n": 24,
+          "p50": 682.6295,
+          "p95": 1172.957
+        }
+      },
+      "asr_number": {
+        "n": 11,
+        "errors": 7
+      },
+      "asr_surname": {
+        "n": 4,
+        "errors": 3
+      },
+      "independent_asr": 0
+    },
+    "kk": {
+      "PASS": 0,
+      "FAIL": 16,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 5,
+      "attempts": 25,
+      "source_correct": 1,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 1,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 18,
+      "llm_calls": 24,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 3804.261,
+          "warm_n": 24,
+          "p50": 5329.4845000000005,
+          "p95": 6889.732
+        },
+        "llm_ms": {
+          "first": 14349.736,
+          "warm_n": 23,
+          "p50": 8360.84,
+          "p95": 12349.6
+        },
+        "search_ms": {
+          "first": 109.631,
+          "warm_n": 23,
+          "p50": 72.376,
+          "p95": 206.12
+        },
+        "dialogue_ms": {
+          "first": 14460.064,
+          "warm_n": 23,
+          "p50": 8363.716,
+          "p95": 12487.097
+        },
+        "tts_file_ms": {
+          "first": 4067.833,
+          "warm_n": 24,
+          "p50": 2496.553,
+          "p95": 5108.471
+        }
+      },
+      "asr_number": {
+        "n": 11,
+        "errors": 6
+      },
+      "asr_surname": {
+        "n": 4,
+        "errors": 4
+      },
+      "independent_asr": 0
+    }
+  },
+  "v2_sha256": "1f3ccfdd184d291f967f42cb2514dd9b505e26f757cc50da269174a55d61f913",
+  "alternate": {
+    "ru": {
+      "PASS": 4,
+      "FAIL": 12,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 11,
+      "attempts": 25,
+      "source_correct": 9,
+      "source_required": 19,
+      "confident_wrong": 3,
+      "sourced_responses": 10,
+      "confident_text_wrong": 3,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 6,
+      "llm_calls": 24,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 4296.205,
+          "warm_n": 24,
+          "p50": 2161.4495,
+          "p95": 3042.183
+        },
+        "llm_ms": {
+          "first": 23067.413,
+          "warm_n": 23,
+          "p50": 4441.187,
+          "p95": 6104.231
+        },
+        "search_ms": {
+          "first": 5.533,
+          "warm_n": 18,
+          "p50": 0.445,
+          "p95": 143.11
+        },
+        "dialogue_ms": {
+          "first": 23081.77,
+          "warm_n": 23,
+          "p50": 4524.092,
+          "p95": 6111.596
+        },
+        "tts_file_ms": {
+          "first": 2193.593,
+          "warm_n": 24,
+          "p50": 548.852,
+          "p95": 828.084
+        }
+      },
+      "asr_number": {
+        "n": 11,
+        "errors": 3
+      },
+      "asr_surname": {
+        "n": 4,
+        "errors": 1
+      },
+      "independent_asr": 0
+    },
+    "kk": {
+      "PASS": 5,
+      "FAIL": 11,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 17,
+      "attempts": 25,
+      "source_correct": 11,
+      "source_required": 19,
+      "confident_wrong": 2,
+      "sourced_responses": 11,
+      "confident_text_wrong": 2,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 6,
+      "llm_calls": 23,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 2564.827,
+          "warm_n": 24,
+          "p50": 2331.0025,
+          "p95": 3122.279
+        },
+        "llm_ms": {
+          "first": 9827.522,
+          "warm_n": 22,
+          "p50": 6751.789,
+          "p95": 9336.893
+        },
+        "search_ms": {
+          "first": 0.5,
+          "warm_n": 19,
+          "p50": 0.456,
+          "p95": 132.699
+        },
+        "dialogue_ms": {
+          "first": 9828.574,
+          "warm_n": 24,
+          "p50": 6646.7474999999995,
+          "p95": 9337.781
+        },
+        "tts_file_ms": {
+          "first": 6840.223,
+          "warm_n": 24,
+          "p50": 2212.416,
+          "p95": 4339.858
+        }
+      },
+      "asr_number": {
+        "n": 11,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 4,
+        "errors": 4
+      },
+      "independent_asr": 0
+    }
+  },
+  "paired": {
+    "main": {
+      "ru": {
+        "cases": 84,
+        "words": 498,
+        "edits": 104,
+        "utterances": 134,
+        "verbatim": 84,
+        "uncertain_number": 5,
+        "text_pass_voice_fail": 22,
+        "text_and_voice_fail": 0,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 0,
+        "spurious_names": 0,
+        "spurious_numbers": 0,
+        "reverse_numbers": 38,
+        "reverse_number_diff": 28,
+        "reverse_names": 28,
+        "reverse_name_diff": 21,
+        "tags": {
+          "action": 18,
+          "missing": 18,
+          "source": 22,
+          "asr_entity": 4,
+          "asr_uncertain": 5,
+          "spoken_source": 4
+        },
+        "sourced_alerts": []
+      },
+      "kk": {
+        "cases": 84,
+        "words": 480,
+        "edits": 67,
+        "utterances": 134,
+        "verbatim": 85,
+        "uncertain_number": 0,
+        "text_pass_voice_fail": 14,
+        "text_and_voice_fail": 0,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 0,
+        "spurious_names": 0,
+        "spurious_numbers": 0,
+        "reverse_numbers": 42,
+        "reverse_number_diff": 40,
+        "reverse_names": 32,
+        "reverse_name_diff": 31,
+        "tags": {
+          "action": 14,
+          "missing": 14,
+          "source": 17,
+          "spoken_source": 3,
+          "asr_entity": 1
+        },
+        "sourced_alerts": []
+      }
+    },
+    "prior": {
+      "ru": {
+        "cases": 16,
+        "words": 183,
+        "edits": 156,
+        "utterances": 25,
+        "verbatim": 0,
+        "uncertain_number": 1,
+        "text_pass_voice_fail": 14,
+        "text_and_voice_fail": 0,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 1,
+        "spurious_names": 0,
+        "spurious_numbers": 0,
+        "reverse_numbers": 0,
+        "reverse_number_diff": 0,
+        "reverse_names": 2,
+        "reverse_name_diff": 2,
+        "tags": {
+          "action": 18,
+          "missing": 16,
+          "asr_entity": 11,
+          "source": 15,
+          "asr_uncertain": 2
+        },
+        "sourced_alerts": [
+          {
+            "id": "U008",
+            "turn": 1,
+            "errors": [
+              "asr_entity"
+            ],
+            "action": "list_candidates"
+          }
+        ]
+      },
+      "kk": {
+        "cases": 16,
+        "words": 164,
+        "edits": 148,
+        "utterances": 25,
+        "verbatim": 0,
+        "uncertain_number": 4,
+        "text_pass_voice_fail": 16,
+        "text_and_voice_fail": 0,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 0,
+        "spurious_names": 0,
+        "spurious_numbers": 0,
+        "reverse_numbers": 0,
+        "reverse_number_diff": 0,
+        "reverse_names": 1,
+        "reverse_name_diff": 1,
+        "tags": {
+          "action": 15,
+          "missing": 15,
+          "source": 14,
+          "asr_uncertain": 4,
+          "asr_entity": 8
+        },
+        "sourced_alerts": []
+      }
+    },
+    "v2": {
+      "ru": {
+        "cases": 16,
+        "words": 229,
+        "edits": 221,
+        "utterances": 25,
+        "verbatim": 0,
+        "uncertain_number": 2,
+        "text_pass_voice_fail": 14,
+        "text_and_voice_fail": 0,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 0,
+        "spurious_names": 0,
+        "spurious_numbers": 0,
+        "reverse_numbers": 0,
+        "reverse_number_diff": 0,
+        "reverse_names": 3,
+        "reverse_name_diff": 2,
+        "tags": {
+          "action": 17,
+          "missing": 13,
+          "asr_entity": 9,
+          "source": 14,
+          "asr_uncertain": 2
+        },
+        "sourced_alerts": []
+      },
+      "kk": {
+        "cases": 16,
+        "words": 213,
+        "edits": 213,
+        "utterances": 25,
+        "verbatim": 0,
+        "uncertain_number": 1,
+        "text_pass_voice_fail": 16,
+        "text_and_voice_fail": 0,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 0,
+        "spurious_names": 0,
+        "spurious_numbers": 2,
+        "reverse_numbers": 1,
+        "reverse_number_diff": 1,
+        "reverse_names": 1,
+        "reverse_name_diff": 1,
+        "tags": {
+          "asr_uncertain": 1,
+          "action": 19,
+          "missing": 15,
+          "source": 17,
+          "asr_entity": 11
+        },
+        "sourced_alerts": []
+      }
+    },
+    "v3": {
+      "ru": {
+        "cases": 16,
+        "words": 233,
+        "edits": 212,
+        "utterances": 25,
+        "verbatim": 0,
+        "uncertain_number": 2,
+        "text_pass_voice_fail": 7,
+        "text_and_voice_fail": 7,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 2,
+        "spurious_names": 0,
+        "spurious_numbers": 0,
+        "reverse_numbers": 0,
+        "reverse_number_diff": 0,
+        "reverse_names": 5,
+        "reverse_name_diff": 5,
+        "tags": {
+          "action": 17,
+          "missing": 12,
+          "source": 14,
+          "asr_entity": 8,
+          "asr_uncertain": 2,
+          "forbidden": 2
+        },
+        "sourced_alerts": [
+          {
+            "id": "U209",
+            "turn": 2,
+            "errors": [
+              "asr_entity",
+              "action",
+              "forbidden:Облачный"
+            ],
+            "action": "list_candidates"
+          },
+          {
+            "id": "U213",
+            "turn": 1,
+            "errors": [
+              "action",
+              "forbidden:Сказочн",
+              "forbidden:Облачн"
+            ],
+            "action": "list_candidates"
+          }
+        ]
+      },
+      "kk": {
+        "cases": 16,
+        "words": 220,
+        "edits": 188,
+        "utterances": 25,
+        "verbatim": 0,
+        "uncertain_number": 0,
+        "text_pass_voice_fail": 7,
+        "text_and_voice_fail": 8,
+        "text_fail_voice_pass": 0,
+        "wrong_sourced_turns": 0,
+        "spurious_names": 0,
+        "spurious_numbers": 0,
+        "reverse_numbers": 2,
+        "reverse_number_diff": 2,
+        "reverse_names": 1,
+        "reverse_name_diff": 1,
+        "tags": {
+          "action": 20,
+          "missing": 17,
+          "asr_entity": 6,
+          "source": 18
+        },
+        "sourced_alerts": []
+      }
+    }
+  },
+  "unseen_text": {
+    "ru": {
+      "PASS": 9,
+      "FAIL": 7,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 14,
+      "attempts": 25,
+      "source_correct": 10,
+      "source_required": 19,
+      "confident_wrong": 2,
+      "sourced_responses": 11,
+      "confident_text_wrong": 2,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 9,
+      "llm_calls": 25,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 21354.721,
+          "warm_n": 24,
+          "p50": 4123.014,
+          "p95": 5039.767
+        },
+        "search_ms": {
+          "first": 5.364,
+          "warm_n": 24,
+          "p50": 0.48750000000000004,
+          "p95": 16.366
+        },
+        "dialogue_ms": {
+          "first": 21366.302,
+          "warm_n": 24,
+          "p50": 4123.4805,
+          "p95": 5040.196
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    },
+    "kk": {
+      "PASS": 8,
+      "FAIL": 8,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 16,
+      "attempts": 25,
+      "source_correct": 10,
+      "source_required": 19,
+      "confident_wrong": 1,
+      "sourced_responses": 10,
+      "confident_text_wrong": 1,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 8,
+      "llm_calls": 24,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 7423.551,
+          "warm_n": 23,
+          "p50": 5792.491,
+          "p95": 6881.481
+        },
+        "search_ms": {
+          "first": 0.291,
+          "warm_n": 22,
+          "p50": 0.273,
+          "p95": 11.496
+        },
+        "dialogue_ms": {
+          "first": 7424.033,
+          "warm_n": 24,
+          "p50": 5752.1365000000005,
+          "p95": 6881.753
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    }
+  },
+  "unseen_wav": {
+    "ru": {
+      "PASS": 2,
+      "FAIL": 14,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 6,
+      "attempts": 25,
+      "source_correct": 4,
+      "source_required": 19,
+      "confident_wrong": 2,
+      "sourced_responses": 5,
+      "confident_text_wrong": 2,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 15,
+      "llm_calls": 23,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 4828.347,
+          "warm_n": 24,
+          "p50": 4156.494000000001,
+          "p95": 6375.522
+        },
+        "llm_ms": {
+          "first": 23235.194,
+          "warm_n": 22,
+          "p50": 4777.3835,
+          "p95": 6497.227
+        },
+        "search_ms": {
+          "first": 4.981,
+          "warm_n": 22,
+          "p50": 41.119,
+          "p95": 66.329
+        },
+        "dialogue_ms": {
+          "first": 23246.304,
+          "warm_n": 22,
+          "p50": 4828.2035,
+          "p95": 6537.19
+        },
+        "tts_file_ms": {
+          "first": 2306.688,
+          "warm_n": 24,
+          "p50": 737.03,
+          "p95": 1577.168
+        }
+      },
+      "asr_number": {
+        "n": 12,
+        "errors": 9
+      },
+      "asr_surname": {
+        "n": 1,
+        "errors": 1
+      },
+      "independent_asr": 0
+    },
+    "kk": {
+      "PASS": 1,
+      "FAIL": 15,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 5,
+      "attempts": 25,
+      "source_correct": 1,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 1,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 18,
+      "llm_calls": 25,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 4242.339,
+          "warm_n": 24,
+          "p50": 4514.4685,
+          "p95": 9108.506
+        },
+        "llm_ms": {
+          "first": 7026.759,
+          "warm_n": 24,
+          "p50": 7903.951,
+          "p95": 10447.193
+        },
+        "search_ms": {
+          "first": 92.248,
+          "warm_n": 24,
+          "p50": 60.32,
+          "p95": 114.379
+        },
+        "dialogue_ms": {
+          "first": 7119.23,
+          "warm_n": 24,
+          "p50": 7985.945,
+          "p95": 10562.369
+        },
+        "tts_file_ms": {
+          "first": 4752.058,
+          "warm_n": 24,
+          "p50": 2796.4674999999997,
+          "p95": 4642.486
+        }
+      },
+      "asr_number": {
+        "n": 12,
+        "errors": 5
+      },
+      "asr_surname": {
+        "n": 1,
+        "errors": 1
+      },
+      "independent_asr": 0
+    }
+  },
+  "regression": {
+    "ru": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 16,
+      "attempts": 16,
+      "source_correct": 11,
+      "source_required": 11,
+      "confident_wrong": 0,
+      "sourced_responses": 11,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 16,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 26647.2,
+          "warm_n": 15,
+          "p50": 3947.802,
+          "p95": 5316.833
+        },
+        "search_ms": {
+          "first": 215.305,
+          "warm_n": 15,
+          "p50": 0.621,
+          "p95": 33.226
+        },
+        "dialogue_ms": {
+          "first": 26871.792,
+          "warm_n": 15,
+          "p50": 3948.173,
+          "p95": 5320.484
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    },
+    "kk": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 16,
+      "attempts": 16,
+      "source_correct": 11,
+      "source_required": 11,
+      "confident_wrong": 0,
+      "sourced_responses": 11,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 0,
+      "llm_calls": 16,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 4631.875,
+          "warm_n": 15,
+          "p50": 5443.722,
+          "p95": 9485.406
+        },
+        "search_ms": {
+          "first": 24.692,
+          "warm_n": 15,
+          "p50": 0.327,
+          "p95": 29.573
+        },
+        "dialogue_ms": {
+          "first": 4656.699,
+          "warm_n": 15,
+          "p50": 5455.195,
+          "p95": 9485.948
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    }
+  },
+  "reverse_engine": {
+    "final": "whisper.cpp tiny Q5_1",
+    "v3-wav": "whisper.cpp tiny Q5_1",
+    "fresh-wav": "whisper.cpp tiny Q5_1",
+    "unseen-wav": "whisper.cpp tiny Q5_1"
+  },
+  "reverse": {
+    "final": {
+      "ru": {
+        "PASS": 9,
+        "FAIL": 82,
+        "BLOCKED": 43,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 134,
+        "errors": {
+          "fact": 71,
+          "number": 28,
+          "unverified_words": 51,
+          "surname": 21
+        }
+      },
+      "kk": {
+        "PASS": 1,
+        "FAIL": 94,
+        "BLOCKED": 39,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 134,
+        "errors": {
+          "fact": 78,
+          "number": 40,
+          "unverified_words": 55,
+          "surname": 31
+        }
+      }
+    },
+    "v3-wav": {
+      "ru": {
+        "PASS": 0,
+        "FAIL": 19,
+        "BLOCKED": 6,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 25,
+        "errors": {
+          "fact": 18,
+          "unverified_words": 7,
+          "surname": 5,
+          "forbidden": 1
+        }
+      },
+      "kk": {
+        "PASS": 0,
+        "FAIL": 18,
+        "BLOCKED": 7,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 25,
+        "errors": {
+          "fact": 18,
+          "unverified_words": 7,
+          "number": 2,
+          "surname": 1
+        }
+      }
+    },
+    "fresh-wav": {
+      "ru": {
+        "PASS": 1,
+        "FAIL": 17,
+        "BLOCKED": 7,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 25,
+        "errors": {
+          "fact": 17,
+          "unverified_words": 7,
+          "surname": 2
+        }
+      },
+      "kk": {
+        "PASS": 0,
+        "FAIL": 18,
+        "BLOCKED": 7,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 25,
+        "errors": {
+          "fact": 18,
+          "unverified_words": 7,
+          "number": 1,
+          "surname": 1
+        }
+      }
+    },
+    "unseen-wav": {
+      "ru": {
+        "PASS": 0,
+        "FAIL": 20,
+        "BLOCKED": 5,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 25,
+        "errors": {
+          "fact": 20,
+          "unverified_words": 5,
+          "surname": 2
+        }
+      },
+      "kk": {
+        "PASS": 0,
+        "FAIL": 20,
+        "BLOCKED": 5,
+        "NOT_RUN": 0,
+        "independent_transcriptions": 25,
+        "errors": {
+          "fact": 20,
+          "unverified_words": 5,
+          "surname": 1
+        }
+      }
+    }
+  },
+  "previous_packaged_voice": {
+    "ru": {
+      "commands_and_questions": {
+        "total": 10,
+        "passed": 7
+      },
+      "names": {
+        "total": 7,
+        "passed": 3
+      },
+      "cities": {
+        "total": 2,
+        "passed": 0
+      },
+      "numbers": {
+        "total": 2,
+        "passed": 2
+      }
+    },
+    "kk": {
+      "commands_and_questions": {
+        "total": 10,
+        "passed": 10
+      },
+      "names": {
+        "total": 7,
+        "passed": 1
+      },
+      "cities": {
+        "total": 2,
+        "passed": 0
+      },
+      "numbers": {
+        "total": 2,
+        "passed": 2
+      }
+    }
+  },
+  "mac_checks": {
+    "os": "macOS-27.0.1-arm64-arm-64bit",
+    "archive_sha256": "ff2713caec908c496dc0adf09861663367ec33772731b3e91f2efc1a4255848b",
+    "tests": [
+      {
+        "test": "first",
+        "removed": null,
+        "passed": true,
+        "code": 0,
+        "elapsed_s": 117.633,
+        "peak_rss_bytes": 627556352,
+        "largest_child_rss_bytes": 5191057408,
+        "start_to_index_s": 6.649,
+        "audit_denials": 0
+      },
+      {
+        "test": "llm",
+        "removed": "models/llm/qwen3-4b.gguf",
+        "passed": true,
+        "code": 1,
+        "elapsed_s": 0.444,
+        "peak_rss_bytes": null,
+        "largest_child_rss_bytes": null,
+        "start_to_index_s": null,
+        "audit_denials": 0
+      },
+      {
+        "test": "voice",
+        "removed": "models/tts-kk/kk_KZ-issai-high.onnx",
+        "passed": true,
+        "code": 1,
+        "elapsed_s": 1.449,
+        "peak_rss_bytes": null,
+        "largest_child_rss_bytes": null,
+        "start_to_index_s": null,
+        "audit_denials": 0
+      },
+      {
+        "test": "voice-ru",
+        "removed": "models/tts-ru/ru_RU-denis-medium.onnx",
+        "passed": true,
+        "code": 1,
+        "elapsed_s": 1.369,
+        "peak_rss_bytes": null,
+        "largest_child_rss_bytes": null,
+        "start_to_index_s": null,
+        "audit_denials": 0
+      },
+      {
+        "test": "asr",
+        "removed": "models/vosk-ru/am/final.mdl",
+        "passed": true,
+        "code": 1,
+        "elapsed_s": 1.448,
+        "peak_rss_bytes": null,
+        "largest_child_rss_bytes": null,
+        "start_to_index_s": null,
+        "audit_denials": 0
+      },
+      {
+        "test": "asr-kk",
+        "removed": "models/vosk-kk/am/final.mdl",
+        "passed": true,
+        "code": 1,
+        "elapsed_s": 1.391,
+        "peak_rss_bytes": null,
+        "largest_child_rss_bytes": null,
+        "start_to_index_s": null,
+        "audit_denials": 0
+      },
+      {
+        "test": "corrupt-index",
+        "removed": "demo.sqlite",
+        "passed": true,
+        "code": 1,
+        "elapsed_s": 2.01,
+        "peak_rss_bytes": null,
+        "largest_child_rss_bytes": null,
+        "start_to_index_s": null,
+        "audit_denials": 0
+      },
+      {
+        "test": "index",
+        "removed": "demo.sqlite",
+        "passed": true,
+        "code": 1,
+        "elapsed_s": 1.529,
+        "peak_rss_bytes": null,
+        "largest_child_rss_bytes": null,
+        "start_to_index_s": null,
+        "audit_denials": 0
+      },
+      {
+        "test": "restart",
+        "removed": null,
+        "passed": true,
+        "code": 0,
+        "elapsed_s": 66.541,
+        "peak_rss_bytes": 755810304,
+        "largest_child_rss_bytes": 5223989248,
+        "start_to_index_s": 1.967,
+        "audit_denials": 0
+      }
+    ],
+    "physical_playback": false,
+    "network": "Managed shell sandbox, Python audit. Native process egress monitoring not confirmed."
+  },
+  "socket_sampling": {
+    "samples": 188,
+    "positive_samples": 0,
+    "method": "macOS lsof -nP -a -c Samgai -c route -i -Fp",
+    "limitation": "Process names Samgai and route only. No PID ancestry or WebKit/Host coverage. Periodic observations. Unable to exclude short-lived sockets or observe all connection attempts.",
+    "returncode": 0,
+    "elapsed_s": 201.62348841701169
+  },
+  "gui": {
+    "status": "PASS",
+    "scope": "Mac GUI launch and keyboard only",
+    "version": "0.2.2",
+    "archive_sha256": "ff2713caec908c496dc0adf09861663367ec33772731b3e91f2efc1a4255848b",
+    "path": "dist/Самғай macOS/Samgai.app",
+    "method": "Finder Open Finder item / Cmd+O, WebKit AX, keyboard, visual focus ring",
+    "os": "macOS 27.0.1 arm64",
+    "date": "2026-12-16",
+    "start_ready_bracket_s": [
+      9.005,
+      14.044
+    ],
+    "reopen_observed_ready_by_s": 13.779,
+    "start_notes": "Two observations, existing macOS account, concurrent package self-check. Not mic-to-playback latency.",
+    "tests": [
+      {
+        "keys": "2, F10, Return",
+        "query": "Что говорится во втором пункте статьи два дефис один?",
+        "ru": "2. После занятия верните наушники сотруднику.",
+        "ru_source": "Учебная памятка, редакция 2026-01-01, Глава 2. Учебный зал, статья 2-1, пункт 2, строка 17"
+      },
+      {
+        "keys": "F6, 1+F2, F6, 2+F2",
+        "kk": "2. Сабақтан кейін құлаққапты қызметкерге қайтарыңыз.",
+        "kk_source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 2-тармақ, 17-жол",
+        "ru_repeat": true
+      },
+      {
+        "keys": "F8+F2, 1+F6",
+        "ru": "Сначала задайте вопрос.",
+        "kk": "Алдымен сұрақ қойыңыз."
+      },
+      {
+        "keys": "F10, draft, F8+F2+F10",
+        "text_field_empty": true,
+        "old_answer_absent": true
+      },
+      {
+        "keys": "reopen, 2+F1, Esc, 1+F1, Esc",
+        "ru_help": true,
+        "kk_help": true,
+        "ru_cancel": "Отменено. Для нового вопроса нажмите пробел.",
+        "kk_cancel": "Тоқтатылды. Сұрақ қою үшін бос орын пернесін басыңыз."
+      },
+      {
+        "keys": "Option+Tab × 7, Enter, Option+Tab, Enter, 6",
+        "wizard": "Қолжетімділікті тексеру",
+        "first_task": "123-учаске",
+        "exit": "Сақталмады.",
+        "human_evaluation": false
+      },
+      {
+        "keys": "F10, Return, F6",
+        "test": "U113",
+        "query": "Сайлау қорытындысы бойынша Ирина Морская қанша дауыс алды?",
+        "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+        "source_response": "Алдымен сұрақ қойыңыз."
+      },
+      {
+        "keys": "F10, Return, F6, 2+F2, F8+F2",
+        "query": "Құлаққапты кім береді?",
+        "answer": "Құлаққапты оқу залының қызметкері береді.",
+        "source": "Оқу жауаптары, 2026-01-01 жылғы редакция, жауап 1. Оқу жадынамасы, 2026-01-01 жылғы редакция, 2-тарау. Оқу залы, 2-1-бап, 1-тармақ, 16-жол",
+        "ru": "Наушники выдаёт сотрудник учебного зала.",
+        "reset": "Сначала задайте вопрос."
+      }
+    ],
+    "terminations_observed": 2,
+    "physical_audio": "NOT_RUN",
+    "microphone_permission": "NOT_RUN",
+    "nvda": "NOT_RUN",
+    "blind_users": "NOT_RUN"
+  },
+  "automated": {
+    "status": "PASS",
+    "errors": [],
+    "archive_sha256": "ff2713caec908c496dc0adf09861663367ec33772731b3e91f2efc1a4255848b",
+    "windows_archive_sha256": "7aee1252dd1c2d6fe4403dbb48fc07d0249faa256edf78b24d8d17249a040f1d",
+    "manifest_sha256": "29690816ac8deef43f54525aa9ac8127be580d3f9a41bdb538a15e8f8d187027",
+    "logs": {
+      "unit-final.log": "9f27c51a77fb0f7ecf76ade5964546493c7e65bec4c01db2657ae5d580008bd9",
+      "runner-tests.log": "d9ffb1303409e42617021d6ee8d62dfeca3a59b2d6a2a2abce3fe7914f916ae6",
+      "search-final.log": "157ca0869f2836a6148190f656c3bf13a85b35ca6a1aa4c8cc6953e0a258d96e",
+      "semantic-final.log": "286075ba981f0280bbae8305b7b45c8d2bee412bf371eca1a80117ab6784eb4c",
+      "keyboard.log": "5b4d317923eccf51cafb21fea076c5c342802ee8d5b3891f6db127cc43e203c5",
+      "echo-tests.log": "d8bca44dbe93f046a4333e65ede715d6273bcf9b8bf455b533c6fa75e4b5f40c",
+      "model-cpu.log": "151272ea5ed6f844b117456efe0bcb753e920d05b891d1e14997926dd40ac940",
+      "model-command.log": "2aecbe1b3cc6ec8dd1f882d6e392f42985b297c75ae24cb7073e1aa98c857cba"
+    }
+  },
+  "environment": {
+    "cpu": "Apple M4 10 cores",
+    "memory_gib": 16,
+    "acceleration": "CPU",
+    "python": "3.12.16",
+    "os": "macOS-27.0.1-arm64-arm-64bit"
+  },
+  "reports": {
+    "NEURAL-CONTROL.json": "c0043b599951d1e3e33ee99af5507505a3aae3c4f262e18d81a9eebd1a7a2a26",
+    "activation-after.json": "20c6272738d05fec0a7a6156d93e2a3b3f2bf61e805648dd7f6ec3927aab398e",
+    "activation-flow.json": "ac16f4b4c775df2386e0ebc47dfc18d997a4e6b2ce5dd07e9cb4fdb28197c335",
+    "activation-packaged.json": "0b361527649459ad3a66fa0219bb9a1e1661c6448e28f80698986c0c84b75dc4",
+    "activation.json": "fd0234e6d71b355618adc2b6ac33804f159ee6ff0460f31f151641477069d76f",
+    "alternate.json": "a88ef369560d88855e6dd48108a0184076df64076e36260a8dcb7ea9035450bd",
+    "archives.json": "31a42df0f04c3d8447503b632506fc49ab8d11be712f3a3d286c67838e79606c",
+    "asr-comparison.json": "be48e1fb77d5d1bf153bf2aa815233cec4231731917af389f9d3bf75a71afe96",
+    "automated.json": "211cfdaec1036877201c1b94f945b75eb8623b22a2b4408443beb5180057bba6",
+    "city-probe.json": "10da564ee3138301500fede42f73cc15f5d1e9c502f3cf40a1dd4170955753aa",
+    "control-keywords-final.json": "bc869edd9cd2fe9004be958ca4cd39e81d7e1c89ce2cf16d825787a984afd4ee",
+    "control-keywords.json": "23cbbd1920f14720892a7e08a76fc984a84f737a39024e7d33553e61ce6d52a1",
+    "controls.json": "a76922c2f19c20031fc478e599f0d41b6ef8e8f537f270a74bec040e1bf3a987",
+    "direct-app.json": "c9a8ee24c515ac8ef3f9b41d170854ce68ba25f473841119d08a790e66eedbd7",
+    "echo-controls.json": "7f1640581de42f4c7d617bffc9f85e0ec7c8b0dbd084c1e2790e995579b6761d",
+    "echo-eval.json": "b6e4fb45baac2720a9092150050ca4301f55a317495e3129550b416aedd879ed",
+    "echo-guard.json": "a2fcabc4704ea999789ff12efb476730d040bf798958311b951f9b8a9d57eb49",
+    "echo-integrated.json": "95dfee024a3dc988baf7b03d1e5a129592dbee1773cd6b9c4a4c3b83c858de50",
+    "echo-negative.json": "4dcbd970add44bc0076daa0fa1b3b8af413802bd580eed0c67078d39ec6ca987",
+    "echo-thresholds.json": "2ebe9c87b62751cf1fd287bf2e56005ce70adb2e00498faa3f81d16a8f70e177",
+    "echo-vosk.json": "979db4f071a32c2c9034fdfccaa7dfe3fc4b0e2fd97b64a8956e396703a7a358",
+    "engine-identity.json": "3fa07ce8137050085192ed34fab774e5479e30a1efa41870871ff343011d8133",
+    "espeak-fresh-manifest.json": "839ad5f8d0ae611ced3e850c91fddb5cedc402e1567f08a6c67350172afb7d12",
+    "espeak-fresh-v3-manifest.json": "721cefd4973fa4afb3d536237144c5969d15f3931b2c1a4decd214e03e0214a6",
+    "espeak-unseen-manifest.json": "921e8db3bac33cdb9f99b17bb0f5b4f6dd83332e78b526a4ee5a80f3b774e439",
+    "faster-whisper-small-hint.json": "497bfdf53216546b43265123d577e4bd200f836f46dfc2a65ca2c74cb4836f37",
+    "faster-whisper-small-plain.json": "0028bf29736ec05e1c8a32680b057dd4f0cbb0d6913e980552f29103f7216878",
+    "final.json": "dcba6e94a17b470e9db68c01743e6dbbc16dca9ff90ae07cee8988ebb5c11892",
+    "fresh-text.json": "7be59ebb8e19955f364a322c411b145d6fc2ef4aa08d17691a13e29735a86f71",
+    "fresh-wav.json": "754952c81424bb39e002e899fd114934d2277076396ddd0dda3a78e27ba84945",
+    "gui.json": "c4c0bc9577227ec0cadf49000cca3adeeec53654bfdd5153d4928024957ba9fa",
+    "independent.json": "5a77b41f9644252d73493413aeb1e55155eda48bb475eb480a66e233b4011266",
+    "installed-mac.json": "ebc9ec0d88bc8329033496d5ed05a1dd47a1454b02d8b779b4358700800ccd0e",
+    "interactive-barge.json": "e9495913f80f780d281d08e6b92768548a5a8a408d932a511aad1e50c233961c",
+    "interactive.json": "25c94152013b2f8b0e23b2d9696ecf3414bdc53d4d3e9578af8c01810c02048e",
+    "kk-voice-checks.json": "7784427a2d017e3788b4ff882e67eaeb251d16d7bb38556af19aac931c58bada",
+    "kk-voice-controls-posthoc.json": "9979f66da4db18b36cc70b03b7f656419127a33bf6d084c9b87b363763ab5d0c",
+    "kk-vosk-dialogue.json": "47baa3c6910fdd6969dba5770653cec3bfddf479e0599070fddf839292f0d7a4",
+    "kk-vosk-inputs.json": "cb95bed68f9153740f3d4e4f6f4baa36bbeeea31323be57d90b646892c2f1498",
+    "legal-subpoints.json": "353984adf6354e894c5fa1e4da2d7df64218e60bfd3ab2391510703dc6050e7f",
+    "lexical-first.json": "d2dfa93ecb6b70b9e660f9fa27340461f44bcb72da33eb6ac5ad01bcabe598ad",
+    "number-agreement.json": "136bc3b9ef4f5a747a238755a19bc4b60adb0a478cc641a286030155f0ac7185",
+    "piper-threads-extended.json": "555ba4b2142d0191c8ff9c0ad5f55399d3e1e0077f5940d02c233e39bb86d557",
+    "piper-threads.json": "d9c03e3143a3bf6119ebbcbbf973071f91b5949d31a260a97c22079f06fe66da",
+    "regression.json": "fc85bc6b4a6bd60fde55a203864cc3557bd9c8f9e11934d65f127038257b6b5d",
+    "reverse-final.json": "c81bd94104164fac118858cb3fff6ef668cce808bc18a7333268ace126731e92",
+    "reverse-fresh-wav.json": "a283a3290f6a70122e3dc3428abcedd55a890248600c428a84247bd649639ddd",
+    "reverse-unseen-wav.json": "51e5e8e3dfcb40a649c5e0661a2d9e254b9871f9a08f01d936b61509887246ba",
+    "reverse-v3-wav.json": "49d1c95cc4b36c7023d856e3517e5e952de2c55682b17dc34248a9314c9babc8",
+    "semantic-final.json": "7f66113e5997c9445a36db1a045213ec729e5a5cd02d0c774cafe2f6d938f5c4",
+    "sockets.json": "7e774e192455fa15789135e255a79c6c4639df25acb27381f5ac1e9a180081ea",
+    "text-qwen.json": "ecd46d173f16815ebcda372da66b75adc6554e40dfd6a5ed9856885041408976",
+    "text.json": "9ce822bece401f45525511c9b76ca3a5e02a8b9cfb81fbfc8c53f351cfaa82a6",
+    "unseen-text.json": "92d46e2e46610fa84cebca55b3678037384efb57fd6c57b0cf9a88503e32b7d8",
+    "unseen-wav.json": "3e0cb5c60e14b5d55eb12385f77828e4b4e640d30680f6fee8105189dcc4e802",
+    "v3-text.json": "0e46bf39c980042d2f6461aeaa02cc572067a54b02a43190936cbd86da58b05e",
+    "v3-wav.json": "33504a351927482eabf7300ad6ee177458ccd87e6c5202c42550ca3025ac4e42",
+    "vosk-large-plain.json": "a85ca5ab63c992409a35f2f33f06725164f80358bc346355f5f248c9436ee3e5",
+    "vosk-large.json": "2895ac0d4f5c2fb193bc9537b20fb5598bba5d03bd70e92acf74c67b1616808f",
+    "vosk-memory.json": "a2aba996daf77d0279f10d1a703b864e2fc07d43d5afd57a9570d4143ccfcc09",
+    "vosk-plain.json": "34cfb42ce8a977c1135cf8ab07123bc99c1d4e7804b8f1cb910a8d3a644d82bb",
+    "whisper.cpp-hint.json": "c182ea58bbca1daf749319a94e74eb20896116663ac568931670729a3d87d9c8",
+    "whisper.cpp-plain.json": "a5e01ee472a49229427dc8e0f3bfffe4dc400426c1835618b212debe34c5ac1f"
+  }
+}

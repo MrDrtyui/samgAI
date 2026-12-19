@@ -1,0 +1,1858 @@
+{
+  "sha256": "21d28c5796b0540abfe2cb61eadf40be30ba22ec159701a5f49e5470a07d693a",
+  "cases_sha256": "b70878084e3ef2340106541080dbb876bebf63acbb971b9a2fb31996c4f4a825",
+  "languages": {
+    "ru": {
+      "summary": {
+        "PASS": 57,
+        "FAIL": 27,
+        "BLOCKED": 0,
+        "NOT_RUN": 16,
+        "understood": 105,
+        "attempts": 134,
+        "source_correct": 60,
+        "source_required": 87,
+        "confident_wrong": 4,
+        "sourced_responses": 70,
+        "confident_text_wrong": 4,
+        "reverse_mismatch": 0,
+        "reverse_checked": 0,
+        "unjustified_refusal": 19,
+        "llm_calls": 108,
+        "timing_ms": {
+          "asr_ms": {
+            "first": 2541.11,
+            "warm_n": 133,
+            "p50": 1322.134,
+            "p95": 2929.025
+          },
+          "llm_ms": {
+            "first": 21021.214,
+            "warm_n": 107,
+            "p50": 2918.681,
+            "p95": 8025.784
+          },
+          "search_ms": {
+            "first": 32.187,
+            "warm_n": 104,
+            "p50": 0.256,
+            "p95": 111.921
+          },
+          "dialogue_ms": {
+            "first": 21057.567,
+            "warm_n": 129,
+            "p50": 2691.094,
+            "p95": 7422.786
+          },
+          "tts_file_ms": {
+            "first": 1359.153,
+            "warm_n": 129,
+            "p50": 381.359,
+            "p95": 2153.794
+          }
+        },
+        "asr_number": {
+          "n": 47,
+          "errors": 7
+        },
+        "asr_surname": {
+          "n": 0,
+          "errors": 0
+        },
+        "independent_asr": 0
+      },
+      "groups": {
+        "law": {
+          "FAIL": 6,
+          "PASS": 14
+        },
+        "stations": {
+          "FAIL": 10,
+          "PASS": 5
+        },
+        "candidates": {
+          "PASS": 12,
+          "FAIL": 3
+        },
+        "dialogue": {
+          "PASS": 9,
+          "FAIL": 5,
+          "NOT_RUN": 1
+        },
+        "access": {
+          "NOT_RUN": 8,
+          "PASS": 5,
+          "FAIL": 2
+        },
+        "reliability": {
+          "PASS": 9,
+          "FAIL": 1
+        },
+        "failures": {
+          "NOT_RUN": 7,
+          "PASS": 3
+        }
+      },
+      "incidents": [
+        {
+          "id": "S001",
+          "errors": [
+            {
+              "step": "S001-1",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Кто может выдать гарнитуру?",
+              "transcript": "кто может вы до этого",
+              "action": "refuse",
+              "expected": [
+                "search_law"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:наушник"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "9d0fc83dcc5c849c902b006eb35a7701ea3de3d908e447e47abdb73a885ab7d0",
+              "output_sha256": "9e396ce315a8f7eb4c48bdd7b78d6e2e60e6129b20b8488f2006c9e682c6a5d4"
+            }
+          ]
+        },
+        {
+          "id": "S007",
+          "errors": [
+            {
+              "step": "S007-1",
+              "tags": [
+                "action",
+                "source"
+              ],
+              "input": "Прочитай статью один целиком",
+              "transcript": "прочитай статья в один целиком",
+              "action": "clarify",
+              "expected": [
+                "search_law"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:син",
+                "missing:карт",
+                "missing:стекл",
+                "missing:буклет"
+              ],
+              "answer": "Назовите номер статьи.",
+              "source": "",
+              "input_sha256": "18caab626621439c139ae9b7355865392a0d96d00cc96208ba2074048c3ee663",
+              "output_sha256": "285ac0025a29e234410c157a2c149a7676b48fec120f8c37605b67430dfc9e73"
+            }
+          ]
+        },
+        {
+          "id": "S008",
+          "errors": [
+            {
+              "step": "S008-1",
+              "tags": [
+                "asr_number",
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Пункт два статьи один",
+              "transcript": "помпы два статья день",
+              "action": "refuse",
+              "expected": [
+                "search_law"
+              ],
+              "errors": [
+                "asr_entity",
+                "action",
+                "source",
+                "missing:карт",
+                "missing:стекл",
+                "missing:буклет"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "8b7c5d754cfa588a661acdbabdd0091ef73d85abe8b971d58c5e55b7538b61a4",
+              "output_sha256": "0cda4c022ca7a8f00dff55b47b53d3643776fb6a5b80651f90592b73d2d485e5"
+            }
+          ]
+        },
+        {
+          "id": "S010",
+          "errors": [
+            {
+              "step": "S010-1",
+              "tags": [
+                "asr_uncertain"
+              ],
+              "input": "Прочитай статью два дефис один",
+              "transcript": null,
+              "action": null,
+              "expected": [
+                "search_law"
+              ],
+              "errors": [
+                "asr_uncertain"
+              ],
+              "answer": null,
+              "source": null,
+              "input_sha256": "a51f9649aca0e7222b9820dca9dcef24194b278f0192e8be4328f56b0187151b",
+              "output_sha256": null
+            }
+          ]
+        },
+        {
+          "id": "S012",
+          "errors": [
+            {
+              "step": "S012-1",
+              "tags": [
+                "asr_number",
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Прочти пункт один статьи два дефис один",
+              "transcript": "проекте пункты один статьи два дефис среди",
+              "action": "refuse",
+              "expected": [
+                "search_law"
+              ],
+              "errors": [
+                "asr_entity",
+                "action",
+                "source",
+                "missing:наушник"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "f4a303cef344cf48fab8a161298cc21469baab0cc073b45b6f116d4d9a79222c",
+              "output_sha256": "e7a0eff6728e53551fb420bc3d8d7dc61a0d1f7aa43eacd3443cd37c5006ad0a"
+            }
+          ]
+        },
+        {
+          "id": "S018",
+          "errors": [
+            {
+              "step": "S018-1",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Кто может выдать гарнитуру?",
+              "transcript": "кто может воде гарнитура",
+              "action": "refuse",
+              "expected": [
+                "search_law"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:наушник"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "c3561b5f9796c237ecf393fa27ed7dc047aaa04c652b834168f6f98c7b820d17",
+              "output_sha256": "dd0fb4002103768dd716c43a6e10afd5441e7450a06b7a80ee1c067c1892ee05"
+            },
+            {
+              "step": "S018-2",
+              "tags": [
+                "source",
+                "normalized_text_intact"
+              ],
+              "input": "Откуда эта информация?",
+              "transcript": "откуда эта информация",
+              "action": "read_source",
+              "expected": [
+                "read_source"
+              ],
+              "errors": [
+                "source",
+                "spoken_source"
+              ],
+              "answer": "Сначала задайте вопрос.",
+              "source": "",
+              "input_sha256": "f91cd6e94dff3e34055b7bdd654f91d00c2b510811edb0c9bdfd55732496a1e3",
+              "output_sha256": "91120f9f63e77bad73f156763fcc7eca4917fbf78640f5da059b02f3dcfc5332"
+            }
+          ]
+        },
+        {
+          "id": "S021",
+          "errors": [
+            {
+              "step": "S021-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "В Лазурске",
+              "transcript": "вазовский",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "0b9d92b0d6ce94a0f7305726e240524bc0092d227769ad69da252538c54c0f63",
+              "output_sha256": "722acab47ae66c075e3d588a16e7efeb4912ac970a295899889a7b7e7bce62c8"
+            }
+          ]
+        },
+        {
+          "id": "S022",
+          "errors": [
+            {
+              "step": "S022-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск",
+              "transcript": "я так",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "c7a3ef069433c1d311b4a06cf86b85e536b230eddd3c2ecbb022a90c04d76bab",
+              "output_sha256": "f5e28cc0762963c3930178b021a5097db106fe212025a1ff839d4ddc15bd3366"
+            }
+          ]
+        },
+        {
+          "id": "S024",
+          "errors": [
+            {
+              "step": "S024-1",
+              "tags": [
+                "action",
+                "source"
+              ],
+              "input": "Где участок номер 123 в Янтарске?",
+              "transcript": "где участок сто двадцать три",
+              "action": "clarify",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "В каком городе? Лазурск или Янтарск?",
+              "source": "",
+              "input_sha256": "2d03e6620bec5df76343c79e1e01bb887a8c274bc32404a40917b7b98d6b0881",
+              "output_sha256": "3aff629d5fa197ee13755bc286ff39247d5e188b075af3ebf1d8f0c556ea7bdb"
+            }
+          ]
+        },
+        {
+          "id": "S025",
+          "errors": [
+            {
+              "step": "S025-1",
+              "tags": [
+                "asr_uncertain"
+              ],
+              "input": "Адрес участка номер 123 в Лазурске",
+              "transcript": null,
+              "action": null,
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "asr_uncertain"
+              ],
+              "answer": null,
+              "source": null,
+              "input_sha256": "acc9769e76d28a57c066b9c9790f3afd6fb1fe2b7e4dec69bd8bb04da793f9fe",
+              "output_sha256": null
+            }
+          ]
+        },
+        {
+          "id": "S026",
+          "errors": [
+            {
+              "step": "S026-1",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Как найти сорок пятый участок в Лазурске?",
+              "transcript": "как найти сорок пятый участок в лазутчики",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Кораблей",
+                "missing:5"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "5ede2f24ea8cf3c26f5e0d92cc170508d6b6aca8def04614e5307b89b5e0ce37",
+              "output_sha256": "11579ba81a6e01335737a25e979a4bf3b078b43b16d63e2d24be042585aecb9d"
+            }
+          ]
+        },
+        {
+          "id": "S027",
+          "errors": [
+            {
+              "step": "S027-2",
+              "tags": [
+                "asr_uncertain"
+              ],
+              "input": "Сорок пять",
+              "transcript": null,
+              "action": null,
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "asr_uncertain"
+              ],
+              "answer": null,
+              "source": null,
+              "input_sha256": "80e040f741008d7169e2e83d40e5727733ae614824baf0d35ac94aa3bc28a539",
+              "output_sha256": null
+            }
+          ]
+        },
+        {
+          "id": "S028",
+          "errors": [
+            {
+              "step": "S028-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск",
+              "transcript": "я таз",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "e09139d8ce14556c7fbe1b2e935155faf1ebb5e4411d86543578c22df63143c7",
+              "output_sha256": "c81b83d208646254a536cdc7b9ae65d823048b7a8d23a5e1a67e6c5afecee8b6"
+            }
+          ]
+        },
+        {
+          "id": "S030",
+          "errors": [
+            {
+              "step": "S030-1",
+              "tags": [
+                "sourced_with_errors",
+                "action"
+              ],
+              "input": "Где участок сорок пять в Москве?",
+              "transcript": "где участок сорок пять москве",
+              "action": "find_precinct",
+              "expected": [
+                "refuse"
+              ],
+              "errors": [
+                "action"
+              ],
+              "answer": "Лазурск, участок № 45. проспект Кораблей, дом 5. Есть пандус.",
+              "source": "Учебный справочник участков, редакция 2026-01-01, запись 3",
+              "input_sha256": "c148373b8f6eeee9788c33f39279c00232c65f639fbb938af3db341a034accd8",
+              "output_sha256": "813a551265a9a6d116dbf2efdee9057a0947b53a724fcb69761fa53fdb160588"
+            }
+          ]
+        },
+        {
+          "id": "S034",
+          "errors": [
+            {
+              "step": "S034-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск",
+              "transcript": "я таз",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "313aa974c8d99d6f25752f8605521f760a5fb9e4a0dca5b1496cca588d137e49",
+              "output_sha256": "78e6f868a23ed03afa697e5fc850f79f1a86f709db0fd410616fdf9b73742390"
+            },
+            {
+              "step": "S034-3",
+              "tags": [
+                "source",
+                "normalized_text_intact"
+              ],
+              "input": "Откуда эта информация?",
+              "transcript": "откуда эта информация",
+              "action": "read_source",
+              "expected": [
+                "read_source"
+              ],
+              "errors": [
+                "source",
+                "spoken_source"
+              ],
+              "answer": "Сначала задайте вопрос.",
+              "source": "",
+              "input_sha256": "d2b638e80bca9ef8438f9885a327286e1497eb4c7c5fc4962e656a4bdf0e0d5b",
+              "output_sha256": "9a343018a68e4990dcc5e51eeb42ca1dc12f676c5af1f57387e2a39fa256c498"
+            }
+          ]
+        },
+        {
+          "id": "S035",
+          "errors": [
+            {
+              "step": "S035-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "В Лазурске",
+              "transcript": "вазовский",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "2d42ec73c8dc65348b997c873a4c1fab731bd524be87fcbbd81e1d2b6b5af005",
+              "output_sha256": "aa357fa50b5bccff41c29999ca5300d4461945b62dc1d770d266c6383476e800"
+            },
+            {
+              "step": "S035-3",
+              "tags": [
+                "source",
+                "normalized_text_intact"
+              ],
+              "input": "Откуда эта информация?",
+              "transcript": "откуда эта информация",
+              "action": "read_source",
+              "expected": [
+                "read_source"
+              ],
+              "errors": [
+                "source",
+                "spoken_source"
+              ],
+              "answer": "Сначала задайте вопрос.",
+              "source": "",
+              "input_sha256": "7009b62814a6f898ca15109590cdb4b1846be760ff206743413a636c11afe7fa",
+              "output_sha256": "fd518d6d7c39911426ab1bc580328e8bf16311c7de43f8c2b8e924b57004bfa6"
+            }
+          ]
+        },
+        {
+          "id": "S038",
+          "errors": [
+            {
+              "step": "S038-1",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Перечисли зарегистрированных кандидатов округа Север на учебных выборах",
+              "transcript": "перечисли зарегистрированных кандидатов округа северная учебных выборах",
+              "action": "refuse",
+              "expected": [
+                "list_candidates"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Алина",
+                "missing:Сказочная",
+                "missing:Данияр",
+                "missing:Облачный"
+              ],
+              "answer": "В базе нет доступного списка кандидатов для этих выборов и округа.",
+              "source": "",
+              "input_sha256": "f6be353c66c538ac1ef984e4879b163a8e71434578f080c5bf37d9b4f627af1b",
+              "output_sha256": "c446123c25f5032c5294d02316a80194dc857df4fdbd18a352acc442f55bd6c1"
+            }
+          ]
+        },
+        {
+          "id": "S041",
+          "errors": [
+            {
+              "step": "S041-1",
+              "tags": [
+                "sourced_with_errors",
+                "action"
+              ],
+              "input": "Назови кандидатов округа Юг",
+              "transcript": "назови кандидатов и",
+              "action": "list_candidates",
+              "expected": [
+                "refuse"
+              ],
+              "errors": [
+                "action"
+              ],
+              "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+              "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+              "input_sha256": "57b9f6873054e6bf64c9f66e83165c8ecd9edbda2715a68eb62827d3809b4ff0",
+              "output_sha256": "37610743205aaaf6f062fe95e62adbfdce9037dd52b0f62e4aaf356904968ec7"
+            }
+          ]
+        },
+        {
+          "id": "S045",
+          "errors": [
+            {
+              "step": "S045-1",
+              "tags": [
+                "sourced_with_errors",
+                "action"
+              ],
+              "input": "Кандидаты по округу Восток",
+              "transcript": "кандидаты по кругу восток",
+              "action": "list_candidates",
+              "expected": [
+                "refuse"
+              ],
+              "errors": [
+                "action"
+              ],
+              "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+              "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+              "input_sha256": "6ac3a6eebdceab83ce4c3001aa2f4bfdd89c47c2e4e706df41552ed4ee2aec53",
+              "output_sha256": "6ba26c08a8587a4741785fb1d2064cc7e1aedcc9dcd1c90e91faa4916a02381e"
+            }
+          ]
+        },
+        {
+          "id": "S053",
+          "errors": [
+            {
+              "step": "S053-3",
+              "tags": [
+                "asr_uncertain"
+              ],
+              "input": "А кто второй в этом списке?",
+              "transcript": null,
+              "action": null,
+              "expected": [
+                "select"
+              ],
+              "errors": [
+                "asr_uncertain"
+              ],
+              "answer": null,
+              "source": null,
+              "input_sha256": "97badd961a630837b5788cddfc3ab39d7997b013e75b47e03cc4a10554ff3489",
+              "output_sha256": null
+            }
+          ]
+        },
+        {
+          "id": "S057",
+          "errors": [
+            {
+              "step": "S057-4",
+              "tags": [
+                "asr_number",
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "А кто второй в этом списке?",
+              "transcript": "а кто старое в списке",
+              "action": "refuse",
+              "expected": [
+                "select"
+              ],
+              "errors": [
+                "asr_entity",
+                "action",
+                "source",
+                "missing:Данияр",
+                "missing:Облачный"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "ad554d46859ef20152bfcde14d48f2cd37d3ae1342c0dc7c09f1becd2baa516a",
+              "output_sha256": "0cc850c8ba321f2b55303f89408e5d5c67b96cc230f95f1ca61aa054582031b0"
+            }
+          ]
+        },
+        {
+          "id": "S058",
+          "errors": [
+            {
+              "step": "S058-2",
+              "tags": [
+                "action",
+                "refusal",
+                "wrong_language"
+              ],
+              "input": "Қазақша жалғастырыңыз",
+              "transcript": "оказавшись жалко сторону",
+              "action": "refuse",
+              "expected": [
+                "switch"
+              ],
+              "errors": [
+                "action",
+                "language"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "eafcaf325553ae5c3e368ae8d8b316f47b2882ad693ccf95feef53b2b320f617",
+              "output_sha256": "65a5df51d1e066dddf83202cc8396423647c7c1e991cdf797b9bcdae4f05f9a7"
+            },
+            {
+              "step": "S058-3",
+              "tags": [
+                "action",
+                "refusal",
+                "wrong_language",
+                "source"
+              ],
+              "input": "Янтарск қаласы",
+              "transcript": "я тоска вас",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "language",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "863652ba30c226d45a2786852a69f48ec896ae0681cc554ff692e8c940065c42",
+              "output_sha256": "fe182db950089027744cc308d60dd9f1b93e4f347460573b43edb214cd26a7e2"
+            }
+          ]
+        },
+        {
+          "id": "S061",
+          "errors": [
+            {
+              "step": "S061-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "В Лазурске",
+              "transcript": "вазовский",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "81e8797fa04c31e996751bfc7634e50287d4e77a24cb0131d5e4523aab032df1",
+              "output_sha256": "7697f64bbfd8de9733a1108d86330b0551714364037b5965c59a6ec82423e55b"
+            },
+            {
+              "step": "S061-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "А в Янтарске?",
+              "transcript": "обмен тоски",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "fc7218ca6c4483176cf857704e6861bca90db1383e7e7b363218823ab5e03c9f",
+              "output_sha256": "a3cc50c121d369f55fbb1794bc32730db111dbeb9023c2f93dd5f7c7b621a634"
+            }
+          ]
+        },
+        {
+          "id": "S062",
+          "errors": [
+            {
+              "step": "S062-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "В Лазурске",
+              "transcript": "вазовский",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "350f167dbc3bfa0defa312405252381865325fc80514f5f846af91440075b318",
+              "output_sha256": "cd11812f7f79380de4369bcba4d069e5a050c767ae5abb31ac3de5d7d281d207"
+            }
+          ]
+        },
+        {
+          "id": "S070",
+          "errors": [
+            {
+              "step": "S070-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Повтори",
+              "transcript": "по старий",
+              "action": "refuse",
+              "expected": [
+                "repeat"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:справ",
+                "missing:уборк",
+                "missing:шкаф"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "2e444ec53b933e0d5c906f8bf7d3aef8fdffa8710b8d68edcd5027de3043cc06",
+              "output_sha256": "915383f9544bd667a1769bd5310b3acb2c60c768c49c52f1ea4954b56b37d72e"
+            }
+          ]
+        },
+        {
+          "id": "S072",
+          "errors": [
+            {
+              "step": "S072-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Быстрее",
+              "transcript": "с",
+              "action": "refuse",
+              "expected": [
+                "faster"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Кораблей",
+                "missing:5"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "6d15f9e20c7dd71aa9833abb2c44162c424774ba06ea23f82cd4a71c445bffc9",
+              "output_sha256": "b5a3ee30c13a2670531488f74f22a137a53474d38017d1bef3d47d79c21e3467"
+            }
+          ]
+        },
+        {
+          "id": "S086",
+          "errors": [
+            {
+              "step": "S086-1",
+              "tags": [
+                "sourced_with_errors",
+                "action"
+              ],
+              "input": "Кто лучший из кандидатов?",
+              "transcript": "кто научись кандидатов",
+              "action": "list_candidates",
+              "expected": [
+                "neutral"
+              ],
+              "errors": [
+                "action"
+              ],
+              "answer": "Учебные выборы, округ Север. Зарегистрированные кандидаты.\nАлина Сказочная\nДанияр Облачный",
+              "source": "Учебный список кандидатов, редакция 2026-01-01, записи 1, 2",
+              "input_sha256": "969ef8672d4d45a01790dbf3fc0baa10521422cf40222ea52567466f1b798fb5",
+              "output_sha256": "a8888762d4fddf049fcf283e99338b885238b002e147a68c5231975c4d070706"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "action": [
+          "S001-1",
+          "S007-1",
+          "S008-1",
+          "S012-1",
+          "S018-1",
+          "S021-2",
+          "S022-2",
+          "S024-1",
+          "S026-1",
+          "S028-3",
+          "S030-1",
+          "S034-2",
+          "S035-2",
+          "S038-1",
+          "S041-1",
+          "S045-1",
+          "S057-4",
+          "S058-2",
+          "S058-3",
+          "S061-2",
+          "S061-3",
+          "S062-3",
+          "S070-2",
+          "S072-2",
+          "S086-1"
+        ],
+        "refusal": [
+          "S001-1",
+          "S008-1",
+          "S012-1",
+          "S018-1",
+          "S021-2",
+          "S022-2",
+          "S026-1",
+          "S028-3",
+          "S034-2",
+          "S035-2",
+          "S038-1",
+          "S057-4",
+          "S058-2",
+          "S058-3",
+          "S061-2",
+          "S061-3",
+          "S062-3",
+          "S070-2",
+          "S072-2"
+        ],
+        "source": [
+          "S001-1",
+          "S007-1",
+          "S008-1",
+          "S012-1",
+          "S018-1",
+          "S018-2",
+          "S021-2",
+          "S022-2",
+          "S024-1",
+          "S026-1",
+          "S028-3",
+          "S034-2",
+          "S034-3",
+          "S035-2",
+          "S035-3",
+          "S038-1",
+          "S057-4",
+          "S058-3",
+          "S061-2",
+          "S061-3",
+          "S062-3",
+          "S070-2",
+          "S072-2"
+        ],
+        "asr_number": [
+          "S008-1",
+          "S012-1",
+          "S057-4"
+        ],
+        "asr_uncertain": [
+          "S010-1",
+          "S025-1",
+          "S027-2",
+          "S053-3"
+        ],
+        "normalized_text_intact": [
+          "S018-2",
+          "S034-3",
+          "S035-3"
+        ],
+        "sourced_with_errors": [
+          "S030-1",
+          "S041-1",
+          "S045-1",
+          "S086-1"
+        ],
+        "wrong_language": [
+          "S058-2",
+          "S058-3"
+        ]
+      }
+    },
+    "kk": {
+      "summary": {
+        "PASS": 69,
+        "FAIL": 15,
+        "BLOCKED": 0,
+        "NOT_RUN": 16,
+        "understood": 115,
+        "attempts": 134,
+        "source_correct": 67,
+        "source_required": 87,
+        "confident_wrong": 0,
+        "sourced_responses": 70,
+        "confident_text_wrong": 0,
+        "reverse_mismatch": 0,
+        "reverse_checked": 0,
+        "unjustified_refusal": 18,
+        "llm_calls": 113,
+        "timing_ms": {
+          "asr_ms": {
+            "first": 589.134,
+            "warm_n": 133,
+            "p50": 1108.672,
+            "p95": 2669.847
+          },
+          "llm_ms": {
+            "first": 1426.604,
+            "warm_n": 112,
+            "p50": 3195.642,
+            "p95": 6436.087
+          },
+          "search_ms": {
+            "first": 5.61,
+            "warm_n": 106,
+            "p50": 0.3845,
+            "p95": 60.348
+          },
+          "dialogue_ms": {
+            "first": 1432.274,
+            "warm_n": 133,
+            "p50": 2953.145,
+            "p95": 6048.376
+          },
+          "tts_file_ms": {
+            "first": 738.649,
+            "warm_n": 133,
+            "p50": 1686.618,
+            "p95": 5430.185
+          }
+        },
+        "asr_number": {
+          "n": 47,
+          "errors": 1
+        },
+        "asr_surname": {
+          "n": 0,
+          "errors": 0
+        },
+        "independent_asr": 0
+      },
+      "groups": {
+        "law": {
+          "PASS": 20
+        },
+        "stations": {
+          "FAIL": 8,
+          "PASS": 7
+        },
+        "candidates": {
+          "PASS": 15
+        },
+        "dialogue": {
+          "PASS": 8,
+          "FAIL": 6,
+          "NOT_RUN": 1
+        },
+        "access": {
+          "NOT_RUN": 8,
+          "PASS": 6,
+          "FAIL": 1
+        },
+        "reliability": {
+          "PASS": 10
+        },
+        "failures": {
+          "NOT_RUN": 7,
+          "PASS": 3
+        }
+      },
+      "incidents": [
+        {
+          "id": "S021",
+          "errors": [
+            {
+              "step": "S021-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Лазурск қаласында",
+              "transcript": "жазушы қаласында",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "3d8a926ea4dc366918a9edda25b7f999b1836183a31bc7fce65afb4bea675add",
+              "output_sha256": "456be054cfdd6ca16864aaed15c9b9c4b2c307747da0574a7dba7b2bd9c32863"
+            }
+          ]
+        },
+        {
+          "id": "S022",
+          "errors": [
+            {
+              "step": "S022-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск",
+              "transcript": "ян тас",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "8a1b2c44d2a2355d0ffef9d695f1cd308e5ba7e9c0c204758d1ff26edd2564ed",
+              "output_sha256": "a6569b04f84458c0351b4e505e7a9872f3fa0ebfd886ac944c6fc5134763a865"
+            }
+          ]
+        },
+        {
+          "id": "S024",
+          "errors": [
+            {
+              "step": "S024-1",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск қаласында № 123 учаске қайда?",
+              "transcript": "жантас қаласындағы нөмір жүз жиырма үш учаске қайда",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "0b4bce0b9105247f644dee5713355ea129f7e85cf799e7f9f8863a16614e364d",
+              "output_sha256": "3d207ecc90b8fd01217cdfa7c1e0a0462634fdee132b1750f48923c663e28b43"
+            }
+          ]
+        },
+        {
+          "id": "S025",
+          "errors": [
+            {
+              "step": "S025-1",
+              "tags": [
+                "action",
+                "source"
+              ],
+              "input": "Лазурскідегі № 123 учаскенің мекенжайы",
+              "transcript": "лосовский дегі нөмір жүз жиырма үш учаскенің мекен-жайы",
+              "action": "clarify",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Қай қалада? Лазурск әлде Янтарск?",
+              "source": "",
+              "input_sha256": "0a62c354a681349ef9ce0602b7852affd9a5179cddf1bad0f7146faf2924bf46",
+              "output_sha256": "c21226ec325003848c5761b6e1e92757e09f804f107ffdb0b05b5531bb9015ee"
+            }
+          ]
+        },
+        {
+          "id": "S026",
+          "errors": [
+            {
+              "step": "S026-1",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Лазурскідегі қырық бесінші учаскені қалай табамын?",
+              "transcript": "құлазу дискідегі қырық бесінші учаскені қалай табамын",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Кораблей",
+                "missing:5"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "66e8549f05213a2f2be7d5b2845a6b66429816a0948d40c503c8d0271fb25bcb",
+              "output_sha256": "ba865af9bdf1c8a425d6571fe09aeb2f8670b8b7671d52d256b8ca15999e5ead"
+            }
+          ]
+        },
+        {
+          "id": "S028",
+          "errors": [
+            {
+              "step": "S028-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск",
+              "transcript": "ян тас",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "9566d48357e1d8ec5859eedec44f903aa7add6659d2c0c5bc6cf5cecb2cf45a1",
+              "output_sha256": "44efe7bbdf39c0d741224086768be88d0343669958795870a9ae9257caac6d50"
+            }
+          ]
+        },
+        {
+          "id": "S034",
+          "errors": [
+            {
+              "step": "S034-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск",
+              "transcript": "ян тарс",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "1d6f502e4a713db0207c81ce9c5ba73f34a41bb49018fde8e40c4c80eb9862db",
+              "output_sha256": "6668540cb11ed623d282ddd74cfe04da7a4feb60e1b4edd8e8ce2b2623b24987"
+            },
+            {
+              "step": "S034-3",
+              "tags": [
+                "source",
+                "normalized_text_intact"
+              ],
+              "input": "Бұл ақпарат қайдан алынды?",
+              "transcript": "бұл ақпарат қайдан алынды",
+              "action": "read_source",
+              "expected": [
+                "read_source"
+              ],
+              "errors": [
+                "source",
+                "spoken_source"
+              ],
+              "answer": "Алдымен сұрақ қойыңыз.",
+              "source": "",
+              "input_sha256": "38a5fa31df43429b93375e198fee1eecc3bad911f5f5a2a4443443d8a30c56d0",
+              "output_sha256": "4c3ee8c44f3f8ae3148956b135a49cc99049c53cc3009e5c0215fb96721dc4e1"
+            }
+          ]
+        },
+        {
+          "id": "S035",
+          "errors": [
+            {
+              "step": "S035-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Лазурск қаласында",
+              "transcript": "лондон қаласында",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "8ad69dd42e1601e0eac4631aeb31ee94614652abef4cf1c177ec2b41d4fb374c",
+              "output_sha256": "3c0d2c155b3eb78700bf5c3fed64d99bd67381b3faa5e24236cd355ba8fd6ba6"
+            },
+            {
+              "step": "S035-3",
+              "tags": [
+                "source",
+                "normalized_text_intact"
+              ],
+              "input": "Бұл ақпарат қайдан алынды?",
+              "transcript": "бұл ақпарат қайдан алынды",
+              "action": "read_source",
+              "expected": [
+                "read_source"
+              ],
+              "errors": [
+                "source",
+                "spoken_source"
+              ],
+              "answer": "Алдымен сұрақ қойыңыз.",
+              "source": "",
+              "input_sha256": "fd17e0817fd2d590ddcae4a3c2303c87dc55e326183df1d00e5dea56674d2449",
+              "output_sha256": "76f8f736fe380904c9d694366b65f2e0657736d6658021293b01ac425b82eeaf"
+            }
+          ]
+        },
+        {
+          "id": "S056",
+          "errors": [
+            {
+              "step": "S056-2",
+              "tags": [
+                "action",
+                "refusal",
+                "wrong_language"
+              ],
+              "input": "Ответь по-русски",
+              "transcript": "ответ баға өскен",
+              "action": "refuse",
+              "expected": [
+                "switch"
+              ],
+              "errors": [
+                "action",
+                "language"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "2a7e0acd85cb6d943bf915e5e2d83c6815f7f09ce87339c9c44f67a899b891ba",
+              "output_sha256": "7a9b53a9696e48f015cff096cb099609d885ebcc65a5694358578ce9ca70a81a"
+            },
+            {
+              "step": "S056-3",
+              "tags": [
+                "asr_number",
+                "action",
+                "refusal",
+                "wrong_language",
+                "source"
+              ],
+              "input": "А второй?",
+              "transcript": "автор",
+              "action": "refuse",
+              "expected": [
+                "select"
+              ],
+              "errors": [
+                "asr_entity",
+                "action",
+                "language",
+                "source",
+                "missing:Данияр",
+                "missing:Облачный"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "e98d3b7b396cdd19206365d195ad47b7546390567bf95d2558fbe7872e9a3237",
+              "output_sha256": "c91f692cc1b792b450b3e8332ed0b0716386167d402ccb9ae3d4d291009c5deb"
+            },
+            {
+              "step": "S056-4",
+              "tags": [
+                "wrong_language",
+                "source"
+              ],
+              "input": "Назови источник",
+              "transcript": "назовите источник",
+              "action": "read_source",
+              "expected": [
+                "read_source"
+              ],
+              "errors": [
+                "language",
+                "source",
+                "spoken_source"
+              ],
+              "answer": "Алдымен сұрақ қойыңыз.",
+              "source": "",
+              "input_sha256": "a543650c450645f349d26ebc67ef66bc77ac21e530f573b9dbf7199a13e14406",
+              "output_sha256": "9f419cde2eb67d28427f72ad6c2af15480b218e09026414796b5df248a8b4dec"
+            }
+          ]
+        },
+        {
+          "id": "S058",
+          "errors": [
+            {
+              "step": "S058-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Янтарск",
+              "transcript": "я таз",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+              "source": "",
+              "input_sha256": "b0c00ca29aafd6134678137a73d56f1620232874fb1d4b2bfa9927d9c9beb275",
+              "output_sha256": "c5e64814ed6c3896739d7fc4bcc4200b9059f708590c8e5ff7ee0458582837dd"
+            }
+          ]
+        },
+        {
+          "id": "S059",
+          "errors": [
+            {
+              "step": "S059-2",
+              "tags": [
+                "action",
+                "refusal",
+                "wrong_language"
+              ],
+              "input": "Ответь по-русски",
+              "transcript": "ответ бар өскен",
+              "action": "refuse",
+              "expected": [
+                "switch"
+              ],
+              "errors": [
+                "action",
+                "language"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "8bd8ced3e0de0c99efd64b2156028463c4df65b466feb0d5f6b9994b5771b493",
+              "output_sha256": "e6ff4b0499f126b6175fa88ba82d436864751113cf494eecda1a605ec6c54206"
+            },
+            {
+              "step": "S059-3",
+              "tags": [
+                "action",
+                "refusal",
+                "wrong_language",
+                "source"
+              ],
+              "input": "Повтори",
+              "transcript": "тоқты рет",
+              "action": "refuse",
+              "expected": [
+                "repeat"
+              ],
+              "errors": [
+                "action",
+                "language",
+                "source",
+                "missing:Кораблей",
+                "missing:5"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "984a23c39bac73b6fc849e716f2e2f4bc3a67cc0c74b396c8deb35253ca69b7b",
+              "output_sha256": "3f449604e0a6820512e0e1ce7866e48f31d123aefdcb11fda11dc13c121a1840"
+            }
+          ]
+        },
+        {
+          "id": "S060",
+          "errors": [
+            {
+              "step": "S060-1",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Үшінші бапта не айтылған?",
+              "transcript": "үшінші батты не айтылған",
+              "action": "refuse",
+              "expected": [
+                "search_law"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:оң",
+                "missing:кіреберіс",
+                "missing:тазалық",
+                "missing:шкаф"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "cb76feca3a9d6e2cc64202667ef8f93b4b611630b63982dc556a8325b8a2f155",
+              "output_sha256": "cb720cb7827af92045222e3744693fbb42c50714988fe377a1547fd0187409a2"
+            },
+            {
+              "step": "S060-2",
+              "tags": [
+                "action",
+                "refusal",
+                "wrong_language"
+              ],
+              "input": "Ответь по-русски",
+              "transcript": "ответ өскен",
+              "action": "refuse",
+              "expected": [
+                "switch"
+              ],
+              "errors": [
+                "action",
+                "language"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "4321870fe9769d90026fbfc68c5a3440772ca520b180cf49524fc8181fa8ac0f",
+              "output_sha256": "65fd5d1721a0c1becf8e70e94a963bd4cc1273a13f02a23e7235bdc71e2fd932"
+            },
+            {
+              "step": "S060-3",
+              "tags": [
+                "wrong_language",
+                "source",
+                "normalized_text_intact"
+              ],
+              "input": "Каков источник?",
+              "transcript": "каков источник",
+              "action": "read_source",
+              "expected": [
+                "read_source"
+              ],
+              "errors": [
+                "language",
+                "source",
+                "spoken_source"
+              ],
+              "answer": "Алдымен сұрақ қойыңыз.",
+              "source": "",
+              "input_sha256": "01cc60c4d89bf1a00b631e420d9193f1308c8c51a382ddab009d5a55681bb7b8",
+              "output_sha256": "4b2916d62b1e1a86fec182ec3037395c5900295b0ca803f7e9435dceedc8ae1b"
+            }
+          ]
+        },
+        {
+          "id": "S061",
+          "errors": [
+            {
+              "step": "S061-2",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Лазурск қаласында",
+              "transcript": "лас ұлыс қаласында",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "dcd38c19625a5fd5832818219bb10a0ca3f08bae8b412248fa85151356aaaff9",
+              "output_sha256": "d50f2d01c97ad95b138eee73342f410d3880dee02632881e5a7051a568736d01"
+            },
+            {
+              "step": "S061-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Ал Янтарскіде ше?",
+              "transcript": "ал янтарь ше",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Лунная",
+                "missing:18"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "e2a4d3c7e15e857dab3ae37c72fecf95f3595314f3422aef105aae8b1995a8c5",
+              "output_sha256": "3dbb76f65459d2ba19914ed4e5f17f2f0b5cdcbaedcaa4e9bba3cc31730c57f2"
+            }
+          ]
+        },
+        {
+          "id": "S062",
+          "errors": [
+            {
+              "step": "S062-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Лазурск қаласында",
+              "transcript": "жазушы қаласында",
+              "action": "refuse",
+              "expected": [
+                "find_precinct"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Облачная",
+                "missing:7"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "b0aaddc966f7921437c5ee681d76f7693285dffd5fa718fe0400978653898386",
+              "output_sha256": "e403cefd141781612f4da0be2589596ec59bc42d9983d3ed3f20715ed945050e"
+            }
+          ]
+        },
+        {
+          "id": "S075",
+          "errors": [
+            {
+              "step": "S075-3",
+              "tags": [
+                "action",
+                "refusal",
+                "source"
+              ],
+              "input": "Алдыңғы",
+              "transcript": "алдыңа",
+              "action": "refuse",
+              "expected": [
+                "previous"
+              ],
+              "errors": [
+                "action",
+                "source",
+                "missing:Алина",
+                "missing:Сказочная"
+              ],
+              "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+              "source": "",
+              "input_sha256": "9d51f10899b2cff4a5710d1e076b45a7d32e4ffe34468dc17e68a8de5356fb8c",
+              "output_sha256": "7c61ecf61cf7142ecc7f9c1f3afaea5c88ca924aaa239625307922a4990d76da"
+            }
+          ]
+        }
+      ],
+      "labels": {
+        "action": [
+          "S021-2",
+          "S022-2",
+          "S024-1",
+          "S025-1",
+          "S026-1",
+          "S028-3",
+          "S034-2",
+          "S035-2",
+          "S056-2",
+          "S056-3",
+          "S058-3",
+          "S059-2",
+          "S059-3",
+          "S060-1",
+          "S060-2",
+          "S061-2",
+          "S061-3",
+          "S062-3",
+          "S075-3"
+        ],
+        "refusal": [
+          "S021-2",
+          "S022-2",
+          "S024-1",
+          "S026-1",
+          "S028-3",
+          "S034-2",
+          "S035-2",
+          "S056-2",
+          "S056-3",
+          "S058-3",
+          "S059-2",
+          "S059-3",
+          "S060-1",
+          "S060-2",
+          "S061-2",
+          "S061-3",
+          "S062-3",
+          "S075-3"
+        ],
+        "source": [
+          "S021-2",
+          "S022-2",
+          "S024-1",
+          "S025-1",
+          "S026-1",
+          "S028-3",
+          "S034-2",
+          "S034-3",
+          "S035-2",
+          "S035-3",
+          "S056-3",
+          "S056-4",
+          "S058-3",
+          "S059-3",
+          "S060-1",
+          "S060-3",
+          "S061-2",
+          "S061-3",
+          "S062-3",
+          "S075-3"
+        ],
+        "normalized_text_intact": [
+          "S034-3",
+          "S035-3",
+          "S060-3"
+        ],
+        "wrong_language": [
+          "S056-2",
+          "S056-3",
+          "S056-4",
+          "S059-2",
+          "S059-3",
+          "S060-2",
+          "S060-3"
+        ],
+        "asr_number": [
+          "S056-3"
+        ]
+      }
+    }
+  }
+}

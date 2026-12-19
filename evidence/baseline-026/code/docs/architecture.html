@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ru-KZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Samgai · архитектура голосового помощника</title>
+<style>
+:root{
+  --ink:#122f38; --slate:#3b5861; --sea:#00675e; --deep:#092e38;
+  --edge:#b7cbc9; --paper:#f5f5ee; --ice:#e5f2ef; --white:#fff;
+  --warm:#8c411c; --wheat:#fcf0d8; --focus:#bd4406;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:var(--paper); line-height:1.5;
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ol,ul,figure{margin:0}
+body{font-size:1.07rem;overflow-wrap:anywhere}
+a{color:var(--sea);text-decoration-thickness:.08em;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.16em}
+a:focus-visible,input:focus-visible,input:focus-visible+label{outline:.24rem solid var(--focus);outline-offset:.23rem}
+code,.num,.eyebrow{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+code{font-size:.91em}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;letter-spacing:-.035em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.25rem,5.5vw,4.25rem);max-width:16em}
+h2{font-size:clamp(1.9rem,4.2vw,3.1rem)}
+h3{font-size:1.17rem;line-height:1.27}
+.wrap{width:min(70rem,91%);margin:auto}
+.skip{position:absolute;left:.8rem;top:-10rem;background:white;color:var(--ink);padding:.75rem;z-index:3}
+.skip:focus{top:.75rem}
+.hero{color:white;background:var(--deep);position:relative;isolation:isolate;overflow:hidden}
+.hero .wrap{position:relative;padding:2rem 0 2.4rem}
+.eyebrow,.num{font-size:.88rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.eyebrow{color:#99e4d8;display:flex;align-items:center;gap:.8rem;margin-bottom:2rem;flex-wrap:wrap}
+.brand{color:white;display:flex;align-items:center;gap:.55rem;font-family:system-ui,sans-serif;letter-spacing:.08em;font-size:1.1rem}
+.mark{height:1.5rem;display:flex;gap:.16rem;align-items:center}
+.mark i,.wave i{display:block;border-radius:1rem;background:currentColor}
+.mark i{width:.2rem;height:35%;color:#99e4d8}
+.mark i:nth-child(even){height:78%}.mark i:nth-child(3){height:100%}
+.wave{position:absolute;right:0;top:25%;height:55%;width:31%;display:flex;gap:1.5%;align-items:center;justify-content:center;z-index:-1;color:#6fd8c6;opacity:.5}
+.wave i{flex:1}
+.hero p{font-size:1.12rem;color:#d7eceb;max-width:42rem;margin-top:1.2rem}
+.status{background:var(--wheat);color:#592e16;border-bottom:1px solid #e6d7b7;padding:.85rem 0;font-size:1rem}
+.jump{display:flex;flex-wrap:wrap;gap:.55rem;padding:1.35rem 0}
+.jump a{display:inline-flex;align-items:center;gap:.55rem;background:var(--white);border:1px solid var(--edge);padding:.6rem .85rem;border-radius:2rem;color:var(--ink);text-decoration:none;font-weight:600}
+.jump a:hover{background:var(--ice);border-color:var(--sea)}
+.jump .num,.kicker{color:var(--sea)}
+.sheet{padding:clamp(1rem,3vw,2.1rem);border:1px solid var(--edge);border-radius:1.45rem;background:var(--white);scroll-margin-block-start:.8rem}
+.sheet:target{box-shadow:inset .3rem 0 var(--sea)}
+.kicker{display:flex;align-items:center;gap:.8rem;margin-bottom:.75rem}
+.kicker::after{content:"";display:block;height:1px;background:var(--edge);flex:1}
+.lead{color:var(--slate);max-width:53rem;margin:.75rem 0 1.45rem}
+.caption{font-size:1rem;color:var(--slate);margin-top:1rem}
+.platform,.hub,.layer{padding:1.05rem 1.15rem;border-radius:.8rem}
+.platform{border:1px solid var(--edge);display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1.6rem}
+.platform h3{grid-column:1/-1;color:var(--sea)}
+.platform p{font-size:1rem}
+.channel{display:flex;gap:.65rem;align-items:center;justify-content:center;padding:.5rem 0;color:var(--slate);text-align:center;font-size:1rem}
+.down{font-size:1.6rem;color:var(--sea);font-weight:600;line-height:1.1}
+.hub{color:white;background:var(--deep);text-align:center}
+.hub p{margin-top:.3rem;color:#e1f0ed;font-size:1rem}
+.branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:0;list-style:none}
+.layer{background:#f2f7f5;border:1px solid var(--edge);height:100%;padding:1rem}
+.layer h3{color:var(--sea);display:flex;gap:.45rem;align-items:center}
+.layer p{font-size:1rem;margin-top:.7rem}
+.layer code{font-weight:600}
+.layer .base{border-top:1px solid var(--edge);padding-top:.6rem;color:var(--slate)}
+.chain{display:flex;flex-direction:column}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;margin-top:1.5rem}
+.meta h3{font-size:1.05rem;margin-bottom:.4rem}
+.meta p{font-size:1rem;color:var(--slate)}
+.prelude{padding:2.6rem 0 1.1rem}
+.prelude p{max-width:53rem;margin:.6rem 0}
+#linear{width:1.22rem;height:1.22rem;accent-color:var(--sea);margin:0;vertical-align:middle;cursor:pointer}
+label[for=linear]{display:inline-block;padding:.45rem .45rem;font-weight:600;cursor:pointer;vertical-align:middle}
+.flow{margin-top:1.4rem}
+.chart{border:1px solid var(--edge);border-radius:.9rem;background:#fcfdfb}
+.actors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--ice);border-radius:.86rem .86rem 0 0;border-bottom:1px solid var(--edge)}
+.actors div{text-align:center;padding:.9rem .3rem;line-height:1.3;font-weight:700}
+.actors small{font-size:.85rem;display:block;margin-top:.27rem;color:var(--slate);font-weight:400}
+.steps{list-style:none;padding:0 0 .65rem;position:relative;background-image:repeating-linear-gradient(to right,transparent 0,transparent calc(10% - .5px),#b3c9c7 calc(10% - .5px),#b3c9c7 calc(10% + .5px),transparent calc(10% + .5px),transparent 20%)}
+.steps li{position:relative;padding:.6rem 0 1rem;line-height:1.35;--stroke:var(--sea)}
+.steps li.reply{--stroke:#375579}
+.count{position:absolute;left:1.1%;top:50%;transform:translateY(-50%);color:var(--slate);font-variant-numeric:tabular-nums;font-size:.92rem}
+.message{position:relative;left:var(--mid);display:block;text-align:center;width:max-content;max-width:var(--size);transform:translateX(-50%);background:#fcfdfb;padding:0 .42rem;font-size:1rem}
+.reader,.route{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.bar{position:absolute;bottom:.35rem;left:var(--l);width:var(--w);height:0;border-top:2px solid var(--stroke)}
+.reply .bar{border-top-style:dashed}
+.bar::before,.bar::after{position:absolute;content:"";display:block;color:var(--stroke)}
+.bar::before{top:-5px;left:-4px;width:8px;height:8px;background:currentColor;border-radius:50%}
+.bar::after{top:-7px;right:-1px;border:6px solid transparent;border-right:0;border-left:10px solid currentColor}
+.back .bar::before{left:auto;right:-4px}
+.back .bar::after{left:-1px;right:auto;border-left:0;border-right:10px solid currentColor}
+.note{margin-top:1rem;display:grid;grid-template-columns:minmax(8rem,1fr) 4fr;gap:.75rem;padding:1rem 1.1rem;background:#f3f7f6;border-left:.25rem solid var(--sea);border-radius:.25rem .65rem .65rem .25rem;font-size:1rem}
+.note strong{color:var(--sea)}
+.note.warn{background:#fff5e6;border-color:var(--warm)}
+.note.warn strong{color:var(--warm)}
+.end{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;color:var(--slate);font-size:.95rem;margin-top:1rem}
+.end a{font-weight:600}
+footer{padding:2rem 0 2.4rem;color:var(--slate);font-size:1rem}
+footer p{max-width:62rem}
+@media screen and (max-width:64rem){
+ .wave{display:none}.branches{grid-template-columns:1fr}.channel{padding:.35rem 0}
+ .platform,.meta{grid-template-columns:1fr}.meta{gap:1rem}
+}
+@media screen and (max-width:52rem){
+ .note{display:block}.note strong{display:block;margin-bottom:.3rem}
+ .jump{display:grid;grid-template-columns:1fr 1fr}.jump a{line-height:1.3;font-size:1rem;border-radius:.7rem}
+ .hero .wrap{padding:1.6rem 0}.eyebrow{margin-bottom:1.2rem}
+ .jump a:first-child{grid-column:1/-1}
+ #linear,label[for=linear]{display:none}
+}
+@media screen and (max-width:26rem){
+ .jump{grid-template-columns:1fr}.kicker{letter-spacing:0}
+}
+#linear:checked ~ .flow .actors,#linear:checked ~ .flow .bar{display:none}
+#linear:checked ~ .flow .steps{background:none;padding:.1rem 1rem .1rem 2.95rem}
+#linear:checked ~ .flow .steps li{padding:.8rem 0}
+#linear:checked ~ .flow .steps li+li{border-top:1px solid var(--edge)}
+#linear:checked ~ .flow .steps .message{display:block;width:auto;max-width:none;padding:0;left:auto;text-align:left;transform:none;background:transparent}
+#linear:checked ~ .flow .steps .route{position:static;width:auto;height:auto;overflow:visible;clip-path:none;display:block;white-space:normal;margin-bottom:.25rem;font-weight:700;color:var(--stroke)}
+#linear:checked ~ .flow .steps .count{top:.87rem;left:-2.1rem;transform:none}
+@media screen and (max-width:52rem){
+.flow .actors,.flow .bar{display:none}
+.flow .steps{background:none;padding:.1rem 1rem .1rem 2.95rem}
+.flow .steps li{padding:.8rem 0}
+.flow .steps li+li{border-top:1px solid var(--edge)}
+.flow .steps .message{display:block;width:auto;max-width:none;padding:0;left:auto;text-align:left;transform:none;background:transparent}
+.flow .steps .route{position:static;width:auto;height:auto;overflow:visible;clip-path:none;display:block;white-space:normal;margin-bottom:.25rem;font-weight:700;color:var(--stroke)}
+.flow .steps .count{top:.87rem;left:-2.1rem;transform:none}
+}
+
+@media screen and (min-width:64.01rem){.hero h1,.hero p{max-width:66%}}
+@media (forced-colors:active){
+ .bar{border-color:CanvasText}.bar::before,.bar::after{color:CanvasText;forced-color-adjust:none}
+ .steps{background:Canvas}.message{background:Canvas}
+ .hero,.hub,.status,.layer{border:1px solid CanvasText}
+}
+@page{size:A4 portrait;margin:14mm}
+@media print{
+ :root{font-size:11pt}.wrap{width:100%}
+ .hero,.hero p,.brand,.eyebrow,.hub,.hub p{color:var(--ink);background:white}
+ .hero .wrap{padding:0 0 .65rem}
+ .wave,.mark,.jump,.skip,#linear,label[for=linear],.end a,.prelude{display:none}
+ .eyebrow{margin-bottom:.6rem}
+ .hero p{margin-top:.55rem;font-size:1rem}
+ h1{font-size:2.1rem;max-width:none}h2{font-size:1.9rem}
+ .status,.layer,.hub,.platform,.note{padding:.7rem;border:1px solid var(--edge)}
+ .sheet,.sheet:target{border:0;padding:.3rem 0;box-shadow:none}
+ .sheet,.chart,.note{break-inside:avoid}
+ .flow{break-before:page;margin:0}
+ .lead{margin:.5rem 0 .9rem}
+ .layer p,.channel,.meta p,.caption,.platform p,.note,.steps .message,footer,.status{font-size:10pt}
+ .layer p{margin-top:.42rem}.meta{margin-top:.8rem}
+ .actors div{font-size:.92rem}.steps li{padding-top:.7rem}
+ .steps,.bar::before{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ footer{padding:.7rem 0 0}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#diagram">К основной схеме</a>
+<header class="hero">
+ <div class="wrap">
+  <div class="eyebrow"><span class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> Samgai</span> <span aria-hidden="true">/</span> <span lang="kk-KZ">Қазақша</span> · Русский</div>
+  <h1>Как работает голосовой помощник</h1>
+  <p>От звука в микрофоне до ответа в наушниках. Модель выбирает действие, приложение сверяет факты с локальной базой.</p>
+  <div class="wave" aria-hidden="true"><i style="height:6%"></i><i style="height:10%"></i><i style="height:16%"></i><i style="height:20%"></i><i style="height:15%"></i><i style="height:8%"></i><i style="height:6%"></i><i style="height:22%"></i><i style="height:40%"></i><i style="height:67%"></i><i style="height:51%"></i><i style="height:33%"></i><i style="height:22%"></i><i style="height:43%"></i><i style="height:68%"></i><i style="height:94%"></i><i style="height:71%"></i><i style="height:48%"></i><i style="height:28%"></i><i style="height:21%"></i><i style="height:14%"></i><i style="height:30%"></i><i style="height:53%"></i><i style="height:37%"></i><i style="height:25%"></i><i style="height:15%"></i><i style="height:12%"></i><i style="height:17%"></i><i style="height:10%"></i><i style="height:6%"></i></div>
+ </div>
+</header>
+<div class="status"><p class="wrap"><strong>Приёмка не завершена.</strong> Для допуска нужны испытания с людьми, проверка Windows с NVDA и утверждённые данные.</p></div>
+<nav aria-label="Перейти к схеме" class="wrap jump">
+ <a href="#diagram"><span class="num">00</span> Зависимости</a>
+ <a href="#question"><span class="num">01</span> Вопрос</a>
+ <a href="#interrupt"><span class="num">02</span> Прерывание</a>
+ <a href="#language"><span class="num">03</span> Смена языка</a>
+ <a href="#publish"><span class="num">04</span> Обновление</a>
+</nav>
+<main class="wrap">
+<section class="sheet" id="diagram" aria-labelledby="map-title" tabindex="-1">
+ <div class="num kicker">00 &nbsp; Схема зависимостей</div>
+ <h2 id="map-title">Один компьютер на участке</h2>
+ <p class="lead">Верхний слой принимает действия посетителя и сотрудника. Ниже показаны три службы, которые вызывает приложение. Все модели и индексы находятся на этом же компьютере.</p>
+ <figure aria-labelledby="map-title">
+  <div class="platform">
+   <h3>Общее окно · <code>index.html</code></h3>
+   <p><strong>macOS arm64</strong><br><code>native/macos.c</code> запускает приложение. <code>Host.swift</code> показывает окно WKWebView и диалог выбора файлов.</p>
+   <p><strong>Windows x64</strong><br><code>native/launch.go</code> запускает встроенный Python. Модуль windows_entry.py проверяет .NET и WebView2. Окно и выбор файлов обслуживает pywebview.</p>
+  </div>
+  <div class="channel"><span class="down" aria-hidden="true">↓</span> События окна <span aria-hidden="true">·</span> состояние, текст и ошибки <span class="down" aria-hidden="true">↑</span></div>
+  <div class="hub">
+   <h3><code>app.py</code> · управление приложением</h3>
+   <p><code>App.event</code> отделяет режим сотрудника от сеанса посетителя.</p>
+   <p><code>session.py</code> · <code>Controller</code> управляет отменой и очередностью, <code>Dialogue</code> хранит контекст и позицию чтения.</p>
+  </div>
+  <ul class="branches" role="list" aria-label="Три зависимости приложения">
+   <li class="chain">
+    <div class="channel"><span class="down" aria-hidden="true">↓</span> Звук и команды</div>
+    <div class="layer">
+     <h3>Речь · <code>speech.py</code></h3>
+     <p><code>Voice</code> работает с устройствами через sounddevice. <code>voice_activation.py</code> сопоставляет короткие команды с локальными звуковыми шаблонами.</p>
+     <p><code>voice_worker.py</code> принимает аудио или текст через стандартные потоки дочернего процесса. <code>voice_vosk.py</code> распознаёт речь. При повторном распознавании названия статьи числа и отрицания должны совпадать. Для сравнительных проверок есть Whisper small.</p>
+     <p class="base"><b>Локальные голоса Piper</b><br>Қазақша · ISSAI high<br>Русский · Denis medium</p>
+    </div>
+   </li>
+   <li class="chain">
+    <div class="channel"><span class="down" aria-hidden="true">↓</span> Вопрос и тема</div>
+    <div class="layer">
+     <h3>Модель · <code>router.py</code></h3>
+     <p><code>Router.route</code> передаёт вопрос и краткую тему через стандартные потоки. Процесс <code>route</code> или <code>route.exe</code> использует llama.cpp.</p>
+     <p><code>native/route.cpp</code> и <code>native/win_route.c</code> выбирают одну из девяти меток A–I. Диалог проверяет соответствие вопроса и языка и учитывает оценку уверенности.</p>
+     <p class="base"><b>Qwen3-4B · Q4_K_M</b><br>Один токен для выбора действия. Тексты документов остаются в поисковом модуле.</p>
+    </div>
+   </li>
+   <li class="chain">
+    <div class="channel"><span class="down" aria-hidden="true">↓</span> Поиск и публикация</div>
+    <div class="layer">
+     <h3>Данные · <code>engine.py</code></h3>
+     <p><code>Index.answer</code> выбирает действующие материалы на языке сеанса. Адреса и списки берутся из записей справочника. Для поиска по тексту используются SQLite FTS5 и векторы MiniLM.</p>
+     <p><code>materials.py</code> разбирает файлы и проверяет пары. <code>Store</code> хранит версию данных вместе с индексом.</p>
+     <p class="base"><b>Раздельные базы SQLite</b><br>Учебная · 1 июня 2026 года<br>Рабочая · местная дата</p>
+    </div>
+   </li>
+  </ul>
+  <figcaption class="caption"><strong>Граница сети.</strong> На компьютере подготовки <code>scripts/get_law.py</code> получает официальные материалы. На участке сотрудник открывает локальные файлы. Для ответов приложению не нужен внешний сервер.</figcaption>
+ </figure>
+ <div class="meta">
+  <div><h3>Что остаётся в профиле</h3><p>Версии базы, параметры устройств, соль и результат хеширования пароля. При экспорте создаётся закрытый ключ издателя. Мастер <code>training.py</code> сохраняет версию формы, язык и оценки только с согласия участника.</p></div>
+  <div><h3>Что относится к сеансу</h3><p>Вопросы, распознанная речь и позиция чтения обрабатываются в памяти. F8 сбрасывает диалог и закрывает процесс модели. После двух минут простоя даётся 30 секунд на продление. Запись и чтение не прерываются таймером.</p></div>
+ </div>
+</section>
+<div class="prelude">
+ <h2>Четыре сценария</h2>
+ <p>Читайте сверху вниз. Стрелка ведёт от отправителя к получателю, пунктир показывает ответ. В узком окне шаги сразу раскрываются списком.</p>
+</div>
+<input type="checkbox" id="linear"><label for="linear">Показать все шаги списком</label>
+<section class="sheet flow" id="question" aria-labelledby="question-title" tabindex="-1">
+ <div class="num kicker">01 &nbsp; Последовательность</div>
+ <h2 id="question-title">Вопрос и ответ с источником</h2>
+ <p class="lead">Посетитель уже выбрал язык. Для обычного вопроса диалог обращается к модели. Повтор, помощь и запрос источника могут выполняться сразу средствами приложения.</p>
+ <figure aria-labelledby="question-title">
+  <div class="chart">
+   <div class="actors" aria-hidden="true">
+    <div>Посетитель<small>Микрофон</small></div>
+    <div>Сеанс<small>Controller</small></div>
+    <div>Речь<small>Voice</small></div>
+    <div>Модель<small>Router</small></div>
+    <div>Поиск<small>Index</small></div>
+   </div>
+   <ol class="steps" role="list">
+    <li style="--l:10%;--w:20%;--mid:20%;--size:34%">
+     <span class="count" aria-hidden="true">01</span><span class="message"><span class="route">Посетитель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сеанс. </span>Пробел в окне</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:30%;--w:20%;--mid:40%;--size:34%">
+     <span class="count" aria-hidden="true">02</span><span class="message"><span class="route">Сеанс <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Начать запись после сигнала</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:10%;--w:40%;--mid:30%;--size:54%">
+     <span class="count" aria-hidden="true">03</span><span class="message"><span class="route">Посетитель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>«Кто выдаёт наушники?»</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:30%;--w:20%;--mid:40%;--size:34%">
+     <span class="count" aria-hidden="true">04</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сеанс. </span>Текст и признак сомнительного числа</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:30%;--w:40%;--mid:50%;--size:54%">
+     <span class="count" aria-hidden="true">05</span><span class="message"><span class="route">Сеанс <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Модель. </span>Вопрос и тема последней реплики</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:30%;--w:40%;--mid:50%;--size:54%">
+     <span class="count" aria-hidden="true">06</span><span class="message"><span class="route">Модель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сеанс. </span>Действие и уверенность</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:30%;--w:60%;--mid:60%;--size:63%">
+     <span class="count" aria-hidden="true">07</span><span class="message"><span class="route">Сеанс <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Поиск. </span>Поиск с учётом языка, даты и контекста</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:30%;--w:60%;--mid:60%;--size:63%">
+     <span class="count" aria-hidden="true">08</span><span class="message"><span class="route">Поиск <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сеанс. </span>Ответ FAQ и ссылка на пункт учебной памятки</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:30%;--w:20%;--mid:40%;--size:34%">
+     <span class="count" aria-hidden="true">09</span><span class="message"><span class="route">Сеанс <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Подготовить произношение и озвучить</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:40%;--mid:30%;--size:54%">
+     <span class="count" aria-hidden="true">10</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Посетитель. </span>Ответ в наушниках на языке сеанса</span><span class="bar" aria-hidden="true"></span>
+    </li>
+   </ol>
+  </div>
+  <figcaption class="note warn"><strong>Если данных недостаточно</strong><span>При сомнительном числе контроллер просит назвать его словами. При совпадении номеров участков поиск уточняет город. Если нет подходящего источника, приложение сообщает об ограничении. Для учебного примера F6 называет статью 2-1, пункт 1.</span></figcaption>
+ </figure>
+ <div class="end"><code>voice_worker.py · Dialogue.respond · Index.answer · voice_text.py</code> <a href="#top">К началу ↑</a></div>
+</section>
+<section class="sheet flow" id="interrupt" aria-labelledby="interrupt-title" tabindex="-1">
+ <div class="num kicker">02 &nbsp; Последовательность</div>
+ <h2 id="interrupt-title">Прервать чтение и задать вопрос</h2>
+ <p class="lead">Пример показывает, как пробел останавливает звучащую реплику. Отмена действует и на обработку запроса. У новой операции свой сигнал отмены.</p>
+ <figure aria-labelledby="interrupt-title">
+  <div class="chart">
+   <div class="actors" aria-hidden="true">
+    <div>Посетитель<small>Наушники</small></div>
+    <div>Окно<small>index.html</small></div>
+    <div>Сеанс<small>Controller</small></div>
+    <div>Речь<small>Voice</small></div>
+    <div>Синтез<small>voice_worker</small></div>
+   </div>
+   <ol class="steps" role="list">
+    <li style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">01</span><span class="message"><span class="route">Сеанс <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Озвучить фрагмент</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:70%;--w:20%;--mid:80%;--size:34%">
+     <span class="count" aria-hidden="true">02</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Синтез. </span>Текст, темп и язык</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:70%;--w:20%;--mid:80%;--size:34%">
+     <span class="count" aria-hidden="true">03</span><span class="message"><span class="route">Синтез <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Звуковые отсчёты</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:60%;--mid:40%;--size:63%">
+     <span class="count" aria-hidden="true">04</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Посетитель. </span>Звучит текущий фрагмент</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:10%;--w:20%;--mid:20%;--size:34%">
+     <span class="count" aria-hidden="true">05</span><span class="message"><span class="route">Посетитель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Окно. </span>Пробел во время чтения</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:30%;--w:20%;--mid:40%;--size:34%">
+     <span class="count" aria-hidden="true">06</span><span class="message"><span class="route">Окно <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сеанс. </span>Новый вопрос без текста</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">07</span><span class="message"><span class="route">Сеанс <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Отменить операцию и остановить звук</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:70%;--w:20%;--mid:80%;--size:34%">
+     <span class="count" aria-hidden="true">08</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Синтез. </span>Завершить занятый процесс при необходимости</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">09</span><span class="message"><span class="route">Сеанс <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Открыть новую запись</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:60%;--mid:40%;--size:63%">
+     <span class="count" aria-hidden="true">10</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Посетитель. </span>Сигнал готовности</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:10%;--w:60%;--mid:40%;--size:63%">
+     <span class="count" aria-hidden="true">11</span><span class="message"><span class="route">Посетитель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Следующий вопрос</span><span class="bar" aria-hidden="true"></span>
+    </li>
+   </ol>
+  </div>
+  <figcaption class="note"><strong>Прерывание голосом</strong><span>При включённой функции Voice._interrupt сравнивает микрофонный сигнал с проигрываемым звуком и проверяет короткую команду, например «Стоп» или «<span lang="kk-KZ">Тоқта</span>». Обработчик запускает ту же операцию. Esc отменяет без записи, F3 продолжает с незавершённого фрагмента.</span></figcaption>
+ </figure>
+ <div class="end"><code>Controller.start · Voice.stop · Voice._play · Voice._interrupt</code> <a href="#top">К началу ↑</a></div>
+</section>
+<section class="sheet flow" id="language" aria-labelledby="language-title" tabindex="-1">
+ <div class="num kicker">03 &nbsp; Последовательность</div>
+ <h2 id="language-title">Сменить язык во время чтения</h2>
+ <p class="lead">В примере пользователь меняет русский на казахский при чтении списка. Для обратного перехода действует тот же порядок. Клавиши 1 и 2 позволяют обойти распознавание команды.</p>
+ <figure aria-labelledby="language-title">
+  <div class="chart">
+   <div class="actors" aria-hidden="true">
+    <div>Посетитель<small>Голос / клавиши</small></div>
+    <div>Речь<small>Voice</small></div>
+    <div>Диалог<small>Dialogue</small></div>
+    <div>Поиск<small>Index</small></div>
+    <div>Окно<small>index.html</small></div>
+   </div>
+   <ol class="steps" role="list">
+    <li style="--l:10%;--w:20%;--mid:20%;--size:34%">
+     <span class="count" aria-hidden="true">01</span><span class="message"><span class="route">Посетитель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>«<span lang="kk-KZ">Қазақша жауап беріңіз</span>»</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="reply" style="--l:30%;--w:20%;--mid:40%;--size:34%">
+     <span class="count" aria-hidden="true">02</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Диалог. </span>Распознанная команда</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">03</span><span class="message"><span class="route">Диалог <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Поиск. </span>Предыдущий ответ и новый язык kk</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">04</span><span class="message"><span class="route">Поиск <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Диалог. </span>Парная запись, ключи строк и источник</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:50%;--w:40%;--mid:70%;--size:54%">
+     <span class="count" aria-hidden="true">05</span><span class="message"><span class="route">Диалог <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Окно. </span>Смена подписей и языка окна на kk-KZ</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back" style="--l:30%;--w:20%;--mid:40%;--size:34%">
+     <span class="count" aria-hidden="true">06</span><span class="message"><span class="route">Диалог <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Подтверждение голосом ISSAI</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:20%;--mid:20%;--size:34%">
+     <span class="count" aria-hidden="true">07</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Посетитель. </span>Приглашение на казахском</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:10%;--w:40%;--mid:30%;--size:54%">
+     <span class="count" aria-hidden="true">08</span><span class="message"><span class="route">Посетитель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Диалог. </span>F3 для продолжения</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back" style="--l:30%;--w:20%;--mid:40%;--size:34%">
+     <span class="count" aria-hidden="true">09</span><span class="message"><span class="route">Диалог <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Речь. </span>Фрагменты с сохранённой позиции</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:20%;--mid:20%;--size:34%">
+     <span class="count" aria-hidden="true">10</span><span class="message"><span class="route">Речь <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Посетитель. </span>Продолжение списка</span><span class="bar" aria-hidden="true"></span>
+    </li>
+   </ol>
+  </div>
+  <figcaption class="note"><strong>Если пара не совпала</strong><span>Dialogue.switch сверяет код пары и последовательность ключей. Если утверждённая версия недоступна, диалог очищает предыдущий ответ и сообщает об этом на выбранном языке. Для связанного списка сохраняется позиция. При разной длине текста позиция ограничена числом новых фрагментов.</span></figcaption>
+ </figure>
+ <div class="end"><code>voice_worker.switch · Dialogue.switch · Index.answer · localize</code> <a href="#top">К началу ↑</a></div>
+</section>
+<section class="sheet flow" id="publish" aria-labelledby="publish-title" tabindex="-1">
+ <div class="num kicker">04 &nbsp; Последовательность</div>
+ <h2 id="publish-title">Перенести и опубликовать базу</h2>
+ <p class="lead">На компьютере подготовки сотрудник сверяет материалы, утверждает версию и экспортирует её. На участке получатель проверяет подписанный файл без доступа к сети.</p>
+ <figure aria-labelledby="publish-title">
+  <div class="chart">
+   <div class="actors" aria-hidden="true">
+    <div>Сотрудник<small>Проверка</small></div>
+    <div>Издатель<small>Подготовка</small></div>
+    <div>Окно и база<small>App.event</small></div>
+    <div>Проверки<small>materials.py</small></div>
+    <div>Хранилище<small>SQLite</small></div>
+   </div>
+   <ol class="steps" role="list">
+    <li style="--l:10%;--w:20%;--mid:20%;--size:34%">
+     <span class="count" aria-hidden="true">01</span><span class="message"><span class="route">Сотрудник <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Издатель. </span>Сверить версии и запросить экспорт</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:20%;--mid:20%;--size:34%">
+     <span class="count" aria-hidden="true">02</span><span class="message"><span class="route">Издатель <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сотрудник. </span>Подписанный JSON, отпечаток отдельным путём</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:10%;--w:40%;--mid:30%;--size:54%">
+     <span class="count" aria-hidden="true">03</span><span class="message"><span class="route">Сотрудник <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Окно и база. </span>Войти и открыть файл в том же режиме</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">04</span><span class="message"><span class="route">Окно и база <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Проверки. </span>Проверить режим, SHA-256 ключа и подпись Ed25519</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">05</span><span class="message"><span class="route">Проверки <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Окно и база. </span>Проверенная структура данных</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:40%;--mid:30%;--size:54%">
+     <span class="count" aria-hidden="true">06</span><span class="message"><span class="route">Окно и база <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сотрудник. </span>Черновик и расхождения RU / KK</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:10%;--w:40%;--mid:30%;--size:54%">
+     <span class="count" aria-hidden="true">07</span><span class="message"><span class="route">Сотрудник <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Окно и база. </span>Сверить сроки, источники, пары и утвердить</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">08</span><span class="message"><span class="route">Окно и база <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Проверки. </span>Проверить рабочую базу</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:50%;--w:20%;--mid:60%;--size:34%">
+     <span class="count" aria-hidden="true">09</span><span class="message"><span class="route">Проверки <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Окно и база. </span>Допуск к построению индекса</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li style="--l:50%;--w:40%;--mid:70%;--size:54%">
+     <span class="count" aria-hidden="true">10</span><span class="message"><span class="route">Окно и база <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Хранилище. </span>Построить индекс и записать снимок через Store.publish</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:50%;--w:40%;--mid:70%;--size:54%">
+     <span class="count" aria-hidden="true">11</span><span class="message"><span class="route">Хранилище <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Окно и база. </span>Фиксация транзакции и номер версии</span><span class="bar" aria-hidden="true"></span>
+    </li>
+    <li class="back reply" style="--l:10%;--w:40%;--mid:30%;--size:54%">
+     <span class="count" aria-hidden="true">12</span><span class="message"><span class="route">Окно и база <span aria-hidden="true">→</span> <span class="reader">передаёт сообщение. Получатель — </span>Сотрудник. </span>Сообщение о публикации</span><span class="bar" aria-hidden="true"></span>
+    </li>
+   </ol>
+  </div>
+  <figcaption class="note warn"><strong>Если проверка не прошла</strong><span>Подпись подтверждает происхождение, актуальность проверяет сотрудник. Изменённый источник отправляет связанные FAQ на пересмотр. Ошибка записи откатывает транзакцию. Для возврата к предыдущей базе сотрудник открывает её как черновик и заново утверждает публикацию.</span></figcaption>
+ </figure>
+ <div class="end"><code>export_bundle · import_bundle · check_work · Index · Store.publish</code> <a href="#top">К началу ↑</a></div>
+</section>
+</main>
+<footer class="wrap">
+ <p><strong>Диагностика.</strong> <code>models.py</code> сверяет веса с реестром. <code>checks.py</code> проверяет комплект на учебных примерах. При сбое речи предусмотрены сообщения <code>emergency.wav</code>. Если звука нет, сотрудник проверяет устройства и доступ к микрофону. F10 открывает текстовый ввод.</p>
+</footer>
+</body>
+</html>

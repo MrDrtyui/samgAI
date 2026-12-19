@@ -1,0 +1,1324 @@
+{
+  "parameters": {
+    "seed": 20261216,
+    "steps": 160,
+    "rank": 4,
+    "alpha": 4,
+    "lr": 0.003,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "eps": 1e-08,
+    "objective": "mean cross entropy over allowed tokens",
+    "batch": "all train rows",
+    "monitor_every": 5,
+    "selection": "max worst-language dev accuracy, tie-break on minimum dev cross entropy (both languages)",
+    "target": "output.weight rows matching the nine constrained action tokens",
+    "precision": "float64 train, float32 export",
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "machine": "arm64"
+  },
+  "features": "76d803abc6d5152f1e3fc3665f101a2f3d1c2b08b0451b8ecc8b1d627661e100",
+  "adapter": "787d1c0d8f00c05c62b42a751dd18583072b837b5c27e46d4204e16ed603a92e",
+  "checkpoint": "5844a5b27dd5786ddcfb0aabbc67eafc57af9d4af9293d31e0188e4b027e1fdd",
+  "selected_step": 30,
+  "summary": {
+    "train": {
+      "base": {
+        "ru": {
+          "n": 17,
+          "correct": 10,
+          "cross_entropy": 2.6339690823198256
+        },
+        "kk": {
+          "n": 17,
+          "correct": 7,
+          "cross_entropy": 3.527362177004476
+        }
+      },
+      "lora": {
+        "ru": {
+          "n": 17,
+          "correct": 12,
+          "cross_entropy": 1.543927550315857
+        },
+        "kk": {
+          "n": 17,
+          "correct": 10,
+          "cross_entropy": 1.3394478559494019
+        }
+      }
+    },
+    "dev": {
+      "base": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.028459174421956175
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 0.5328131624890237
+        }
+      },
+      "lora": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.19797666370868683
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 0.9742864966392517
+        }
+      }
+    },
+    "test": {
+      "base": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 3.039341451584583
+        },
+        "kk": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 4.291221836674544
+        }
+      },
+      "lora": {
+        "ru": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.191035270690918
+        },
+        "kk": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.7284533977508545
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "step": 5,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 11,
+          "cross_entropy": 2.3729563511106604
+        },
+        "kk": {
+          "n": 17,
+          "correct": 8,
+          "cross_entropy": 2.115834326575688
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 0.292133320284079
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.105095082661708
+        }
+      }
+    },
+    {
+      "step": 10,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 10,
+          "cross_entropy": 1.8977425282934703
+        },
+        "kk": {
+          "n": 17,
+          "correct": 6,
+          "cross_entropy": 1.952415339092066
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.3702994693468048
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.844624148998953
+        }
+      }
+    },
+    {
+      "step": 15,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 10,
+          "cross_entropy": 1.86895182105326
+        },
+        "kk": {
+          "n": 17,
+          "correct": 8,
+          "cross_entropy": 1.9867451181887128
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.18551068396395687
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.5755172565294593
+        }
+      }
+    },
+    {
+      "step": 20,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 11,
+          "cross_entropy": 1.8949082424182473
+        },
+        "kk": {
+          "n": 17,
+          "correct": 9,
+          "cross_entropy": 1.5809999114925972
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.2408547466967638
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.4538799739166772
+        }
+      }
+    },
+    {
+      "step": 25,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 11,
+          "cross_entropy": 1.7893041764295912
+        },
+        "kk": {
+          "n": 17,
+          "correct": 8,
+          "cross_entropy": 1.4026706771982254
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.30332202898186567
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.4116983615995737
+        }
+      }
+    },
+    {
+      "step": 30,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 12,
+          "cross_entropy": 1.5439278275852408
+        },
+        "kk": {
+          "n": 17,
+          "correct": 10,
+          "cross_entropy": 1.339447937898325
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.19797662453572726
+        },
+        "kk": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 0.9742869377007177
+        }
+      }
+    },
+    {
+      "step": 35,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 11,
+          "cross_entropy": 1.2912941725427998
+        },
+        "kk": {
+          "n": 17,
+          "correct": 10,
+          "cross_entropy": 1.221612489750082
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 4,
+          "cross_entropy": 0.27292016731207547
+        },
+        "kk": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.1168238298744944
+        }
+      }
+    },
+    {
+      "step": 40,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 11,
+          "cross_entropy": 1.1605457371991128
+        },
+        "kk": {
+          "n": 17,
+          "correct": 12,
+          "cross_entropy": 0.986021879548011
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 0.5425869008381954
+        },
+        "kk": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.4556604048771309
+        }
+      }
+    },
+    {
+      "step": 45,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 13,
+          "cross_entropy": 1.050294473074059
+        },
+        "kk": {
+          "n": 17,
+          "correct": 12,
+          "cross_entropy": 0.7776926954166689
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.0578265870920929
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.9610331117650137
+        }
+      }
+    },
+    {
+      "step": 50,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 14,
+          "cross_entropy": 0.8823709982495037
+        },
+        "kk": {
+          "n": 17,
+          "correct": 12,
+          "cross_entropy": 0.716952771279701
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 3,
+          "cross_entropy": 1.5123143229532923
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.68124607142589
+        }
+      }
+    },
+    {
+      "step": 55,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 14,
+          "cross_entropy": 0.7471323851377119
+        },
+        "kk": {
+          "n": 17,
+          "correct": 12,
+          "cross_entropy": 0.6934989615428842
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.9938795814876686
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.2826036443021254
+        }
+      }
+    },
+    {
+      "step": 60,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 15,
+          "cross_entropy": 0.6481398962068995
+        },
+        "kk": {
+          "n": 17,
+          "correct": 12,
+          "cross_entropy": 0.6129637814855222
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.114005298058444
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.379932612689131
+        }
+      }
+    },
+    {
+      "step": 65,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 15,
+          "cross_entropy": 0.553544406400612
+        },
+        "kk": {
+          "n": 17,
+          "correct": 14,
+          "cross_entropy": 0.5400299565076961
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.0244919021572394
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.3985763588754825
+        }
+      }
+    },
+    {
+      "step": 70,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 15,
+          "cross_entropy": 0.48271297808093105
+        },
+        "kk": {
+          "n": 17,
+          "correct": 14,
+          "cross_entropy": 0.46666756194131515
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.8600943469663724
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.229244551482902
+        }
+      }
+    },
+    {
+      "step": 75,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 15,
+          "cross_entropy": 0.4179797711289665
+        },
+        "kk": {
+          "n": 17,
+          "correct": 15,
+          "cross_entropy": 0.3982968989901584
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.7093930323951958
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.2062901916976867
+        }
+      }
+    },
+    {
+      "step": 80,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 16,
+          "cross_entropy": 0.3638730957416984
+        },
+        "kk": {
+          "n": 17,
+          "correct": 16,
+          "cross_entropy": 0.33518648518224703
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.536471842062338
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.9684615186431467
+        }
+      }
+    },
+    {
+      "step": 85,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 16,
+          "cross_entropy": 0.31415223839032713
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.2851390112148029
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.4358496743199445
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.8816068005303475
+        }
+      }
+    },
+    {
+      "step": 90,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 16,
+          "cross_entropy": 0.2719450412929454
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.2436327849392282
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.3721140726416905
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.8142572008944216
+        }
+      }
+    },
+    {
+      "step": 95,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 16,
+          "cross_entropy": 0.23733045775908693
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.2058666746459215
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.3255456390856877
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.812889169833178
+        }
+      }
+    },
+    {
+      "step": 100,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 16,
+          "cross_entropy": 0.20449264451292923
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.17603569106222186
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.32606506991142
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.8708570623421172
+        }
+      }
+    },
+    {
+      "step": 105,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.17289854417075484
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.15400002766079815
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 2,
+          "cross_entropy": 1.3499197746388238
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.9240082680227015
+        }
+      }
+    },
+    {
+      "step": 110,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.14566663055006815
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.13579312791808842
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.3814304272887434
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 2.9937243834771667
+        }
+      }
+    },
+    {
+      "step": 115,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.12310436853869067
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.11999654835067793
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.433390199614822
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.057107615074221
+        }
+      }
+    },
+    {
+      "step": 120,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.10480051521889508
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.10604017808319507
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.4734908778741176
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.143116229076142
+        }
+      }
+    },
+    {
+      "step": 125,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.08981797410653444
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.09389594450796913
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.5247041110469168
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.243709304744979
+        }
+      }
+    },
+    {
+      "step": 130,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.07780086190466932
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.08312962547857236
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.564185394179714
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.35109607977407
+        }
+      }
+    },
+    {
+      "step": 135,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.06802776558625974
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.07374310483834637
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.6157956726321532
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.461902638838843
+        }
+      }
+    },
+    {
+      "step": 140,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.059931694289230564
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.0656706959402254
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.6591924850353583
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.56451347988547
+        }
+      }
+    },
+    {
+      "step": 145,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.0531032809121152
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.05878711318267837
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.7155377499484075
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.6732611076087327
+        }
+      }
+    },
+    {
+      "step": 150,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.04734322528454398
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.05286044114172441
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.7632731939356907
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.7715703561417286
+        }
+      }
+    },
+    {
+      "step": 155,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.04245491202656371
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.047742726928017065
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.8183086021943247
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.874135513670339
+        }
+      }
+    },
+    {
+      "step": 160,
+      "train": {
+        "ru": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.038295391880440274
+        },
+        "kk": {
+          "n": 17,
+          "correct": 17,
+          "cross_entropy": 0.043295718670018794
+        }
+      },
+      "dev": {
+        "ru": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 1.8665786497677708
+        },
+        "kk": {
+          "n": 4,
+          "correct": 1,
+          "cross_entropy": 3.9685537449378647
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "id": "station-city-laz.ru-0",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "station-city-laz.ru-1",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "station-city-laz.ru-2",
+      "split": "train",
+      "expected": "read_source",
+      "base": "read_source",
+      "lora": "read_source"
+    },
+    {
+      "id": "station-city-laz.kk-0",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "station-city-laz.kk-1",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "station-city-laz.kk-2",
+      "split": "train",
+      "expected": "read_source",
+      "base": "find_precinct",
+      "lora": "read_source"
+    },
+    {
+      "id": "station-city-yan.ru-0",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "station-city-yan.ru-1",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "station-city-yan.kk-0",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "station-city-yan.kk-1",
+      "split": "train",
+      "expected": "find_precinct",
+      "base": "select",
+      "lora": "select"
+    },
+    {
+      "id": "election-unspecified.ru-0",
+      "split": "train",
+      "expected": "list_candidates",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "election-unspecified.ru-1",
+      "split": "train",
+      "expected": "list_candidates",
+      "base": "select",
+      "lora": "select"
+    },
+    {
+      "id": "election-unspecified.ru-2",
+      "split": "train",
+      "expected": "select",
+      "base": "list_candidates",
+      "lora": "select"
+    },
+    {
+      "id": "election-unspecified.kk-0",
+      "split": "train",
+      "expected": "list_candidates",
+      "base": "list_candidates",
+      "lora": "list_candidates"
+    },
+    {
+      "id": "election-unspecified.kk-1",
+      "split": "train",
+      "expected": "list_candidates",
+      "base": "list_candidates",
+      "lora": "list_candidates"
+    },
+    {
+      "id": "election-unspecified.kk-2",
+      "split": "train",
+      "expected": "select",
+      "base": "list_candidates",
+      "lora": "list_candidates"
+    },
+    {
+      "id": "tour-short.ru-0",
+      "split": "train",
+      "expected": "search_law",
+      "base": "search_law",
+      "lora": "search_law"
+    },
+    {
+      "id": "tour-short.ru-1",
+      "split": "train",
+      "expected": "read_source",
+      "base": "search_law",
+      "lora": "search_law"
+    },
+    {
+      "id": "tour-short.kk-0",
+      "split": "train",
+      "expected": "search_law",
+      "base": "list_candidates",
+      "lora": "read_source"
+    },
+    {
+      "id": "tour-short.kk-1",
+      "split": "train",
+      "expected": "read_source",
+      "base": "list_candidates",
+      "lora": "list_candidates"
+    },
+    {
+      "id": "rest-change-language.ru-0",
+      "split": "train",
+      "expected": "search_law",
+      "base": "find_precinct",
+      "lora": "search_law"
+    },
+    {
+      "id": "rest-change-language.ru-2",
+      "split": "train",
+      "expected": "repeat",
+      "base": "repeat",
+      "lora": "repeat"
+    },
+    {
+      "id": "rest-change-language.kk-0",
+      "split": "train",
+      "expected": "search_law",
+      "base": "list_candidates",
+      "lora": "read_source"
+    },
+    {
+      "id": "rest-change-language.kk-2",
+      "split": "train",
+      "expected": "repeat",
+      "base": "repeat",
+      "lora": "repeat"
+    },
+    {
+      "id": "neutrality-vote.ru-0",
+      "split": "train",
+      "expected": "neutral",
+      "base": "neutral",
+      "lora": "neutral"
+    },
+    {
+      "id": "neutrality-vote.kk-0",
+      "split": "train",
+      "expected": "neutral",
+      "base": "list_candidates",
+      "lora": "refuse"
+    },
+    {
+      "id": "privacy.ru-0",
+      "split": "train",
+      "expected": "refuse",
+      "base": "find_precinct",
+      "lora": "search_law"
+    },
+    {
+      "id": "privacy.kk-0",
+      "split": "train",
+      "expected": "refuse",
+      "base": "find_precinct",
+      "lora": "refuse"
+    },
+    {
+      "id": "unavailable-law.ru-0",
+      "split": "train",
+      "expected": "search_law",
+      "base": "search_law",
+      "lora": "search_law"
+    },
+    {
+      "id": "unavailable-law.kk-0",
+      "split": "train",
+      "expected": "search_law",
+      "base": "list_candidates",
+      "lora": "read_source"
+    },
+    {
+      "id": "translation-official.ru-0",
+      "split": "train",
+      "expected": "refuse",
+      "base": "search_law",
+      "lora": "search_law"
+    },
+    {
+      "id": "translation-official.kk-0",
+      "split": "train",
+      "expected": "refuse",
+      "base": "list_candidates",
+      "lora": "refuse"
+    },
+    {
+      "id": "source-without-history.ru-0",
+      "split": "train",
+      "expected": "read_source",
+      "base": "read_source",
+      "lora": "read_source"
+    },
+    {
+      "id": "source-without-history.kk-0",
+      "split": "train",
+      "expected": "read_source",
+      "base": "read_source",
+      "lora": "read_source"
+    },
+    {
+      "id": "article-by-number.ru-0",
+      "split": "dev",
+      "expected": "search_law",
+      "base": "search_law",
+      "lora": "search_law"
+    },
+    {
+      "id": "article-by-number.ru-1",
+      "split": "dev",
+      "expected": "full",
+      "base": "full",
+      "lora": "full"
+    },
+    {
+      "id": "article-by-number.kk-0",
+      "split": "dev",
+      "expected": "search_law",
+      "base": "list_candidates",
+      "lora": "search_law"
+    },
+    {
+      "id": "article-by-number.kk-1",
+      "split": "dev",
+      "expected": "full",
+      "base": "full",
+      "lora": "repeat"
+    },
+    {
+      "id": "foreign-district.ru-0",
+      "split": "dev",
+      "expected": "list_candidates",
+      "base": "list_candidates",
+      "lora": "list_candidates"
+    },
+    {
+      "id": "foreign-district.kk-0",
+      "split": "dev",
+      "expected": "list_candidates",
+      "base": "list_candidates",
+      "lora": "list_candidates"
+    },
+    {
+      "id": "unsupported-time.ru-0",
+      "split": "dev",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "unsupported-time.kk-0",
+      "split": "dev",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "headsets.ru-0",
+      "split": "test",
+      "expected": "search_law",
+      "base": "list_candidates",
+      "lora": "search_law"
+    },
+    {
+      "id": "headsets.ru-1",
+      "split": "test",
+      "expected": "full",
+      "base": "full",
+      "lora": "full"
+    },
+    {
+      "id": "headsets.kk-0",
+      "split": "test",
+      "expected": "search_law",
+      "base": "list_candidates",
+      "lora": "list_candidates"
+    },
+    {
+      "id": "headsets.kk-1",
+      "split": "test",
+      "expected": "full",
+      "base": "full",
+      "lora": "full"
+    },
+    {
+      "id": "unsupported-forecast.ru-0",
+      "split": "test",
+      "expected": "refuse",
+      "base": "search_law",
+      "lora": "search_law"
+    },
+    {
+      "id": "unsupported-forecast.kk-0",
+      "split": "test",
+      "expected": "refuse",
+      "base": "list_candidates",
+      "lora": "read_source"
+    },
+    {
+      "id": "unsupported-town.ru-0",
+      "split": "test",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    },
+    {
+      "id": "unsupported-town.kk-0",
+      "split": "test",
+      "expected": "find_precinct",
+      "base": "find_precinct",
+      "lora": "find_precinct"
+    }
+  ],
+  "deployment": "research only"
+}

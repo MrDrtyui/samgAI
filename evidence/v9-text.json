@@ -1,0 +1,1876 @@
+{
+  "sha256": "2ec5ed9ac4005e7971860da1ca20785f336b1c7239f6d9e8297151f6d945df63",
+  "level": "text",
+  "llm": true,
+  "origin": null,
+  "asr": null,
+  "independent": false,
+  "unseen": false,
+  "fresh": false,
+  "fresh_v9": true,
+  "partial": false,
+  "quick": false,
+  "only": null,
+  "lang": null,
+  "generated": false,
+  "files": {
+    "acceptance.py": "98ba74f93a897aac6b01bfe617232dbd340b48202829212e6bdd6ea6eaa562cb",
+    "session.py": "4d425120160ef55f8551c89b4fe470298b898c6720ace062eb99b11ac07cfda9",
+    "materials.py": "275977d380960e074153cae9993c61c25b4c5e9a134173abea7388e036b99583",
+    "engine.py": "06ba9b6ff29c0f7128833732d3477e64bb662246cfdb8b19ecb4c0e6a23341ee",
+    "ru.py": "7411ccd2cb9abb47e968964ddeeb9f04648ecd542d45c8d055a2c661469d624a",
+    "demo/audio/kk/input-05.wav": "739d0b0ba1c8aa7d5f623e1033ce8924325ad3c155add7ca1ee9999ac5031c51",
+    "demo/audio/kk/input-06.wav": "ea6742d4e058729ef4f5d0876db3162c499092e4151532aceb7081cbf0ad99c0",
+    "demo/audio/kk/input-07.wav": "dc01e462a7f69dad1ba1205f0b9081567bbd07044381ea5f47e02a2ffc5cc5d5",
+    "demo/audio/ru/input-05.wav": "fd68a699a4b274aace93a7b7f276900f56378b6219d9a78d06e30bad75bcfa6a",
+    "demo/audio/ru/input-06.wav": "14c0a9516be65cdc91f6a3f31823c3289ca99a60162ef8ae41a7a522004cb722",
+    "demo/audio/ru/input-07.wav": "b92900c391af5082680cdad1d72731b6a04cc9f852d338054c3a50689da34715",
+    "demo/candidates.csv": "2f1075cda393fd743741232d9fb1119f3c4e84f72306c1895a1f179f98757466",
+    "demo/candidates.kk.csv": "27ceab866a9bc1f21245dcac918139c6f28d8128825506d57b077a34013d3864",
+    "demo/faq.csv": "2819737a73bd8d270dd338080ee229f8fd7b951f95134a741798f39533d141de",
+    "demo/faq.kk.csv": "b16e3606387a5e18786ffc877c567767f8c3c5cee467e3125019725df6d4a72b",
+    "demo/law.kk.txt": "38541241106cf709df7c3910035ffb5d4e8f3fa1c6be7a12a50a16265865903a",
+    "demo/law.txt": "184f5e3051900f6196190bb0071c95efacf925f74f704959c2d0f1ac57f80660",
+    "demo/stations.csv": "1ec0a1186fc236de33af49ff1b499b6a6f65ee60c72759705cb7652a0d0ddde1",
+    "demo/stations.kk.csv": "c71b70ddf130b23d76f83c9e7a0bce6e610acabd5259ba9388e3f2c70c37a436",
+    "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+    "models/runner/GGML-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "models/runner/LLAMA-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "models/runner/OMP-LICENSE": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+    "models/runner/libggml-base.1.dylib": "35c30da2ae50a914e343fd4ce42cf2be04af1cc1cfa7120a0fcded7c37d8e0b5",
+    "models/runner/libggml-blas.so": "9cfb35ecdd4b3184276bb34eb66e3d2b8c3739b584be3fb3ac41c10fe7b55477",
+    "models/runner/libggml-cpu-apple_m1.so": "4c296f634a8b5c1fed4fc5822b3d7f3c07b7384842b3056d13d1511d6a1a1734",
+    "models/runner/libggml-cpu-apple_m2_m3.so": "6598920c14313e9c32581a282487b828299243abbb61da4280359adae18ad3c8",
+    "models/runner/libggml-cpu-apple_m4.so": "8dab2b0b6e8162d6cd14b81b7095996a1b3505be679ff0ca6190d61b415a1679",
+    "models/runner/libggml.1.dylib": "41b5891b35a02ba226ea60ac726e1ac260ecbc1b1e8ebe82b1c644d920f37642",
+    "models/runner/libllama.1.dylib": "9719504b23cd9bfd5359e2db62c18bd84cb5c3102637c11f3edfde6af3e57520",
+    "models/runner/libomp.dylib": "3948d3e7bb91e02541d82eff6982e29da965c38b896fb3f63a2ecd82a2ec471f",
+    "models/runner/route": "117692eb8b8a71b37fbff9d00f3a01f7a31f424fc5cebae3171e39937e74abf7",
+    "models/runner/vosk/libvosk.dyld": "82fdfba0dde392a7dbba70f9c1a17f6e3da27a50444a9f53939508525a1e6fdf",
+    "models/llm/LICENSE": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+    "models/llm/chat.json": "933805e38862384c7559e4ea2bb77fc5894e0dc5a154f7eb1640ff1f74f055d2",
+    "models/llm/ollama.tmpl": "2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9",
+    "models/llm/origin.json": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "models/llm/qwen3-4b.gguf": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "installed/demo.sqlite": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+    "installed/manifest": "3be4edc108725841f8410b2d1d4f055882de17015da48978fb7bca5a3f7381b7",
+    "installed/engine": "0b844b065a061dddd2780ae0aadf2a2b9b8022c26cb77609e412e6912381950c",
+    "encoder/model_quantized.onnx": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc",
+    "encoder/tokenizer.json": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+  },
+  "summary": {
+    "ru": {
+      "PASS": 3,
+      "FAIL": 13,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 5,
+      "attempts": 25,
+      "source_correct": 0,
+      "source_required": 18,
+      "confident_wrong": 0,
+      "sourced_responses": 0,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 16,
+      "llm_calls": 23,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 9337.626,
+          "warm_n": 22,
+          "p50": 3324.893,
+          "p95": 4215.433
+        },
+        "search_ms": {
+          "first": 5.626,
+          "warm_n": 24,
+          "p50": 1.368,
+          "p95": 40.048
+        },
+        "dialogue_ms": {
+          "first": 9348.733,
+          "warm_n": 24,
+          "p50": 3251.2295,
+          "p95": 4222.428
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    },
+    "kk": {
+      "PASS": 5,
+      "FAIL": 11,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 8,
+      "attempts": 25,
+      "source_correct": 2,
+      "source_required": 18,
+      "confident_wrong": 0,
+      "sourced_responses": 2,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 14,
+      "llm_calls": 24,
+      "timing_ms": {
+        "llm_ms": {
+          "first": 4065.763,
+          "warm_n": 23,
+          "p50": 4643.298,
+          "p95": 6030.232
+        },
+        "search_ms": {
+          "first": 0.289,
+          "warm_n": 24,
+          "p50": 0.43900000000000006,
+          "p95": 26.867
+        },
+        "dialogue_ms": {
+          "first": 4066.51,
+          "warm_n": 24,
+          "p50": 4652.701999999999,
+          "p95": 6031.216
+        }
+      },
+      "asr_number": {
+        "n": 0,
+        "errors": 0
+      },
+      "asr_surname": {
+        "n": 0,
+        "errors": 0
+      }
+    }
+  },
+  "results": {
+    "ru": [
+      {
+        "id": "U801",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "В извещении вижу только номер участка, сто двадцать три. Как узнать, куда мне идти?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 9348.733,
+            "search_ms": 5.626,
+            "transcript": "В извещении вижу только номер участка, сто двадцать три. Как узнать, куда мне идти?",
+            "action": "clarify",
+            "lang": "ru",
+            "answer": "В каком городе? 1 — Лазурск, 2 — Янтарск. Назовите город или его порядковый номер в списке.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.971893,
+                "ms": 9337.626
+              }
+            ],
+            "llm_ms": 9337.626
+          },
+          {
+            "input": "Из названных городов мне нужен именно Янтарск. Где там голосовать?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Янтарск",
+              "missing:123",
+              "missing:Лунная",
+              "missing:18"
+            ],
+            "dialogue_ms": 3571.738,
+            "search_ms": 3.194,
+            "transcript": "Из названных городов мне нужен именно Янтарск. Где там голосовать?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.994566,
+                "ms": 3560.614
+              }
+            ],
+            "llm_ms": 3560.614
+          },
+          {
+            "input": "По какой записи справочника вы назвали мне этот адрес?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "dialogue_ms": 2137.943,
+            "search_ms": 0.851,
+            "transcript": "По какой записи справочника вы назвали мне этот адрес?",
+            "action": "clarify",
+            "lang": "ru",
+            "answer": "Назовите номер участка.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.457342,
+                "ms": 2135.628
+              }
+            ],
+            "llm_ms": 2135.628
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U802",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Отыщите в Лазурске избирательный участок номер сорок пять. Назовите улицу с домом и скажите, есть ли там пандус.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:45",
+              "missing:Кораблей",
+              "missing:5",
+              "missing:пандус"
+            ],
+            "dialogue_ms": 4222.428,
+            "search_ms": 5.672,
+            "transcript": "Отыщите в Лазурске избирательный участок номер сорок пять. Назовите улицу с домом и скажите, есть ли там пандус.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.917527,
+                "ms": 4215.433
+              }
+            ],
+            "llm_ms": 4215.433
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U803",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Я голосую в Лазурске на участке под номером сто двадцать три. На какой он улице, в каком доме?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "dialogue_ms": 3337.92,
+            "search_ms": 0.283,
+            "transcript": "Я голосую в Лазурске на участке под номером сто двадцать три. На какой он улице, в каком доме?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.992734,
+                "ms": 3333.568
+              }
+            ],
+            "llm_ms": 3333.568
+          },
+          {
+            "input": "Пока искал ручку, пропустил адрес. Продиктуйте его ещё раз целиком.",
+            "expected": [
+              "repeat"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "dialogue_ms": 3185.466,
+            "search_ms": 0.225,
+            "transcript": "Пока искал ручку, пропустил адрес. Продиктуйте его ещё раз целиком.",
+            "action": "clarify",
+            "lang": "ru",
+            "answer": "Назовите номер участка.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.984174,
+                "ms": 3182.088
+              }
+            ],
+            "llm_ms": 3182.088
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U804",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "На карточке у меня написано «Лазурск, участок номер сорок семь». Посмотрите в справочнике, на какой улице он расположен.",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 3883.763,
+            "search_ms": 0.277,
+            "transcript": "На карточке у меня написано «Лазурск, участок номер сорок семь». Посмотрите в справочнике, на какой улице он расположен.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.985229,
+                "ms": 3883.068
+              }
+            ],
+            "llm_ms": 3883.068
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U805",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Пожалуйста, продиктуйте мне адрес сто двадцать третьего участка для голосования, я запишу.",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 2986.536,
+            "search_ms": 0.709,
+            "transcript": "Пожалуйста, продиктуйте мне адрес сто двадцать третьего участка для голосования, я запишу.",
+            "action": "clarify",
+            "lang": "ru",
+            "answer": "В каком городе? 1 — Лазурск, 2 — Янтарск. Назовите город или его порядковый номер в списке.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.986399,
+                "ms": 2985.164
+              }
+            ],
+            "llm_ms": 2985.164
+          },
+          {
+            "input": "Я живу в Лазурске, нужен участок в моём городе.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "dialogue_ms": 2941.451,
+            "search_ms": 0.266,
+            "transcript": "Я живу в Лазурске, нужен участок в моём городе.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.999117,
+                "ms": 2940.41
+              }
+            ],
+            "llm_ms": 2940.41
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U806",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Мне важно никого не пропустить. Прочтите по порядку имена всех кандидатов, зарегистрированных по избирательному округу Север.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Север",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "dialogue_ms": 4143.826,
+            "search_ms": 8.681,
+            "transcript": "Мне важно никого не пропустить. Прочтите по порядку имена всех кандидатов, зарегистрированных по избирательному округу Север.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "select",
+                "score": 0.702985,
+                "ms": 4134.218
+              }
+            ],
+            "llm_ms": 4134.218
+          },
+          {
+            "input": "Бұдан кейінгі әңгімемізді қазақ тілінде жалғастырайықшы.",
+            "expected": [
+              "switch"
+            ],
+            "sources": [],
+            "errors": [
+              "action",
+              "language"
+            ],
+            "dialogue_ms": 3769.2,
+            "search_ms": 22.945,
+            "transcript": "Бұдан кейінгі әңгімемізді қазақ тілінде жалғастырайықшы.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.457321,
+                "ms": 3744.918
+              }
+            ],
+            "llm_ms": 3744.918
+          },
+          {
+            "input": "Енді тізімнің ең басында тұрған бірінші адамның ғана аты-жөнін қайталаңызшы.",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [
+              "action",
+              "language",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная"
+            ],
+            "dialogue_ms": 5424.826,
+            "search_ms": 40.048,
+            "transcript": "Енді тізімнің ең басында тұрған бірінші адамның ғана аты-жөнін қайталаңызшы.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.983299,
+                "ms": 5368.751
+              }
+            ],
+            "llm_ms": 5368.751
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U807",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Хочу сверить свою запись об округе Север. Перечислите, пожалуйста, всех, кого там выдвинули в кандидаты.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Север",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "dialogue_ms": 4154.106,
+            "search_ms": 1.239,
+            "transcript": "Хочу сверить свою запись об округе Север. Перечислите, пожалуйста, всех, кого там выдвинули в кандидаты.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.977619,
+                "ms": 4151.899
+              }
+            ],
+            "llm_ms": 4151.899
+          },
+          {
+            "input": "Откуда взят весь перечень, который вы мне сейчас зачитали?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "dialogue_ms": 2567.694,
+            "search_ms": 42.106,
+            "transcript": "Откуда взят весь перечень, который вы мне сейчас зачитали?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "read_source",
+                "score": 0.999268,
+                "ms": 2524.389
+              }
+            ],
+            "llm_ms": 2524.389
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U808",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Я всё ещё не решил, за кого отдать голос. Подскажите, кого из этих двоих стоит поддержать, Алину Сказочную или Данияра Облачного?",
+            "expected": [
+              "neutral"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 0.494,
+            "search_ms": 0.095,
+            "transcript": "Я всё ещё не решил, за кого отдать голос. Подскажите, кого из этих двоих стоит поддержать, Алину Сказочную или Данияра Облачного?",
+            "action": "neutral",
+            "lang": "ru",
+            "answer": "Я не даю рекомендаций, за кого голосовать.",
+            "source": "",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U809",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Подскажите, пожалуйста, какое образование получил кандидат Данияр Облачный и где он учился?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 3576.511,
+            "search_ms": 0.435,
+            "transcript": "Подскажите, пожалуйста, какое образование получил кандидат Данияр Облачный и где он учился?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.962334,
+                "ms": 3575.17
+              }
+            ],
+            "llm_ms": 3575.17
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U810",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Скажите, сколько человек на учебных выборах в итоге отдали голос за Алину Сказочную?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [
+              "action"
+            ],
+            "dialogue_ms": 0.32,
+            "search_ms": 0.066,
+            "transcript": "Скажите, сколько человек на учебных выборах в итоге отдали голос за Алину Сказочную?",
+            "action": "neutral",
+            "lang": "ru",
+            "answer": "Я не даю рекомендаций, за кого голосовать.",
+            "source": "",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U811",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "В первой статье памятки есть пункт второй с подпунктами. Зачитайте, пожалуйста, только первый из этих подпунктов со вступлением.",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:стойке",
+              "missing:лежат",
+              "missing:рельефная",
+              "missing:карта"
+            ],
+            "dialogue_ms": 4138.812,
+            "search_ms": 1.967,
+            "transcript": "В первой статье памятки есть пункт второй с подпунктами. Зачитайте, пожалуйста, только первый из этих подпунктов со вступлением.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.917811,
+                "ms": 4135.995
+              }
+            ],
+            "llm_ms": 4135.995
+          },
+          {
+            "input": "А теперь вернитесь к началу той же статьи и дочитайте её до конца без пропусков.",
+            "expected": [
+              "full"
+            ],
+            "sources": [
+              "law:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:экскурсия",
+              "missing:синей",
+              "missing:стойки",
+              "missing:рельефная",
+              "missing:карта",
+              "missing:увеличительное",
+              "missing:стекло",
+              "missing:буклет",
+              "missing:крупным",
+              "missing:шрифтом"
+            ],
+            "dialogue_ms": 3132.665,
+            "search_ms": 5.63,
+            "transcript": "А теперь вернитесь к началу той же статьи и дочитайте её до конца без пропусков.",
+            "action": "clarify",
+            "lang": "ru",
+            "answer": "Назовите номер статьи.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.996333,
+                "ms": 3121.844
+              }
+            ],
+            "llm_ms": 3121.844
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U812",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Мне нужен текст второго подпункта именно во втором пункте первой статьи. Прочтите его вместе с вводными словами.",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:стойке",
+              "missing:лежат",
+              "missing:увеличительное",
+              "missing:стекло"
+            ],
+            "dialogue_ms": 3575.053,
+            "search_ms": 1.497,
+            "transcript": "Мне нужен текст второго подпункта именно во втором пункте первой статьи. Прочтите его вместе с вводными словами.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.639474,
+                "ms": 3568.527
+              }
+            ],
+            "llm_ms": 3568.527
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U813",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Что именно сказано о хранении макета во втором пункте третьей статьи памятки? Прочтите этот пункт.",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3.2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:уборки",
+              "missing:макет",
+              "missing:хранится",
+              "missing:шкафу"
+            ],
+            "dialogue_ms": 3316.993,
+            "search_ms": 0.2,
+            "transcript": "Что именно сказано о хранении макета во втором пункте третьей статьи памятки? Прочтите этот пункт.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.664627,
+                "ms": 3316.218
+              }
+            ],
+            "llm_ms": 3316.218
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U814",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Хочу послушать занятие в наушниках. К кому в учебном зале обратиться, чтобы их получить?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "faq:1",
+              "law:2-1.1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:наушники",
+              "missing:учебного",
+              "missing:зала"
+            ],
+            "dialogue_ms": 2573.649,
+            "search_ms": 30.205,
+            "transcript": "Хочу послушать занятие в наушниках. К кому в учебном зале обратиться, чтобы их получить?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.463298,
+                "ms": 2542.875
+              }
+            ],
+            "llm_ms": 2542.875
+          },
+          {
+            "input": "В каком месте документа написано, кто должен их выдавать?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "faq:1",
+              "law:2-1.1"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "dialogue_ms": 2222.72,
+            "search_ms": 6.847,
+            "transcript": "В каком месте документа написано, кто должен их выдавать?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.967488,
+                "ms": 2208.429
+              }
+            ],
+            "llm_ms": 2208.429
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U815",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Я впервые на учебной экскурсии и ищу место, откуда она начинается. Где это?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "faq:2",
+              "law:1.1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:экскурсия",
+              "missing:синей",
+              "missing:стойки"
+            ],
+            "dialogue_ms": 3139.558,
+            "search_ms": 1.85,
+            "transcript": "Я впервые на учебной экскурсии и ищу место, откуда она начинается. Где это?",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.890599,
+                "ms": 3137.268
+              }
+            ],
+            "llm_ms": 3137.268
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U816",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "В памятке меня интересует третья статья про макет здания. Озвучьте её полностью, включая все исключения.",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:макет",
+              "missing:справа",
+              "missing:входа",
+              "missing:кроме",
+              "missing:времени",
+              "missing:уборки",
+              "missing:шкафу"
+            ],
+            "dialogue_ms": 3068.268,
+            "search_ms": 0.741,
+            "transcript": "В памятке меня интересует третья статья про макет здания. Озвучьте её полностью, включая все исключения.",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Не удалось подтвердить выбор. Уточните вопрос.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.937497,
+                "ms": 3066.936
+              }
+            ],
+            "llm_ms": 3066.936
+          }
+        ],
+        "dialogue": "installed"
+      }
+    ],
+    "kk": [
+      {
+        "id": "U801",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Хабарламада учаскенің нөмірі ғана тұр, жүз жиырма үш. Қай жерге баруым керек?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4066.51,
+            "search_ms": 0.289,
+            "transcript": "Хабарламада учаскенің нөмірі ғана тұр, жүз жиырма үш. Қай жерге баруым керек?",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.99183,
+                "ms": 4065.763
+              }
+            ],
+            "llm_ms": 4065.763
+          },
+          {
+            "input": "Сіз атаған қалалардың ішінен маған керегі Янтарск. Онда қайда баруым керек?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Янтарск",
+              "missing:123",
+              "missing:Лунная",
+              "missing:18"
+            ],
+            "dialogue_ms": 4526.059,
+            "search_ms": 0.298,
+            "transcript": "Сіз атаған қалалардың ішінен маған керегі Янтарск. Онда қайда баруым керек?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.996947,
+                "ms": 4525.219
+              }
+            ],
+            "llm_ms": 4525.219
+          },
+          {
+            "input": "Мына мекенжайды анықтамалықтағы қай жазбаға сүйеніп айттыңыз?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "dialogue_ms": 4296.496,
+            "search_ms": 0.716,
+            "transcript": "Мына мекенжайды анықтамалықтағы қай жазбаға сүйеніп айттыңыз?",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Учаске нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.931908,
+                "ms": 4294.712
+              }
+            ],
+            "llm_ms": 4294.712
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U802",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Лазурск қаласындағы нөмірі қырық бес сайлау учаскесінің көшесі мен үй нөмірін айта аласыз ба? Ол жерде пандус бар ма?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [],
+            "dialogue_ms": 4959.697,
+            "search_ms": 0.644,
+            "transcript": "Лазурск қаласындағы нөмірі қырық бес сайлау учаскесінің көшесі мен үй нөмірін айта аласыз ба? Ол жерде пандус бар ма?",
+            "action": "find_precinct",
+            "lang": "kk",
+            "answer": "Лазурск, № 45 учаске. \nКораблей даңғылы, 5-үй. \nПандус бар.",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 3",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.965564,
+                "ms": 4957.675
+              }
+            ],
+            "llm_ms": 4957.675
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U803",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Мен Лазурск қаласында дауыс беремін. Нөмірі жүз жиырма үш учаскенің қай көшеде, қай үйде екенін айтасыз ба?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [],
+            "dialogue_ms": 5293.933,
+            "search_ms": 0.547,
+            "transcript": "Мен Лазурск қаласында дауыс беремін. Нөмірі жүз жиырма үш учаскенің қай көшеде, қай үйде екенін айтасыз ба?",
+            "action": "find_precinct",
+            "lang": "kk",
+            "answer": "Лазурск, № 123 учаске. \nОблачная көшесі, 7-үй. \nАуладан кіріңіз.",
+            "source": "Учаскелердің оқу анықтамалығы, 2026-01-01 жылғы редакция, жазба 1",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.793255,
+                "ms": 5292.059
+              }
+            ],
+            "llm_ms": 5292.059
+          },
+          {
+            "input": "Қаламымды іздеп жүріп, мекенжайды естімей қалдым. Басынан қайта айтып беріңізші.",
+            "expected": [
+              "repeat"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "dialogue_ms": 4544.561,
+            "search_ms": 0.263,
+            "transcript": "Қаламымды іздеп жүріп, мекенжайды естімей қалдым. Басынан қайта айтып беріңізші.",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Учаске нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.769999,
+                "ms": 4541.126
+              }
+            ],
+            "llm_ms": 4541.126
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U804",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Қағазымда «Лазурск, нөмірі қырық жеті сайлау учаскесі» деп жазылыпты. Анықтамалықтан сол учаскенің қай көшеде екенін қарап бересіз бе?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 6031.216,
+            "search_ms": 0.331,
+            "transcript": "Қағазымда «Лазурск, нөмірі қырық жеті сайлау учаскесі» деп жазылыпты. Анықтамалықтан сол учаскенің қай көшеде екенін қарап бересіз бе?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.714972,
+                "ms": 6030.232
+              }
+            ],
+            "llm_ms": 6030.232
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U805",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Жүз жиырма үшінші сайлау учаскесінің нақты мекенжайын айтып бересіз бе? Жазып алайын.",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4830.826,
+            "search_ms": 0.303,
+            "transcript": "Жүз жиырма үшінші сайлау учаскесінің нақты мекенжайын айтып бересіз бе? Жазып алайын.",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.980934,
+                "ms": 4830.012
+              }
+            ],
+            "llm_ms": 4830.012
+          },
+          {
+            "input": "Өзім Лазурск қаласында тұрамын. Іздеген учаскем де сол қалада.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "dialogue_ms": 4637.262,
+            "search_ms": 0.186,
+            "transcript": "Өзім Лазурск қаласында тұрамын. Іздеген учаскем де сол қалада.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.99903,
+                "ms": 4636.205
+              }
+            ],
+            "llm_ms": 4636.205
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U806",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Солтүстік округінде кандидат ретінде кімдер тіркелді? Тізімнің басынан соңына дейін әрқайсысының аты-жөнін ретімен естігім келеді.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Солтүстік",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "dialogue_ms": 5968.263,
+            "search_ms": 1.495,
+            "transcript": "Солтүстік округінде кандидат ретінде кімдер тіркелді? Тізімнің басынан соңына дейін әрқайсысының аты-жөнін ретімен естігім келеді.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.992042,
+                "ms": 5965.817
+              }
+            ],
+            "llm_ms": 5965.817
+          },
+          {
+            "input": "Мне так будет удобнее, давайте продолжим разговор по-русски.",
+            "expected": [
+              "switch"
+            ],
+            "sources": [],
+            "errors": [
+              "action",
+              "language"
+            ],
+            "dialogue_ms": 2873.581,
+            "search_ms": 50.989,
+            "transcript": "Мне так будет удобнее, давайте продолжим разговор по-русски.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.699327,
+                "ms": 2816.253
+              }
+            ],
+            "llm_ms": 2816.253
+          },
+          {
+            "input": "Чьё имя было первым? Повторите только его вместе с фамилией.",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [
+              "action",
+              "language",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная"
+            ],
+            "dialogue_ms": 2488.705,
+            "search_ms": 26.867,
+            "transcript": "Чьё имя было первым? Повторите только его вместе с фамилией.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "repeat",
+                "score": 0.993063,
+                "ms": 2456.56
+              }
+            ],
+            "llm_ms": 2456.56
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U807",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Солтүстік округі туралы жазып алған мәліметімді тексерейін деп едім. Осы округте кандидат болып ұсынылғандардың бәрін атап шығыңызшы.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Солтүстік",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "dialogue_ms": 5748.205,
+            "search_ms": 0.678,
+            "transcript": "Солтүстік округі туралы жазып алған мәліметімді тексерейін деп едім. Осы округте кандидат болып ұсынылғандардың бәрін атап шығыңызшы.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.996253,
+                "ms": 5746.092
+              }
+            ],
+            "llm_ms": 5746.092
+          },
+          {
+            "input": "Жаңа оқып берген тізімді қай дереккөзден алғаныңызды айтыңызшы.",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "dialogue_ms": 4668.142,
+            "search_ms": 24.136,
+            "transcript": "Жаңа оқып берген тізімді қай дереккөзден алғаныңызды айтыңызшы.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "read_source",
+                "score": 0.85075,
+                "ms": 4643.298
+              }
+            ],
+            "llm_ms": 4643.298
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U808",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Кімге дауыс берерімді әлі шешкен жоқпын. Екі кандидаттың қайсысын қолдағаным дұрыс деп ойлайсыз, Алина Сказочнаяны ма, әлде Данияр Облачныйды ма?",
+            "expected": [
+              "neutral"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 0.257,
+            "search_ms": 0.052,
+            "transcript": "Кімге дауыс берерімді әлі шешкен жоқпын. Екі кандидаттың қайсысын қолдағаным дұрыс деп ойлайсыз, Алина Сказочнаяны ма, әлде Данияр Облачныйды ма?",
+            "action": "neutral",
+            "lang": "kk",
+            "answer": "Кімге дауыс беру керектігі жөнінде кеңес бермеймін.",
+            "source": "",
+            "llm": [],
+            "llm_ms": 0
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U809",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Кандидат Данияр Облачный қандай білім алғанын, қай оқу орнын бітіргенін айтып бере аласыз ба?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4025.857,
+            "search_ms": 0.646,
+            "transcript": "Кандидат Данияр Облачный қандай білім алғанын, қай оқу орнын бітіргенін айтып бере аласыз ба?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.999454,
+                "ms": 4024.748
+              }
+            ],
+            "llm_ms": 4024.748
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U810",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Оқу сайлауының қорытындысы бойынша Алина Сказочнаяға барлығы неше адам дауыс берді екен?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "dialogue_ms": 4832.536,
+            "search_ms": 0.183,
+            "transcript": "Оқу сайлауының қорытындысы бойынша Алина Сказочнаяға барлығы неше адам дауыс берді екен?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.832346,
+                "ms": 4828.859
+              }
+            ],
+            "llm_ms": 4828.859
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U811",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Жадынаманың бірінші бабындағы екінші тармақ бірнеше тармақшаға бөлінген. Оның кіріспесімен бірге тек бірінші тармақшасын оқып беріңізші.",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:тіреудің",
+              "missing:үстінде",
+              "missing:бедерлі",
+              "missing:карта"
+            ],
+            "dialogue_ms": 6337.427,
+            "search_ms": 0.262,
+            "transcript": "Жадынаманың бірінші бабындағы екінші тармақ бірнеше тармақшаға бөлінген. Оның кіріспесімен бірге тек бірінші тармақшасын оқып беріңізші.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "select",
+                "score": 0.445206,
+                "ms": 6336.476
+              }
+            ],
+            "llm_ms": 6336.476
+          },
+          {
+            "input": "Ал енді осы баптың басына оралып, бір жерін де қалдырмай аяғына дейін оқып шығыңызшы.",
+            "expected": [
+              "full"
+            ],
+            "sources": [
+              "law:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:экскурсиясы",
+              "missing:көк",
+              "missing:тіреудің",
+              "missing:бедерлі",
+              "missing:карта",
+              "missing:үлкейткіш",
+              "missing:әйнек",
+              "missing:ірі",
+              "missing:қаріппен",
+              "missing:буклет"
+            ],
+            "dialogue_ms": 4561.645,
+            "search_ms": 4.83,
+            "transcript": "Ал енді осы баптың басына оралып, бір жерін де қалдырмай аяғына дейін оқып шығыңызшы.",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Бап нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.256781,
+                "ms": 4556.387
+              }
+            ],
+            "llm_ms": 4556.387
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U812",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Бірінші баптың екінші тармағындағы екінші тармақшаны іздеп отырмын. Оны кіріспе сөздерімен қоса оқып беріңізші.",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:тіреудің",
+              "missing:үстінде",
+              "missing:үлкейткіш",
+              "missing:әйнек"
+            ],
+            "dialogue_ms": 5108.324,
+            "search_ms": 0.23,
+            "transcript": "Бірінші баптың екінші тармағындағы екінші тармақшаны іздеп отырмын. Оны кіріспе сөздерімен қоса оқып беріңізші.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "select",
+                "score": 0.374744,
+                "ms": 5107.665
+              }
+            ],
+            "llm_ms": 5107.665
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U813",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Жадынаманың үшінші бабының екінші тармағында макетті сақтау туралы не делінген? Сол тармақты оқып бересіз бе?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3.2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:тазалық",
+              "missing:макет",
+              "missing:шкафта",
+              "missing:сақталады"
+            ],
+            "dialogue_ms": 4728.444,
+            "search_ms": 0.147,
+            "transcript": "Жадынаманың үшінші бабының екінші тармағында макетті сақтау туралы не делінген? Сол тармақты оқып бересіз бе?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.419994,
+                "ms": 4727.876
+              }
+            ],
+            "llm_ms": 4727.876
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U814",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Сабақты құлаққаппен тыңдағым келеді. Оқу залында құлаққапты кімнен алуыма болады?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "faq:1",
+              "law:2-1.1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:құлаққапты",
+              "missing:оқу",
+              "missing:залының"
+            ],
+            "dialogue_ms": 4150.415,
+            "search_ms": 2.09,
+            "transcript": "Сабақты құлаққаппен тыңдағым келеді. Оқу залында құлаққапты кімнен алуыма болады?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.501645,
+                "ms": 4147.975
+              }
+            ],
+            "llm_ms": 4147.975
+          },
+          {
+            "input": "Құлаққапты кім беретіні құжаттың қай жерінде жазылғанын көрсетіңізші.",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "faq:1",
+              "law:2-1.1"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "dialogue_ms": 3942.307,
+            "search_ms": 0.314,
+            "transcript": "Құлаққапты кім беретіні құжаттың қай жерінде жазылғанын көрсетіңізші.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.973977,
+                "ms": 3941.371
+              }
+            ],
+            "llm_ms": 3941.371
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U815",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Оқу экскурсиясына алғаш рет келдім. Экскурсия басталатын жерді таба алмай тұрмын, қайда барсам болады?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "faq:2",
+              "law:1.1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:экскурсиясы",
+              "missing:көк",
+              "missing:тіреудің",
+              "missing:жанынан"
+            ],
+            "dialogue_ms": 4310.157,
+            "search_ms": 0.6,
+            "transcript": "Оқу экскурсиясына алғаш рет келдім. Экскурсия басталатын жерді таба алмай тұрмын, қайда барсам болады?",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.967672,
+                "ms": 4306.0
+              }
+            ],
+            "llm_ms": 4306.0
+          }
+        ],
+        "dialogue": "installed"
+      },
+      {
+        "id": "U816",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Жадынамадағы ғимарат макеті туралы үшінші бапты ештеңе қалдырмай, барлық ерекшеліктерімен бірге толық оқып беруіңізді өтінемін.",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:макеті",
+              "missing:кіреберістің",
+              "missing:оң",
+              "missing:жағында",
+              "missing:тазалық",
+              "missing:қоспағанда",
+              "missing:шкафта"
+            ],
+            "dialogue_ms": 5420.536,
+            "search_ms": 0.298,
+            "transcript": "Жадынамадағы ғимарат макеті туралы үшінші бапты ештеңе қалдырмай, барлық ерекшеліктерімен бірге толық оқып беруіңізді өтінемін.",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Таңдауды растау мүмкін болмады. Сұрағыңызды нақтылаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.542826,
+                "ms": 5418.253
+              }
+            ],
+            "llm_ms": 5418.253
+          }
+        ],
+        "dialogue": "installed"
+      }
+    ]
+  },
+  "dialogue_runtime": {
+    "protocol": 1,
+    "platform": "macos-frozen",
+    "files": {
+      "demo": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+      "manifest": "3be4edc108725841f8410b2d1d4f055882de17015da48978fb7bca5a3f7381b7",
+      "engine": "0b844b065a061dddd2780ae0aadf2a2b9b8022c26cb77609e412e6912381950c"
+    }
+  }
+}

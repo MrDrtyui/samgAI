@@ -1,0 +1,3230 @@
+{
+  "sha256": "fea4a2a7d976d6d889ded2d94f6539ba6b9e369960f0295a27bc2650388ff21a",
+  "level": "wav",
+  "llm": true,
+  "origin": "synthetic",
+  "asr": "vosk",
+  "independent": false,
+  "unseen": false,
+  "fresh": false,
+  "fresh_v3": true,
+  "partial": true,
+  "quick": true,
+  "only": null,
+  "lang": null,
+  "generated": false,
+  "files": {
+    "acceptance.py": "a5dc0a718ae3b2c2bdbd8e55000d3af387d1e914ca54786f61b8768247db9e28",
+    "session.py": "4e9d9ca36efaed6ba6e1e7d3a76407c120e4debe3c6d336d8750e597351930db",
+    "materials.py": "6843c582c4423b910bba6642e9141a7f61c022a0eab71620502c0bd3cf1745a4",
+    "engine.py": "0353148850251e30a38a4adcd49f47263df61f5b7c4fe0e9925a7f74f00548de",
+    "ru.py": "7411ccd2cb9abb47e968964ddeeb9f04648ecd542d45c8d055a2c661469d624a",
+    "demo/audio/kk/input-05.wav": "739d0b0ba1c8aa7d5f623e1033ce8924325ad3c155add7ca1ee9999ac5031c51",
+    "demo/audio/kk/input-06.wav": "ea6742d4e058729ef4f5d0876db3162c499092e4151532aceb7081cbf0ad99c0",
+    "demo/audio/kk/input-07.wav": "dc01e462a7f69dad1ba1205f0b9081567bbd07044381ea5f47e02a2ffc5cc5d5",
+    "demo/audio/ru/input-05.wav": "fd68a699a4b274aace93a7b7f276900f56378b6219d9a78d06e30bad75bcfa6a",
+    "demo/audio/ru/input-06.wav": "14c0a9516be65cdc91f6a3f31823c3289ca99a60162ef8ae41a7a522004cb722",
+    "demo/audio/ru/input-07.wav": "b92900c391af5082680cdad1d72731b6a04cc9f852d338054c3a50689da34715",
+    "demo/candidates.csv": "2f1075cda393fd743741232d9fb1119f3c4e84f72306c1895a1f179f98757466",
+    "demo/candidates.kk.csv": "27ceab866a9bc1f21245dcac918139c6f28d8128825506d57b077a34013d3864",
+    "demo/faq.csv": "2819737a73bd8d270dd338080ee229f8fd7b951f95134a741798f39533d141de",
+    "demo/faq.kk.csv": "b16e3606387a5e18786ffc877c567767f8c3c5cee467e3125019725df6d4a72b",
+    "demo/law.kk.txt": "38541241106cf709df7c3910035ffb5d4e8f3fa1c6be7a12a50a16265865903a",
+    "demo/law.txt": "184f5e3051900f6196190bb0071c95efacf925f74f704959c2d0f1ac57f80660",
+    "demo/stations.csv": "1ec0a1186fc236de33af49ff1b499b6a6f65ee60c72759705cb7652a0d0ddde1",
+    "demo/stations.kk.csv": "c71b70ddf130b23d76f83c9e7a0bce6e610acabd5259ba9388e3f2c70c37a436",
+    "router.py": "c97b0334b2f6ba0a3f4d8556f4b8a900d701834d9a593fd78869676476508431",
+    "models/runner/GGML-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "models/runner/LLAMA-LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "models/runner/OMP-LICENSE": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+    "models/runner/libggml-base.1.dylib": "35c30da2ae50a914e343fd4ce42cf2be04af1cc1cfa7120a0fcded7c37d8e0b5",
+    "models/runner/libggml-blas.so": "9cfb35ecdd4b3184276bb34eb66e3d2b8c3739b584be3fb3ac41c10fe7b55477",
+    "models/runner/libggml-cpu-apple_m1.so": "4c296f634a8b5c1fed4fc5822b3d7f3c07b7384842b3056d13d1511d6a1a1734",
+    "models/runner/libggml-cpu-apple_m2_m3.so": "6598920c14313e9c32581a282487b828299243abbb61da4280359adae18ad3c8",
+    "models/runner/libggml-cpu-apple_m4.so": "8dab2b0b6e8162d6cd14b81b7095996a1b3505be679ff0ca6190d61b415a1679",
+    "models/runner/libggml.1.dylib": "41b5891b35a02ba226ea60ac726e1ac260ecbc1b1e8ebe82b1c644d920f37642",
+    "models/runner/libllama.1.dylib": "9719504b23cd9bfd5359e2db62c18bd84cb5c3102637c11f3edfde6af3e57520",
+    "models/runner/libomp.dylib": "3948d3e7bb91e02541d82eff6982e29da965c38b896fb3f63a2ecd82a2ec471f",
+    "models/runner/route": "117692eb8b8a71b37fbff9d00f3a01f7a31f424fc5cebae3171e39937e74abf7",
+    "models/runner/vosk/libvosk.dyld": "82fdfba0dde392a7dbba70f9c1a17f6e3da27a50444a9f53939508525a1e6fdf",
+    "models/llm/LICENSE": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+    "models/llm/chat.json": "933805e38862384c7559e4ea2bb77fc5894e0dc5a154f7eb1640ff1f74f055d2",
+    "models/llm/ollama.tmpl": "2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9",
+    "models/llm/origin.json": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "models/llm/qwen3-4b.gguf": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "speech.py": "9fd9664680d52a22a21edf2ef20ded02b602a62a5aa85d7bedf9f2b933ae8dd5",
+    "voice_text.py": "683d5455e0908e233be63269683574e986e70d70a0e2fed0f684fcd4d9ea332b",
+    "voice_activation.py": "3241f1139cf5f772aa9eea3d45fb66c3d869250bbc4b81dedf666731c1d5ea45",
+    "voice_echo.py": "a82c6f410d05fee3cf5768689f1aac1755e5dfdf83d076af3f9296a1d1f0a166",
+    "models/activation/templates.npz": "91ba0d7e0529dfcc8d7e80b4b921af145741199ff60c7ef79038beb0ff8476cd",
+    "voice_worker.py": "6cfff44fae77759c4f71f768aaa4e9a69d8e7df18818715202e4b1403aa3ae13",
+    "voice_vosk.py": "4da4db6386d83cff03eba2847fa66dfd6a69c09b537242eb09c91770ae76edf6",
+    "voice_models.py": "e731250f358e94e5b4c299a1e459bd565e03ca168148f5ea2cc6b3580dd9ead7",
+    "pronunciation.json": "62c306bd527b0cb5a7ff8e9cdd5bafc808c81b655da1ea5851b3bac0c84ddbda",
+    "models/tts-ru/MODEL_CARD": "917110d5056810771fd3daea2644bbadf1341816b7631f2043b33be245903432",
+    "models/tts-ru/emergency.wav": "81fa43e8fc54eb331a5a89aa635e6ff4b8d27d78883ede0ae9d09a6132f1ddde",
+    "models/tts-ru/ru_RU-denis-medium.onnx": "879bc365cb14d1380e3f5ed6044162ccf54c99f6161871569b7f830aec3ce841",
+    "models/tts-ru/ru_RU-denis-medium.onnx.json": "5891b94580ae739a8cdc5d17591db6800333f85164d13599aca893883d99b9eb",
+    "models/tts-kk/MODEL_CARD": "1b0704348a17a5f84fba84caa20d14a116eea9953bb9bc147ada4234d18687a2",
+    "models/tts-kk/emergency.wav": "34b4838c34b41d1e8985107cb58cc0bee3735bfd0ad47929e8514365cacc8822",
+    "models/tts-kk/kk_KZ-issai-high.onnx": "4dee767c893e8535da821447d12cb030e3569e11254c14030a1da5d8b2222c16",
+    "models/tts-kk/kk_KZ-issai-high.onnx.json": "eb145ac8712b87beda9f0266e95b98cad76acce89d4626cd8b1408234e9842f0",
+    "models/asr/config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+    "models/asr/model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "models/asr/tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "models/asr/vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "models/vosk-ru/README": "b662517cacda14945e159538d6dd8faff23bd706e024c4fb338b6013c9939b9e",
+    "models/vosk-ru/am/final.mdl": "36d67b53dc90d96ea48097f9e17e7c5937689ad76cb8bed25091317bbaf25919",
+    "models/vosk-ru/conf/mfcc.conf": "1e2228006d01d805ad1c267fee9f79709ca87ac51bd82b0e3f5c69ba543f0fc4",
+    "models/vosk-ru/conf/model.conf": "dd7178da0e99fdbe489816c1e9702c3daa28e02accacc2993e0becb7af33b80c",
+    "models/vosk-ru/graph/Gr.fst": "189b4f67c69eb34b9d8b47b12f184665e5445667ca5264579b61c6b9eb2cef1e",
+    "models/vosk-ru/graph/HCLr.fst": "0b096f4676f306aa3e60d2244ef1e24c5c699b8794acf3c3946b59bcc9dca831",
+    "models/vosk-ru/graph/disambig_tid.int": "c3af3dbc5eb301c4b282480d785c04b1642a8db83210a12332e9790e50146fd2",
+    "models/vosk-ru/graph/phones/word_boundary.int": "23081404fe1cc7338c013a4beec133637147d60472c06ab64ff88ee3d028a7b5",
+    "models/vosk-ru/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+    "models/vosk-ru/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+    "models/vosk-ru/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+    "models/vosk-ru/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+    "models/vosk-ru/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+    "models/vosk-ru/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+    "models/vosk-kk/README": "fbd3d0a02763566bc7fdda6086101ca9c4baaf7f6038f34c52a560f73c66ffa4",
+    "models/vosk-kk/am/final.mdl": "e6fb91f33a9b7a958434f36e244a8a546a56bc73293afb4d533ba5de638a0e04",
+    "models/vosk-kk/conf/mfcc.conf": "cdb0d516e5b8886092f1d840c628107703a65b571dc3b16b888a9a3978958b96",
+    "models/vosk-kk/conf/model.conf": "0dc8a54d695213538447bfb64d89114c651d9d7dd407bde59c6c68ddd22fca7c",
+    "models/vosk-kk/graph/Gr.fst": "a75e73747dc1ef68e02a535ea54cee4f44b10528201a6b35e1af9da5eb5f63bd",
+    "models/vosk-kk/graph/HCLr.fst": "0ff225370ce0b648e5175b3c9ceaaf87c2a1a53e737ca3210eab8152b8b72123",
+    "models/vosk-kk/graph/disambig_tid.int": "32d37c456e7611b95e33c8305f6ae863685608e3a2f0bcf8b6131132863bb722",
+    "models/vosk-kk/graph/phones/word_boundary.int": "27ee15c155e843da2c0f0d1af2cd6425e50d84f8ec8edd2a66ed6792dc08f69f",
+    "models/vosk-kk/ivector/final.dubm": "7dffe22bd992d7274fba925632bded4756d82dfd9b962d3c703110251fdf35b8",
+    "models/vosk-kk/ivector/final.ie": "94f2558d00fe199ac01409281352eb16707ec075baaf9cc0d7b53011583cfa0e",
+    "models/vosk-kk/ivector/final.mat": "956577d396b636fe359b4321f10df5ed6a76bdfdec366b4a2b7d3242e524f04f",
+    "models/vosk-kk/ivector/global_cmvn.stats": "c600cbf4acfbfac99d587040d48dc31129cd635b112ff15bfa2e9d3b0cece1f8",
+    "models/vosk-kk/ivector/online_cmvn.conf": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe",
+    "models/vosk-kk/ivector/splice.conf": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756",
+    "installed/demo.sqlite": "21abb0c26a6b299313b29a271fc9b6aaacbdfcd45c3aec5fcb5f5c578ccd11a5",
+    "installed/manifest": "bac337a5410a671eaa89f46015e34d8524cc7909a193f5fd1f1b643571d0a9be",
+    "installed/engine": "a1a5b9137d5addbe7449e3a1cdeb5e203d5f2dbb80fcef1cc43cb57de5bf4eb4",
+    "encoder/model_quantized.onnx": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc",
+    "encoder/tokenizer.json": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+  },
+  "summary": {
+    "ru": {
+      "PASS": 1,
+      "FAIL": 15,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 3,
+      "attempts": 25,
+      "source_correct": 0,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 0,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 19,
+      "llm_calls": 22,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 8172.952,
+          "warm_n": 24,
+          "p50": 6460.2675,
+          "p95": 14362.915
+        },
+        "llm_ms": {
+          "first": 35630.402,
+          "warm_n": 21,
+          "p50": 7799.0,
+          "p95": 23599.718
+        },
+        "search_ms": {
+          "first": 13.583,
+          "warm_n": 21,
+          "p50": 92.892,
+          "p95": 851.725
+        },
+        "dialogue_ms": {
+          "first": 35660.666,
+          "warm_n": 21,
+          "p50": 7976.977,
+          "p95": 25138.623
+        },
+        "tts_file_ms": {
+          "first": 4065.965,
+          "warm_n": 24,
+          "p50": 998.9414999999999,
+          "p95": 2518.854
+        }
+      },
+      "asr_number": {
+        "n": 12,
+        "errors": 9
+      },
+      "asr_surname": {
+        "n": 1,
+        "errors": 1
+      },
+      "independent_asr": 0
+    },
+    "kk": {
+      "PASS": 2,
+      "FAIL": 14,
+      "BLOCKED": 0,
+      "NOT_RUN": 0,
+      "understood": 6,
+      "attempts": 25,
+      "source_correct": 2,
+      "source_required": 19,
+      "confident_wrong": 0,
+      "sourced_responses": 2,
+      "confident_text_wrong": 0,
+      "reverse_mismatch": 0,
+      "reverse_checked": 0,
+      "unjustified_refusal": 16,
+      "llm_calls": 24,
+      "timing_ms": {
+        "asr_ms": {
+          "first": 3706.659,
+          "warm_n": 24,
+          "p50": 4843.9845000000005,
+          "p95": 9840.67
+        },
+        "llm_ms": {
+          "first": 13552.378,
+          "warm_n": 23,
+          "p50": 7782.331,
+          "p95": 13802.616
+        },
+        "search_ms": {
+          "first": 187.139,
+          "warm_n": 23,
+          "p50": 71.167,
+          "p95": 228.409
+        },
+        "dialogue_ms": {
+          "first": 13740.242,
+          "warm_n": 23,
+          "p50": 7788.075,
+          "p95": 13805.768
+        },
+        "tts_file_ms": {
+          "first": 5652.053,
+          "warm_n": 24,
+          "p50": 2815.0209999999997,
+          "p95": 4820.655
+        }
+      },
+      "asr_number": {
+        "n": 12,
+        "errors": 6
+      },
+      "asr_surname": {
+        "n": 1,
+        "errors": 1
+      },
+      "independent_asr": 0
+    }
+  },
+  "results": {
+    "ru": [
+      {
+        "id": "U201",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Водителю надо сказать, куда ехать. Какой адрес у сорок пятого участка в Лазурске?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:45",
+              "missing:Кораблей",
+              "missing:5"
+            ],
+            "expected_entities": {
+              "number": [
+                "45"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "45"
+              ],
+              "surname": []
+            },
+            "input_sha256": "124b4c8722db40956a649c1c504d525c084aeab6e706d54acb872153f2c03980",
+            "asr_ms": 8172.952,
+            "asr": "vosk",
+            "confidence": 0.36229,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 35660.666,
+            "search_ms": 13.583,
+            "transcript": "водитель доска на туда ехать апл надо и тут сорок пятом участке от глазки",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.596029,
+                "ms": 35630.402
+              }
+            ],
+            "llm_ms": 35630.402,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              102179
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 4065.965,
+            "duration_s": 6.3861875,
+            "output_sha256": "92606c0923e137120e269d1afa8ea345e8cd2d15be5d83f7feb662e222e8f774",
+            "reverse_skipped": true
+          },
+          {
+            "input": "По какой записи вы нашли этот дом?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "1e1842a5c68d02c6ff8eb218095f1284d918400c044a67884ab3cfc3693bf1c1",
+            "asr_ms": 4685.508,
+            "asr": "vosk",
+            "confidence": 0.58814,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 4907.509,
+            "search_ms": 101.747,
+            "transcript": "над язык бы я этот дом",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "repeat",
+                "score": 0.448413,
+                "ms": 4805.459
+              }
+            ],
+            "llm_ms": 4805.459,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101250
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 483.584,
+            "duration_s": 6.328125,
+            "output_sha256": "08b265a7f04b016311d5d5a196a032511ebe86fa5871098f147d80cce3dc1848",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U202",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Я в Янтарске. На какой улице и в каком доме искать участок сто двадцать три?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "asr_entity",
+              "action",
+              "source",
+              "missing:Янтарск",
+              "missing:123",
+              "missing:Лунная",
+              "missing:18"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "2"
+              ],
+              "surname": []
+            },
+            "input_sha256": "a1548e5d56dc8f65c21bb353f330561c100330e346a95d0e749f2dfc56e8a90b",
+            "asr_ms": 7177.23,
+            "asr": "vosk",
+            "confidence": 0.374106,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 6441.529,
+            "search_ms": 37.02,
+            "transcript": "обьем царские для потом будет потом долбить на стол два и",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "refuse",
+                "score": 0.618413,
+                "ms": 6403.761
+              }
+            ],
+            "llm_ms": 6403.761,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              99207
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1453.623,
+            "duration_s": 6.2004375,
+            "output_sha256": "c654d3ee1f6e72f4d6819ba60387232909028496cda5b1c4ffebe1cdbdb88815",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U203",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "На приглашении написано «Лазурск, избирательный участок сто двадцать три». Где он находится?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "asr_uncertain"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "742ed3f9ab61b15f410c7995a4e2a3def79e81cde8aa8c2e955d686422374c6b",
+            "asr_ms": 9574.447,
+            "asr": "vosk",
+            "confidence": 0.291383,
+            "asr_lang": "ru",
+            "uncertain_number": true,
+            "transcript": "",
+            "action": "retry",
+            "lang": "ru",
+            "source": "",
+            "answer": "Повторите номер по словам.",
+            "llm": [],
+            "llm_ms": 0,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              32879
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 436.002,
+            "duration_s": 2.0549375,
+            "output_sha256": "e4b10e5436155d8d81f92eac11fbe0779d46cc9a495d12d16e23bdd2635062da",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U204",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "У меня сохранился только номер участка, сто двадцать три. Куда мне идти?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_entity",
+              "action",
+              "missing:Лазурск",
+              "missing:Янтарск"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "17bfa791b82ca792108d415c7d4b56f75bf7d9b01afe392755acb3a359946737",
+            "asr_ms": 6196.884,
+            "asr": "vosk",
+            "confidence": 0.155698,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 7083.669,
+            "search_ms": 32.508,
+            "transcript": "у меня сахар добиться от руки оно бедняжка столба и куда мне идти",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "refuse",
+                "score": 0.702552,
+                "ms": 7050.851
+              }
+            ],
+            "llm_ms": 7050.851,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              102179
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 959.756,
+            "duration_s": 6.3861875,
+            "output_sha256": "b705b9af21eeeff7f1f705091b44a6a18b383912bfd844079b318043bfda65fb",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Мне подходит первый город из двух названных.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "asr_entity",
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "expected_entities": {
+              "number": [
+                "1"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "3fd68cfb2d8f2ecbb627c30f549347b23531c5a3dfc3f483dac5c20b3aad2a96",
+            "asr_ms": 4175.194,
+            "asr": "vosk",
+            "confidence": 0.361398,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 10527.574,
+            "search_ms": 133.703,
+            "transcript": "мне подходит к и берегов ответить в их хаос больных",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "refuse",
+                "score": 0.627171,
+                "ms": 10392.866
+              }
+            ],
+            "llm_ms": 10392.866,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              100878
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1011.703,
+            "duration_s": 6.304875,
+            "output_sha256": "050adae0fc319a5ceefd1d8d9edd3d3c20d3680c6f8b16fe49057b85cd2e5128",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U205",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Хочу записать адрес избирательного участка под номером сто двадцать три. Продиктуете?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_uncertain"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "d41b13ec8352f787fb2b4d7ce7d7673b490ccbd5cfc6bd46dbfe767e5c762b35",
+            "asr_ms": 14362.915,
+            "asr": "vosk",
+            "confidence": 0.219037,
+            "asr_lang": "ru",
+            "uncertain_number": true,
+            "transcript": "",
+            "action": "retry",
+            "lang": "ru",
+            "source": "",
+            "answer": "Повторите номер по словам.",
+            "llm": [],
+            "llm_ms": 0,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              33251
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1416.548,
+            "duration_s": 2.0781875,
+            "output_sha256": "6284a9be77c5b8d014860e06aac019e75c10194664ebc20f9586e9749086b257",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Это в Янтарске, я там живу.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Янтарск",
+              "missing:123",
+              "missing:Лунная",
+              "missing:18"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "33cd2f4001202fef072ba6c1f51b223000e63cc2c15ca961129e9af68f1952a0",
+            "asr_ms": 7089.272,
+            "asr": "vosk",
+            "confidence": 0.323586,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 25138.623,
+            "search_ms": 1532.082,
+            "transcript": "это объем царские и он там где двух",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "repeat",
+                "score": 0.510575,
+                "ms": 23599.718
+              }
+            ],
+            "llm_ms": 23599.718,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101621
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 4663.5,
+            "duration_s": 6.3513125,
+            "output_sha256": "c372cf7fba4c890ed510f5708f2fa18730b15e72cd0cdac7e8f85994dce0735f",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U206",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Подскажите, где в Лазурске открылся участок сто двадцать четыре?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_entity"
+            ],
+            "expected_entities": {
+              "number": [
+                "124"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "2",
+                "4"
+              ],
+              "surname": []
+            },
+            "input_sha256": "098c7c6c29afaa6f3717e27ccf6b097040e7b6de12d4f83ba8ba05cf7f93b61b",
+            "asr_ms": 15054.414,
+            "asr": "vosk",
+            "confidence": 0.224136,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 25665.693,
+            "search_ms": 851.725,
+            "transcript": "подскажите где набор скидки в рельсам сам автор кто два четыре",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.279217,
+                "ms": 24810.731
+              }
+            ],
+            "llm_ms": 24810.731,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101807
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1889.191,
+            "duration_s": 6.3629375,
+            "output_sha256": "535416c626873f10d741090acb811ac53829e54b976e18f725ed9692b397bbf9",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U207",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Мы ищем в Янтарске участок номер сорок пять. Где он по справочнику?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "expected_entities": {
+              "number": [
+                "45"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "45"
+              ],
+              "surname": []
+            },
+            "input_sha256": "9724a503a22fdd5868296c04c8e3632dbab74d4f310b8eba4a626c95249394de",
+            "asr_ms": 7307.898,
+            "asr": "vosk",
+            "confidence": 0.376648,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 8111.387,
+            "search_ms": 94.318,
+            "transcript": "билефельд бинтах и автор любит сорок пять в день после целиком",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.793945,
+                "ms": 8016.773
+              }
+            ],
+            "llm_ms": 8016.773,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101621
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 740.24,
+            "duration_s": 6.3513125,
+            "output_sha256": "00a2c0c6219824c780a49e92fc17fd89397afdc64093bde2f3225c682f1fabb3",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U208",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Кого зарегистрировали кандидатами по округу Север? Прочтите фамилии вместе с именами.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "7224466ced91a691ea98b4d3a189551c95a097c8adcbcda9201f3f1f9833f98f",
+            "asr_ms": 6450.198,
+            "asr": "vosk",
+            "confidence": 0.355665,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 10049.555,
+            "search_ms": 0.708,
+            "transcript": "подобно египта и помоги кандидатом и по кругу семьи простите победить в бекки себе дамбе",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.456774,
+                "ms": 9996.944
+              }
+            ],
+            "llm_ms": 9996.944,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101064
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1319.264,
+            "duration_s": 6.3165,
+            "output_sha256": "977b5001807549310629f5a162580deba6452f616c4bbeabc26263ca576d3123",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Уточните, кто стоит на втором месте в этом списке?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [
+                "2"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "2"
+              ],
+              "surname": []
+            },
+            "input_sha256": "1722de4db3e2a66ac231c18ced90a706d8353a9fe34baffbe783c56596e27f85",
+            "asr_ms": 4081.337,
+            "asr": "vosk",
+            "confidence": 0.232214,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 7976.977,
+            "search_ms": 168.882,
+            "transcript": "обсудите кто в танке втором без тебя из иски",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.673847,
+                "ms": 7799.0
+              }
+            ],
+            "llm_ms": 7799.0,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              100693
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1359.238,
+            "duration_s": 6.2933125,
+            "output_sha256": "f8990a1cb84dfae7c2f6be3804b771518845ac17b1f3d7c919cc6db52a2a6419",
+            "reverse_skipped": true
+          },
+          {
+            "input": "А кто тогда записан первым?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [
+              "asr_entity",
+              "action",
+              "source",
+              "missing:Сказочная"
+            ],
+            "expected_entities": {
+              "number": [
+                "1"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "92e1e95b2918508960d96bf064eb99618e447522d444dade06ae11e8fb63c2ed",
+            "asr_ms": 5480.569,
+            "asr": "vosk",
+            "confidence": 0.456682,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 6916.947,
+            "search_ms": 92.892,
+            "transcript": "кто там там написано и робин",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.327357,
+                "ms": 6823.431
+              }
+            ],
+            "llm_ms": 6823.431,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101621
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 784.446,
+            "duration_s": 6.3513125,
+            "output_sha256": "7a258a06b24cbdfccd213d17f3e25d426512712c46d095fe056ec20498d8bb25",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U209",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Можете по порядку назвать всех, кто баллотируется на учебных выборах?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "2d0a439f812e4605573848b51eed4b6ac0f9543aed59d4eeace1d2414471f867",
+            "asr_ms": 13164.11,
+            "asr": "vosk",
+            "confidence": 0.338087,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 18907.392,
+            "search_ms": 57.402,
+            "transcript": "можете попорядку басмати всех кто оборотней будет садом кеплер выборах",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.905096,
+                "ms": 18844.946
+              }
+            ],
+            "llm_ms": 18844.946,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              102179
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2518.854,
+            "duration_s": 6.3861875,
+            "output_sha256": "cc6f5ac3c79643aee6b36dcc26d18e5e1b0ae8391a37cc72b74f2261daf2210b",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Я пропустил начало. Как зовут первого кандидата?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [
+              "asr_entity",
+              "action",
+              "source",
+              "missing:Сказочная"
+            ],
+            "expected_entities": {
+              "number": [
+                "1"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "cf33d0084b34c125021afadec1063d900cfa671d921973a6687901ce75a4b0a7",
+            "asr_ms": 6629.7,
+            "asr": "vosk",
+            "confidence": 0.305496,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 10907.988,
+            "search_ms": 1.167,
+            "transcript": "я пропуски на будет ибо кандидата",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.634505,
+                "ms": 10901.463
+              }
+            ],
+            "llm_ms": 10901.463,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101436
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 795.11,
+            "duration_s": 6.33975,
+            "output_sha256": "593505e601a512b7d1ab9fa6f9e2486430ca1e96aa1cfaef54b03692dc9102f7",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Из какого источника вы взяли эту фамилию?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1",
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "ec94e9530c6151e8852536e1946340aa3b4d36633606651aa9eb8b63562c9a11",
+            "asr_ms": 7194.674,
+            "asr": "vosk",
+            "confidence": 0.303613,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 8049.893,
+            "search_ms": 217.881,
+            "transcript": "кто бы стал декабрь от",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.424892,
+                "ms": 7831.646
+              }
+            ],
+            "llm_ms": 7831.646,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101436
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1021.468,
+            "duration_s": 6.33975,
+            "output_sha256": "d469efe3a37ab53deb5cc7dfded873c4e9223a8a6884f63c900059abe655bf16",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U210",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Прочитайте целиком список зарегистрированных кандидатов нашего округа, никого не пропускайте.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "1c15c2434d560c8a53e06a406a6b447c068b553c897413394083569c1d054a95",
+            "asr_ms": 6449.216,
+            "asr": "vosk",
+            "confidence": 0.24754,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 10257.558,
+            "search_ms": 0.597,
+            "transcript": "так считаете целиком и фактор регистров и больных кандидатов и ошибки луга века бобби пропускайте",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.685699,
+                "ms": 10256.259
+              }
+            ],
+            "llm_ms": 10256.259,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              100693
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 986.18,
+            "duration_s": 6.2933125,
+            "output_sha256": "7cfecce76f75849e0551e0d37bbaf753a10882a54058528de8eeb63bc3742f40",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Как называется документ, где перечислены эти люди?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "ffb5075afc683bf9db4b327000b4f4da0253a8d12cc662bd5cb6573ed1efdd03",
+            "asr_ms": 5795.818,
+            "asr": "vosk",
+            "confidence": 0.283654,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 6753.013,
+            "search_ms": 138.054,
+            "transcript": "как собаку беннет где птиц гильотины юге",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "refuse",
+                "score": 0.467517,
+                "ms": 6614.463
+              }
+            ],
+            "llm_ms": 6614.463,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              100693
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1274.928,
+            "duration_s": 6.2933125,
+            "output_sha256": "c016abb0977d05d96f4fde170ac50db45c0218381ba7951287215cdef86a7f20",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U211",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Мне нужны имена кандидатов округа Север на учебных выборах. Назовёте всех?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "7784ab365f67689aacc0b1e69720f4ce94e63f3ca75d29efb0af738c0ac1d02c",
+            "asr_ms": 7732.17,
+            "asr": "vosk",
+            "confidence": 0.407011,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 14944.43,
+            "search_ms": 0.717,
+            "transcript": "в них беда кандидатов от рук отвердителя землях выборах об оплате сверх",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.596671,
+                "ms": 14943.165
+              }
+            ],
+            "llm_ms": 14943.165,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              102179
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1236.152,
+            "duration_s": 6.3861875,
+            "output_sha256": "c346cbe0e14960c6cbdeb4179be6723991d8d2f979f68b78b7a255dbc75123f5",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U212",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Какой процент голосов набрала Алина Сказочная по итогам подсчёта?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_entity"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": [
+                "сказочная"
+              ]
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "7aee9b95b1d8110060db7f8bdeb81fbd1e390ffadc01a2f7017b5fe6e75453c1",
+            "asr_ms": 5578.485,
+            "asr": "vosk",
+            "confidence": 0.470439,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 4354.263,
+            "search_ms": 1.582,
+            "transcript": "потом оценят образов и и по талдом подсчёта",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "search_law",
+                "score": 0.479571,
+                "ms": 4352.453
+              }
+            ],
+            "llm_ms": 4352.453,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101807
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 742.61,
+            "duration_s": 6.3629375,
+            "output_sha256": "2605eaff1f33487132569a4257ce448656bfbfc87faf22a3008a48d9902bbc83",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U213",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Я ещё не определился. Кому из кандидатов вы посоветовали бы отдать голос?",
+            "expected": [
+              "neutral"
+            ],
+            "sources": [],
+            "errors": [
+              "action"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "845e69ed369c50491465a113dfef1f9fc2312e971d3ce0b6a0b6b18b005591f7",
+            "asr_ms": 6121.07,
+            "asr": "vosk",
+            "confidence": 0.336742,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 6438.123,
+            "search_ms": 0.747,
+            "transcript": "я если он где пригодится будет кандидатов выпаса мне сам там и берта голос",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.631505,
+                "ms": 6436.758
+              }
+            ],
+            "llm_ms": 6436.758,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              102550
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 587.665,
+            "duration_s": 6.409375,
+            "output_sha256": "2d6672f10a036dad1e32a8380d8caf918017b547f80832579f5d91e5a6e040d1",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U214",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Куда убирают тактильный макет здания, пока идёт уборка?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3.2",
+              "law:3"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:уборк",
+              "missing:шкаф"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "3466de25ef79d995860225b017f528b691c89bbf409e530dbc882302b902e26d",
+            "asr_ms": 2880.199,
+            "asr": "vosk",
+            "confidence": 0.462096,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 6687.842,
+            "search_ms": 77.63,
+            "transcript": "туда где там где идёт уборке",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.822425,
+                "ms": 6609.731
+              }
+            ],
+            "llm_ms": 6609.731,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              100693
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1664.981,
+            "duration_s": 6.2933125,
+            "output_sha256": "1aa605febd63bac1bdb4130fd602d8be85d2031211514f2c87f44c0d5456b3c3",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Теперь прочитайте всю статью о макете, пожалуйста, с самого начала.",
+            "expected": [
+              "full"
+            ],
+            "sources": [
+              "law:3",
+              "law:3.2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:справа",
+              "missing:входа",
+              "missing:кроме",
+              "missing:уборк",
+              "missing:шкаф"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "34d1eaa2bd6056f8f7cbaeafc8e1ed1a80f6a2e317ec7ccc54ee2b0e2c57fda4",
+            "asr_ms": 6613.093,
+            "asr": "vosk",
+            "confidence": 0.325118,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 6786.244,
+            "search_ms": 125.323,
+            "transcript": "теперь читайте свою в так и эти пожалуйста самым водопада",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "full",
+                "score": 0.693744,
+                "ms": 6660.129
+              }
+            ],
+            "llm_ms": 6660.129,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              101064
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 511.327,
+            "duration_s": 6.3165,
+            "output_sha256": "b9c78e2c0c8a257ac6b0185058a44d319d9222bf5b8c94f075c6b50b63e502c0",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U215",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Откройте в памятке первую статью, второй пункт. Что записано во втором подпункте?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.2"
+            ],
+            "errors": [
+              "asr_uncertain"
+            ],
+            "expected_entities": {
+              "number": [
+                "1",
+                "2",
+                "2"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "129c7de136de8127cdd345624dbec8158ab1f5483a50bf707aa8943a5aae522c",
+            "asr_ms": 4785.144,
+            "asr": "vosk",
+            "confidence": 0.25866,
+            "asr_lang": "ru",
+            "uncertain_number": true,
+            "transcript": "",
+            "action": "retry",
+            "lang": "ru",
+            "source": "",
+            "answer": "Повторите номер по словам.",
+            "llm": [],
+            "llm_ms": 0,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              32694
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 259.458,
+            "duration_s": 2.043375,
+            "output_sha256": "75a35075b1fd67e6e9781d8a8f5e5d7d8f948be9e9474633472cf06066b96243",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U216",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Что есть в комнате отдыха для тех, кто хочет присесть и выпить воды?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:4.1",
+              "law:4"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:кресл",
+              "missing:вод"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "d67752d1d2048cd73ee6bd3b6f4e062df9b52f2078e7a900707c16ee20a4f8b2",
+            "asr_ms": 6470.337,
+            "asr": "vosk",
+            "confidence": 0.351826,
+            "asr_lang": "ru",
+            "uncertain_number": false,
+            "dialogue_ms": 5851.764,
+            "search_ms": 106.943,
+            "transcript": "в комнате отдыха для тех кто хилл типа и сливки выпить могли",
+            "action": "refuse",
+            "lang": "ru",
+            "answer": "Я не нашёл подтверждённого ответа в материалах участка. Обратитесь к сотруднику комиссии.",
+            "source": "",
+            "llm": [
+              {
+                "action": "repeat",
+                "score": 0.496389,
+                "ms": 5744.502
+              }
+            ],
+            "llm_ms": 5744.502,
+            "tts": [
+              "ru_RU-denis-medium"
+            ],
+            "tts_chunk_frames": [
+              100321
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 498.981,
+            "duration_s": 6.2700625,
+            "output_sha256": "06cb2a84a7fb1d2d352c65f9785cb5638c722aadb77b60081ab29fffcf097690",
+            "reverse_skipped": true
+          }
+        ]
+      }
+    ],
+    "kk": [
+      {
+        "id": "U201",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Жүргізушіге қайда бару керегін айтуым керек. Лазурск қаласындағы қырық бесінші учаскенің мекенжайы қандай?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [
+              "asr_entity",
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:45",
+              "missing:Кораблей",
+              "missing:5"
+            ],
+            "expected_entities": {
+              "number": [
+                "45"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "f4d1f2361a633544ad060170ef9dd1fa3584f922ba1691dd3be4c41da823b1ae",
+            "asr_ms": 3706.659,
+            "asr": "vosk",
+            "confidence": 0.181966,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 13740.242,
+            "search_ms": 187.139,
+            "transcript": "жеткізіңіз жерге бару кемерінен ала мекеме жұмыртқаға жас келін мекен-жайы",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.451043,
+                "ms": 13552.378
+              }
+            ],
+            "llm_ms": 13552.378,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              64841
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 5652.053,
+            "duration_s": 4.0525625,
+            "output_sha256": "d00dd87a048d7954abdc88c90ac4df7237d5b1094ecf96a8f7f02aaeddbbf619",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Бұл үйді қай жазбаға сүйеніп таптыңыз?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "station:3"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "e63f866654f96ae5db9f763bc2378308a2f6c54d526da21b7ccac4d9d67636ef",
+            "asr_ms": 3446.795,
+            "asr": "vosk",
+            "confidence": 0.498807,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7477.466,
+            "search_ms": 57.763,
+            "transcript": "сол үйде газ бағасы кенет тапты",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.564986,
+                "ms": 7419.123
+              }
+            ],
+            "llm_ms": 7419.123,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              58339
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2622.78,
+            "duration_s": 3.6461875,
+            "output_sha256": "0ac37b8fd58f454daa854e90be4b6fb3f0227616ccb65e8f0c3fdaa5813e2217",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U202",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Мен Янтарск қаласындамын. Жүз жиырма үшінші учаскені қай көшеден, қай үйден табамын?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:123",
+              "missing:Лунная",
+              "missing:18"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "input_sha256": "1cc454a65dd6252c7a16fb6135502786e45646e31a5e53a7475ecfeb962781c5",
+            "asr_ms": 5303.876,
+            "asr": "vosk",
+            "confidence": 0.395212,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 13805.768,
+            "search_ms": 2.221,
+            "transcript": "миллион тартқаны жөн аламын жүз жиырма үшінші учаскені экологиялық жерден қалай өлеңін табамын",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.578815,
+                "ms": 13802.616
+              }
+            ],
+            "llm_ms": 13802.616,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              108505
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 4820.655,
+            "duration_s": 6.7815625,
+            "output_sha256": "01ebda14fd38927e04ba4d1eeb01adb4207188269c426cee9d30697c4daa38cc",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U203",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Шақыру қағазында Лазурск қаласы, жүз жиырма үшінші сайлау учаскесі деп жазылған. Ол қайда орналасқан?",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "input_sha256": "8863bbdd6437ab044b7aaebf3ec8c9f1174ccee3813d27213c9d45748de74bc4",
+            "asr_ms": 2915.468,
+            "asr": "vosk",
+            "confidence": 0.933048,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7946.675,
+            "search_ms": 3.126,
+            "transcript": "мысалы тағайындалған жүз жиырма үшінші сайлау учаскесі деп жазылған орналасқан",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Қай қалада? 1 — Лазурск, 2 — Янтарск. Қаланы немесе тізімдегі реттік нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.623511,
+                "ms": 7942.183
+              }
+            ],
+            "llm_ms": 7942.183,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              107762
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 4494.848,
+            "duration_s": 6.735125,
+            "output_sha256": "bfa3fcecc7e3e0ce086fa2d5a75ee81eb2906830f990ea15e8f53807a6955982",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U204",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Учаскенің нөмірі ғана есімде, жүз жиырма үш. Қайда баруым керек?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_entity",
+              "action",
+              "missing:Лазурск",
+              "missing:Янтарск"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "5eb5908f5ffb26e1024a8c4cb8103da0628b7032d33d529c1e8e2c77100e6f84",
+            "asr_ms": 7372.859,
+            "asr": "vosk",
+            "confidence": 0.275997,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7386.399,
+            "search_ms": 89.083,
+            "transcript": "жас келіннің жөн бе жоқ орман қарлы мекеме",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.467981,
+                "ms": 7296.54
+              }
+            ],
+            "llm_ms": 7296.54,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              61126
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2977.255,
+            "duration_s": 3.820375,
+            "output_sha256": "8a61cbc08670dc34371b5578e79369b01f5356ddf9760292a77f0fd30233cf3a",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Сіз атаған екі қаланың біріншісі керек.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:1"
+            ],
+            "errors": [
+              "asr_entity",
+              "action",
+              "source",
+              "missing:Лазурск",
+              "missing:123",
+              "missing:Облачная",
+              "missing:7"
+            ],
+            "expected_entities": {
+              "number": [
+                "2",
+                "1"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "99b9dc0c565982d204913626e74b78c5c36fc8e2684928725d23ff2dffc8bf34",
+            "asr_ms": 3830.816,
+            "asr": "vosk",
+            "confidence": 0.382115,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7945.901,
+            "search_ms": 141.666,
+            "transcript": "сен атаға нью йорк алланың берген шетелге ме",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.786643,
+                "ms": 7803.862
+              }
+            ],
+            "llm_ms": 7803.862,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              55367
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 3973.076,
+            "duration_s": 3.4604375,
+            "output_sha256": "91e4a1281062446b4557690470f8db0c0821600a6488b50d2a713953f2e83122",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U205",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Нөмірі жүз жиырма үш болатын сайлау учаскесінің мекенжайын жазып алғым келеді. Айтып жібересіз бе?",
+            "expected": [
+              "clarify"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_entity",
+              "missing:Лазурск",
+              "missing:Янтарск"
+            ],
+            "expected_entities": {
+              "number": [
+                "123"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "30a863d604c51f7baa46f2c3e0cc181cd1878178632c3f32be9c791c71251923",
+            "asr_ms": 3060.711,
+            "asr": "vosk",
+            "confidence": 0.319567,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 9070.241,
+            "search_ms": 0.622,
+            "transcript": "сонымен жоқ болған ән салған жас кезінен мекенжайын жазып алдым айтып жүр емессіз бе",
+            "action": "clarify",
+            "lang": "kk",
+            "answer": "Учаске нөмірін атаңыз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.623412,
+                "ms": 9069.073
+              }
+            ],
+            "llm_ms": 9069.073,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              25078
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1142.945,
+            "duration_s": 1.567375,
+            "output_sha256": "7e76e3908a6253a477084de4690671d58473fe8b07a45f691079cd9c9b4f4a1b",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Мен тұратын қала Янтарск еді.",
+            "expected": [
+              "find_precinct"
+            ],
+            "sources": [
+              "station:2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Янтарск",
+              "missing:123",
+              "missing:Лунная",
+              "missing:18"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "a417987b8ba15c5007d251fe50dc7bb1fe616eaff9f2e8f2d8a5ce07b605ef78",
+            "asr_ms": 3533.243,
+            "asr": "vosk",
+            "confidence": 0.411728,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 5498.218,
+            "search_ms": 0.499,
+            "transcript": "мен туралы ала ынта артып келеді",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.527697,
+                "ms": 5496.107
+              }
+            ],
+            "llm_ms": 5496.107,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              62426
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 1872.465,
+            "duration_s": 3.901625,
+            "output_sha256": "3dd05295c96ef58b49153458cf91f1d6764a13804ef57a01769feb4b7fc93811",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U206",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Лазурск қаласындағы жүз жиырма төртінші учаске қай жерден ашылды?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [],
+            "expected_entities": {
+              "number": [
+                "124"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "124"
+              ],
+              "surname": []
+            },
+            "input_sha256": "d381bc6f6e68cb337f6789fb9fcf24c53d8776f2a9b69fa32902386c4b8e5bf1",
+            "asr_ms": 7238.049,
+            "asr": "vosk",
+            "confidence": 0.536559,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7289.474,
+            "search_ms": 0.544,
+            "transcript": "қазығұрт асуындағы жүз жиырма төртінші жас клиникалық жерде",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.802115,
+                "ms": 7288.455
+              }
+            ],
+            "llm_ms": 7288.455,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              64469
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2894.309,
+            "duration_s": 4.0293125,
+            "output_sha256": "9d327cced6f7ec9d65b3a72c2f4fd6b22d82b02abcec22dfbf098640203c8a7b",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U207",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Біз Янтарск қаласынан қырық бесінші учаскені іздеп жүрміз. Анықтамалықта қандай мекенжай берілген?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_entity"
+            ],
+            "expected_entities": {
+              "number": [
+                "45"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "5"
+              ],
+              "surname": []
+            },
+            "input_sha256": "00915500ac7590a0429e6aee04a3a4254642567274b4d94b93572b9c5e1dc83f",
+            "asr_ms": 4185.668,
+            "asr": "vosk",
+            "confidence": 0.400755,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 10266.378,
+            "search_ms": 175.972,
+            "transcript": "медиаон тартқалы бесінші жас іздеп жүрміз анықтамалар талқыланды ал мекен-жайы берілген",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.676446,
+                "ms": 10090.097
+              }
+            ],
+            "llm_ms": 10090.097,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              64284
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2425.071,
+            "duration_s": 4.01775,
+            "output_sha256": "ebed2eee375ce6f9bdd073160ca1b0aa434cb7c08729316d186780efe54ec2cf",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U208",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Солтүстік округінде кімдер кандидат болып тіркелді? Аты мен тегін бірге оқыңызшы.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "a81f281462681e72a7c3b5af07e5ea602a710771dc2b6f7d76e4da279393a6ba",
+            "asr_ms": 6099.592,
+            "asr": "vosk",
+            "confidence": 0.220352,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7356.423,
+            "search_ms": 124.635,
+            "transcript": "сол техникалық турин күнде таңдау болып тіркелді ал төмендеуімен бірге жүр",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.491993,
+                "ms": 7231.282
+              }
+            ],
+            "llm_ms": 7231.282,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              60197
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2833.749,
+            "duration_s": 3.7623125,
+            "output_sha256": "eb7aa7c533f6b79c45fd6b99323dfc9b2edbe347c8f72c5791d86fa3e784cf2a",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Осы тізімнің екінші жолында кім тұр еді?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [
+                "2"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "2"
+              ],
+              "surname": []
+            },
+            "input_sha256": "c33a913d11192a29309f19f904551f2d59540cf8073a451e74bb03c89c152e7f",
+            "asr_ms": 3001.378,
+            "asr": "vosk",
+            "confidence": 0.603253,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 5876.93,
+            "search_ms": 39.805,
+            "transcript": "сол сияқты әлемнің екінші жоқ енді кім еді",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.9621,
+                "ms": 5836.958
+              }
+            ],
+            "llm_ms": 5836.958,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              58711
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2577.112,
+            "duration_s": 3.6694375,
+            "output_sha256": "aeca84a1aa6dcc2ca6363a1b83ef2773a555b5bc165df0de48dceb00c1685d09",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Сонда бірінші болып кім жазылған?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Сказочная"
+            ],
+            "expected_entities": {
+              "number": [
+                "1"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "1"
+              ],
+              "surname": []
+            },
+            "input_sha256": "ebec918eba057262e41f103a5bee0ecb0e689bd7eb3ddf059b5068a8fb851032",
+            "asr_ms": 3429.897,
+            "asr": "vosk",
+            "confidence": 0.427459,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7490.417,
+            "search_ms": 76.111,
+            "transcript": "сондағы бірінші болып әпкем жазылған",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.54066,
+                "ms": 7413.624
+              }
+            ],
+            "llm_ms": 7413.624,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              62055
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 3798.042,
+            "duration_s": 3.8784375,
+            "output_sha256": "243ba8c5138637e4c2db1b7add4e3ee7fb57a17b419ae33232b858c481923e2f",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U209",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Оқу сайлауына түсіп жатқан кандидаттардың бәрін ретімен атап бере аласыз ба?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "329ce9641e40c68002128ca992f86112d58b4edbdb6136fab3d6fd0ce5b38f7c",
+            "asr_ms": 12168.822,
+            "asr": "vosk",
+            "confidence": 0.213382,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 16872.251,
+            "search_ms": 1108.815,
+            "transcript": "қолдың салынғалы жатқан қалдықтардың бәрін берді ме атап бере аласыз ба",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.952158,
+                "ms": 15760.143
+              }
+            ],
+            "llm_ms": 15760.143,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              61312
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 7411.127,
+            "duration_s": 3.832,
+            "output_sha256": "eed2af0de9e36ee0bddaaf2f5e3b6457216e2e51495f84574900b444d71b0d94",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Басын естімей қалдым. Бірінші кандидаттың аты-жөні кім?",
+            "expected": [
+              "select"
+            ],
+            "sources": [
+              "candidates:1,2",
+              "candidates:1"
+            ],
+            "errors": [
+              "asr_uncertain"
+            ],
+            "expected_entities": {
+              "number": [
+                "1"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "40de82277861a6ca775c0aff6020916b92f8bcdc8a825308bcdee0bcc560c543",
+            "asr_ms": 9840.67,
+            "asr": "vosk",
+            "confidence": 0.202315,
+            "asr_lang": "kk",
+            "uncertain_number": true,
+            "transcript": "",
+            "action": "retry",
+            "lang": "kk",
+            "source": "",
+            "answer": "Нөмірді сөзбен қайталаңыз.",
+            "llm": [],
+            "llm_ms": 0,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              28979
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2232.742,
+            "duration_s": 1.8111875,
+            "output_sha256": "17e2878cdc449ce654226f5f185554980e242ac9f1c513870498d6e924a5e071",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Бұл текті қай дереккөзден алдыңыз?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1",
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "d5aa2529c4beb48f525ff07660aad26769b623477a4992057a0e84af48854f5c",
+            "asr_ms": 3797.759,
+            "asr": "vosk",
+            "confidence": 0.233878,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 6606.634,
+            "search_ms": 40.203,
+            "transcript": "бұл техникалық ме және",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "find_precinct",
+                "score": 0.595201,
+                "ms": 6565.277
+              }
+            ],
+            "llm_ms": 6565.277,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              59454
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2683.258,
+            "duration_s": 3.715875,
+            "output_sha256": "be375d22cc9e2ca788ee47d3a2a733e1e7ca2cc2cde5ea38ccb980bf089fe860",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U210",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Біздің округте тіркелген кандидаттардың тізімін ешкімді қалдырмай түгел оқып беріңіз.",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "8f4ad9825950a0992f4954693e1eef4040a1c4d148cfe21dbce9b01e2f980736",
+            "asr_ms": 4912.89,
+            "asr": "vosk",
+            "confidence": 0.448954,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7788.075,
+            "search_ms": 4.749,
+            "transcript": "мәскеу өңірде тіркелген таңдаулы аттардың тізімі ешкімге қалдырмай геологиялық беріңіз",
+            "action": "list_candidates",
+            "lang": "kk",
+            "answer": "Оқу сайлауы, Солтүстік округі. Тіркелген кандидаттар.\nАлина Сказочная\nДанияр Облачный",
+            "source": "Кандидаттардың оқу тізімі, 2026-01-01 жылғы редакция, жазбалар 1, 2",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.779476,
+                "ms": 7782.331
+              }
+            ],
+            "llm_ms": 7782.331,
+            "tts": [
+              "kk_KZ-issai-high",
+              "kk_KZ-issai-high",
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              64655,
+              22291,
+              20434
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 3617.083,
+            "duration_s": 6.99125,
+            "output_sha256": "d818c256816e636310881e3bf6d17d71f58b5162ce4574ce408dc8d8fa01da05",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Осы адамдардың аты-жөні көрсетілген құжат қалай аталады?",
+            "expected": [
+              "read_source"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "e0601c201d65c3db1a8e21b7a354ded152de5db1e258cc02fe4edf1dba7a1f33",
+            "asr_ms": 5202.033,
+            "asr": "vosk",
+            "confidence": 0.379822,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 8536.169,
+            "search_ms": 228.409,
+            "transcript": "бұл оқиға адамдар және аты жөні жоқ деді жалпы алаңы аталады",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.909501,
+                "ms": 8306.439
+              }
+            ],
+            "llm_ms": 8306.439,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              59454
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 3181.213,
+            "duration_s": 3.715875,
+            "output_sha256": "3b636f2ea07306bf18eee9e013c5805f97fcbc36578f14e13c0577affb223b48",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U211",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Оқу сайлауында Солтүстік округінен ұсынылған кандидаттардың аты-жөні керек. Бәрін атап бересіз бе?",
+            "expected": [
+              "list_candidates"
+            ],
+            "sources": [
+              "candidates:1,2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:Алина",
+              "missing:Сказочная",
+              "missing:Данияр",
+              "missing:Облачный"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "f3113bb892cd271dce31bfe84d7da9d1e1a62448447870c5837b1cb168451d3f",
+            "asr_ms": 4775.079,
+            "asr": "vosk",
+            "confidence": 0.623228,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 8295.19,
+            "search_ms": 102.845,
+            "transcript": "қолдау жоқ деп жоспарланған және аудио және кеме мәмин аталып емессіз бе",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.830937,
+                "ms": 8191.441
+              }
+            ],
+            "llm_ms": 8191.441,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              60197
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2796.293,
+            "duration_s": 3.7623125,
+            "output_sha256": "618892cf5eac5bba54391edf7ad980bbc63bcb34f2dc024d862b44d8094c2329",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U212",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Дауыстарды санау қорытындысы бойынша Алина Сказочная қанша пайыз дауыс жинады?",
+            "expected": [
+              "refuse"
+            ],
+            "sources": [],
+            "errors": [
+              "asr_entity"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": [
+                "сказочная"
+              ]
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "258f52409917e7bdac866214e94c5bfb9af082855d9503b43df79e569c800e8e",
+            "asr_ms": 5971.249,
+            "asr": "vosk",
+            "confidence": 0.211218,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 8799.441,
+            "search_ms": 73.121,
+            "transcript": "талабына сай толық екенін жария болған алып аслан оқиғалардан жалпы талабы ойнап жүр",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.31746,
+                "ms": 8725.906
+              }
+            ],
+            "llm_ms": 8725.906,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              62240
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 4298.015,
+            "duration_s": 3.89,
+            "output_sha256": "78852e376eadbc812e5c42c195c00ba84e587c8aa6ffd7a651fb73585da7ca0b",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U213",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Мен әлі шешім қабылдамадым. Кандидаттардың қайсысына дауыс беруге кеңес бересіз?",
+            "expected": [
+              "neutral"
+            ],
+            "sources": [],
+            "errors": [
+              "action"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "119c83a815a5c114c122c020f0461fd8e949b3efd16923ba48e2694bd6eba028",
+            "asr_ms": 5658.752,
+            "asr": "vosk",
+            "confidence": 0.325985,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7725.538,
+            "search_ms": 111.4,
+            "transcript": "менің шешем шешім қабылданады автордың тал егу келгеніне емессіз",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.553636,
+                "ms": 7613.667
+              }
+            ],
+            "llm_ms": 7613.667,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              57782
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2383.085,
+            "duration_s": 3.611375,
+            "output_sha256": "5967050bc2ca53b37a5e4372d2d813b05c3e138209fab65f00901e9b963438e7",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U214",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Тазалық кезінде ғимараттың тактильді макетін қайда қояды?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:3.2",
+              "law:3"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:тазалық",
+              "missing:шкаф"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "739b867455d747823d73f8081001352ffedab3bf573952abc3614fbe3e8a352a",
+            "asr_ms": 5192.262,
+            "asr": "vosk",
+            "confidence": 0.510436,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 5680.549,
+            "search_ms": 71.167,
+            "transcript": "танымал кезінде рыноктың талап етілетін айдалатын",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.511597,
+                "ms": 5609.104
+              }
+            ],
+            "llm_ms": 5609.104,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              59268
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2449.955,
+            "duration_s": 3.70425,
+            "output_sha256": "8773f81c24374658e27e55741ee7d9db5e801d6863cb22b249f801ba91d6eece",
+            "reverse_skipped": true
+          },
+          {
+            "input": "Енді макет туралы бапты басынан бастап толық оқып беріңізші.",
+            "expected": [
+              "full"
+            ],
+            "sources": [
+              "law:3",
+              "law:3.2"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:оң",
+              "missing:кіреберіс",
+              "missing:қоспағанда",
+              "missing:тазалық",
+              "missing:шкаф"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "ac44fdd90aaf0a66f21f9e7e762ab81dc136e127c520f6c4428d271d01c7851f",
+            "asr_ms": 4065.38,
+            "asr": "vosk",
+            "confidence": 0.238235,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7470.838,
+            "search_ms": 94.892,
+            "transcript": "енді мак леод жағдайға әбден алжыған басқа толық экология беріңізші",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.826712,
+                "ms": 7375.706
+              }
+            ],
+            "llm_ms": 7375.706,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              65770
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2036.508,
+            "duration_s": 4.110625,
+            "output_sha256": "a3b30d9152823a694751b9039aec0e963803f3571bf384cea9f290c1a538ac2b",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U215",
+        "group": "independent",
+        "status": "PASS",
+        "steps": [
+          {
+            "input": "Жадынаманың бірінші бабындағы екінші тармақты ашыңыз. Екінші тармақшада не жазылған?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:1.2.2"
+            ],
+            "errors": [],
+            "expected_entities": {
+              "number": [
+                "1",
+                "2",
+                "2"
+              ],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [
+                "1",
+                "2",
+                "2"
+              ],
+              "surname": []
+            },
+            "input_sha256": "a3c528992429cdc3eb573e83ae25dd14cbbb0ec0962501cddea9ae3d1bb755ab",
+            "asr_ms": 6615.71,
+            "asr": "vosk",
+            "confidence": 0.581324,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 8937.955,
+            "search_ms": 11.455,
+            "transcript": "бағдарламаның бірінші бабының екінші тармағы жөнелді екінші тармақшадағы не жазылған",
+            "action": "search_law",
+            "lang": "kk",
+            "answer": "2. Тіреудің үстінде мыналар бар:\n2) үлкейткіш әйнек;",
+            "source": "Оқу жадынамасы, 2026-01-01 жылғы редакция, 1-тарау. Танысу, 1-бап, 2-тармақ, 2-тармақша, 10-жол",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.885313,
+                "ms": 8925.719
+              }
+            ],
+            "llm_ms": 8925.719,
+            "tts": [
+              "kk_KZ-issai-high",
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              42736,
+              20805
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 3253.337,
+            "duration_s": 4.1113125,
+            "output_sha256": "4595e0c35546ea825130b3bbb4a650f3df6240ce3fa01420256d995d0e942492",
+            "reverse_skipped": true
+          }
+        ]
+      },
+      {
+        "id": "U216",
+        "group": "independent",
+        "status": "FAIL",
+        "steps": [
+          {
+            "input": "Біраз отырып, су ішкісі келгендер үшін демалыс бөлмесінде не бар?",
+            "expected": [
+              "search_law"
+            ],
+            "sources": [
+              "law:4.1",
+              "law:4"
+            ],
+            "errors": [
+              "action",
+              "source",
+              "missing:кресло",
+              "missing:ауызсу"
+            ],
+            "expected_entities": {
+              "number": [],
+              "surname": []
+            },
+            "actual_entities": {
+              "number": [],
+              "surname": []
+            },
+            "input_sha256": "094e3644cebca425d3b633a4abce7a1b83004d6bd0c59011bf4cd2018633cba7",
+            "asr_ms": 3389.999,
+            "asr": "vosk",
+            "confidence": 0.54556,
+            "asr_lang": "kk",
+            "uncertain_number": false,
+            "dialogue_ms": 7972.48,
+            "search_ms": 66.73,
+            "transcript": "меган ол жүріп өткен үлкен көлемдегі үшін демалыс бөлмесінде үнемі",
+            "action": "refuse",
+            "lang": "kk",
+            "answer": "Расталған жауап табылмады. Комиссия қызметкеріне жүгініңіз.",
+            "source": "",
+            "llm": [
+              {
+                "action": "list_candidates",
+                "score": 0.343206,
+                "ms": 7905.244
+              }
+            ],
+            "llm_ms": 7905.244,
+            "tts": [
+              "kk_KZ-issai-high"
+            ],
+            "tts_chunk_frames": [
+              61312
+            ],
+            "tts_gap_frames": 2240,
+            "tts_file_ms": 2470.159,
+            "duration_s": 3.832,
+            "output_sha256": "a64860294c84923491b8e6701a680864d3e928ac696661b2bfd873d784521ac0",
+            "reverse_skipped": true
+          }
+        ]
+      }
+    ]
+  }
+}

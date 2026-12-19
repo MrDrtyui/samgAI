@@ -1,0 +1,3236 @@
+{
+  "lock_sha256": "e1a70e37e44dbfd0fc6ca002e526d01329d6a85f2dc96411f4005bb1fc22d3c0",
+  "trace_sha256": "d933f90057bec5adb9752e765798f1d6c478c6c4840faa1bb7b50df94dd1b52d",
+  "runs": [
+    {
+      "event": "run",
+      "time": "2026-12-17T04:26:49+05:00",
+      "freeze": "e1a70e37e44dbfd0fc6ca002e526d01329d6a85f2dc96411f4005bb1fc22d3c0",
+      "platform": "Darwin",
+      "arch": "arm64",
+      "python": "3.12.16"
+    },
+    {
+      "event": "run",
+      "time": "2026-12-17T04:30:22+05:00",
+      "freeze": "e1a70e37e44dbfd0fc6ca002e526d01329d6a85f2dc96411f4005bb1fc22d3c0",
+      "platform": "Darwin",
+      "arch": "arm64",
+      "python": "3.12.16"
+    },
+    {
+      "event": "run",
+      "time": "2026-12-17T05:22:22+05:00",
+      "freeze": "e1a70e37e44dbfd0fc6ca002e526d01329d6a85f2dc96411f4005bb1fc22d3c0",
+      "platform": "Darwin",
+      "arch": "arm64",
+      "python": "3.12.16"
+    },
+    {
+      "event": "run",
+      "time": "2026-12-17T05:35:50+05:00",
+      "freeze": "e1a70e37e44dbfd0fc6ca002e526d01329d6a85f2dc96411f4005bb1fc22d3c0",
+      "platform": "Darwin",
+      "arch": "arm64",
+      "python": "3.12.16"
+    }
+  ],
+  "last": "2026-12-17T05:58:31+05:00",
+  "n": 384,
+  "nice": [
+    0
+  ],
+  "warm_action": {
+    "n": 93,
+    "p50_ms": 1594.02,
+    "p95_ms": 2733.22,
+    "max_ms": 3427.49
+  },
+  "warm_three": {
+    "n": 95,
+    "p50_ms": 8179.08,
+    "p95_ms": 12023.64,
+    "max_ms": 13176.5
+  },
+  "cold_ms": [
+    24951.83,
+    17028.36,
+    9639.18,
+    10171.41
+  ],
+  "min_free_percent": 33,
+  "swapout_bytes_system": 8289239040,
+  "pauses": 4,
+  "replay_calls": 96,
+  "criteria_met": false,
+  "metrics": {
+    "both": {
+      "action": {
+        "tp": 16,
+        "fp": 16,
+        "tn": 32,
+        "fn": 32,
+        "fpr": 0.33333,
+        "recall": 0.33333,
+        "exact_pairs": 2,
+        "pairs": 48
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 48,
+        "fn": 48,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 48
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 48,
+        "fn": 48,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 48
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 48,
+        "fn": 48,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 48
+      },
+      "engine": {
+        "tp": 25,
+        "fp": 2,
+        "tn": 46,
+        "fn": 23,
+        "fpr": 0.04167,
+        "recall": 0.52083,
+        "exact_pairs": 23,
+        "pairs": 48
+      },
+      "engine_number": {
+        "tp": 25,
+        "fp": 2,
+        "tn": 46,
+        "fn": 23,
+        "fpr": 0.04167,
+        "recall": 0.52083,
+        "exact_pairs": 23,
+        "pairs": 48
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 48,
+        "fn": 48,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 48
+      }
+    },
+    "ru": {
+      "action": {
+        "tp": 8,
+        "fp": 10,
+        "tn": 14,
+        "fn": 16,
+        "fpr": 0.41667,
+        "recall": 0.33333,
+        "exact_pairs": 0,
+        "pairs": 24
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      },
+      "engine": {
+        "tp": 15,
+        "fp": 2,
+        "tn": 22,
+        "fn": 9,
+        "fpr": 0.08333,
+        "recall": 0.625,
+        "exact_pairs": 13,
+        "pairs": 24
+      },
+      "engine_number": {
+        "tp": 15,
+        "fp": 2,
+        "tn": 22,
+        "fn": 9,
+        "fpr": 0.08333,
+        "recall": 0.625,
+        "exact_pairs": 13,
+        "pairs": 24
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      }
+    },
+    "kk": {
+      "action": {
+        "tp": 8,
+        "fp": 6,
+        "tn": 18,
+        "fn": 16,
+        "fpr": 0.25,
+        "recall": 0.33333,
+        "exact_pairs": 2,
+        "pairs": 24
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      },
+      "engine": {
+        "tp": 10,
+        "fp": 0,
+        "tn": 24,
+        "fn": 14,
+        "fpr": 0.0,
+        "recall": 0.41667,
+        "exact_pairs": 10,
+        "pairs": 24
+      },
+      "engine_number": {
+        "tp": 10,
+        "fp": 0,
+        "tn": 24,
+        "fn": 14,
+        "fpr": 0.0,
+        "recall": 0.41667,
+        "exact_pairs": 10,
+        "pairs": 24
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 24,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 24
+      }
+    },
+    "number": {
+      "action": {
+        "tp": 8,
+        "fp": 7,
+        "tn": 1,
+        "fn": 0,
+        "fpr": 0.875,
+        "recall": 1.0,
+        "exact_pairs": 1,
+        "pairs": 8
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "engine": {
+        "tp": 8,
+        "fp": 0,
+        "tn": 8,
+        "fn": 0,
+        "fpr": 0.0,
+        "recall": 1.0,
+        "exact_pairs": 8,
+        "pairs": 8
+      },
+      "engine_number": {
+        "tp": 8,
+        "fp": 0,
+        "tn": 8,
+        "fn": 0,
+        "fpr": 0.0,
+        "recall": 1.0,
+        "exact_pairs": 8,
+        "pairs": 8
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      }
+    },
+    "part": {
+      "action": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "engine": {
+        "tp": 3,
+        "fp": 1,
+        "tn": 7,
+        "fn": 5,
+        "fpr": 0.125,
+        "recall": 0.375,
+        "exact_pairs": 2,
+        "pairs": 8
+      },
+      "engine_number": {
+        "tp": 3,
+        "fp": 1,
+        "tn": 7,
+        "fn": 5,
+        "fpr": 0.125,
+        "recall": 0.375,
+        "exact_pairs": 2,
+        "pairs": 8
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      }
+    },
+    "prohibition": {
+      "action": {
+        "tp": 1,
+        "fp": 2,
+        "tn": 6,
+        "fn": 7,
+        "fpr": 0.25,
+        "recall": 0.125,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "engine": {
+        "tp": 2,
+        "fp": 1,
+        "tn": 7,
+        "fn": 6,
+        "fpr": 0.125,
+        "recall": 0.25,
+        "exact_pairs": 1,
+        "pairs": 8
+      },
+      "engine_number": {
+        "tp": 2,
+        "fp": 1,
+        "tn": 7,
+        "fn": 6,
+        "fpr": 0.125,
+        "recall": 0.25,
+        "exact_pairs": 1,
+        "pairs": 8
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      }
+    },
+    "property": {
+      "action": {
+        "tp": 3,
+        "fp": 4,
+        "tn": 4,
+        "fn": 5,
+        "fpr": 0.5,
+        "recall": 0.375,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "engine": {
+        "tp": 7,
+        "fp": 0,
+        "tn": 8,
+        "fn": 1,
+        "fpr": 0.0,
+        "recall": 0.875,
+        "exact_pairs": 7,
+        "pairs": 8
+      },
+      "engine_number": {
+        "tp": 7,
+        "fp": 0,
+        "tn": 8,
+        "fn": 1,
+        "fpr": 0.0,
+        "recall": 0.875,
+        "exact_pairs": 7,
+        "pairs": 8
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      }
+    },
+    "replacement": {
+      "action": {
+        "tp": 4,
+        "fp": 3,
+        "tn": 5,
+        "fn": 4,
+        "fpr": 0.375,
+        "recall": 0.5,
+        "exact_pairs": 1,
+        "pairs": 8
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "engine": {
+        "tp": 1,
+        "fp": 0,
+        "tn": 8,
+        "fn": 7,
+        "fpr": 0.0,
+        "recall": 0.125,
+        "exact_pairs": 1,
+        "pairs": 8
+      },
+      "engine_number": {
+        "tp": 1,
+        "fp": 0,
+        "tn": 8,
+        "fn": 7,
+        "fpr": 0.0,
+        "recall": 0.125,
+        "exact_pairs": 1,
+        "pairs": 8
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      }
+    },
+    "unknown": {
+      "action": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "action_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      },
+      "engine": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 8,
+        "fn": 4,
+        "fpr": 0.0,
+        "recall": 0.5,
+        "exact_pairs": 4,
+        "pairs": 8
+      },
+      "engine_number": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 8,
+        "fn": 4,
+        "fpr": 0.0,
+        "recall": 0.5,
+        "exact_pairs": 4,
+        "pairs": 8
+      },
+      "engine_slots_number": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 8,
+        "fn": 8,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "exact_pairs": 0,
+        "pairs": 8
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "01.ru.yes",
+      "pair": "01.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "law",
+        "keys": [
+          "1.1..body.1"
+        ],
+        "sourced": true,
+        "result_sha256": "839e7d87d8f85af2f14debe6cc515f285026802b1f2a3d53807e4b941d10f699"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "01.ru.no",
+      "pair": "01.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "01.kk.yes",
+      "pair": "01.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "lamp"
+        ],
+        "sourced": true,
+        "result_sha256": "6e602a38de12e278f5d528461b73c47f0c90e8b528050849a8fb743dcf7ad17f"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "01.kk.no",
+      "pair": "01.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "02.ru.yes",
+      "pair": "02.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "02.ru.no",
+      "pair": "02.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "02.kk.yes",
+      "pair": "02.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "02.kk.no",
+      "pair": "02.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "03.ru.yes",
+      "pair": "03.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "43c97e974724837d7420b9e3146f5f8f8d2b27425104cc716b814cabb1d0af95"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "03.ru.no",
+      "pair": "03.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "43c97e974724837d7420b9e3146f5f8f8d2b27425104cc716b814cabb1d0af95"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "03.kk.yes",
+      "pair": "03.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "03.kk.no",
+      "pair": "03.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "04.ru.yes",
+      "pair": "04.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "04.ru.no",
+      "pair": "04.ru",
+      "lang": "ru",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "04.kk.yes",
+      "pair": "04.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "04.kk.no",
+      "pair": "04.kk",
+      "lang": "kk",
+      "family": "part",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "05.ru.yes",
+      "pair": "05.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "lamp"
+        ],
+        "sourced": true,
+        "result_sha256": "3b95d6684fca0e32d93679bb59379094fc2d5a741615e6195787259f4ae675c0"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "05.ru.no",
+      "pair": "05.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "05.kk.yes",
+      "pair": "05.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "05.kk.no",
+      "pair": "05.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "06.ru.yes",
+      "pair": "06.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "east"
+        ],
+        "sourced": true,
+        "result_sha256": "36ec9fdd2fa20be385ce9159d7f3ac3b3d5ad65f81eb717b0e27e5fc45589732"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "06.ru.no",
+      "pair": "06.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "06.kk.yes",
+      "pair": "06.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "east"
+        ],
+        "sourced": true,
+        "result_sha256": "95cc94b91d524895a3afbe51727044aab5b39fd8ba43250b932500460bfb0798"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "06.kk.no",
+      "pair": "06.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "07.ru.yes",
+      "pair": "07.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "tablet"
+        ],
+        "sourced": true,
+        "result_sha256": "26c388668d095c67f8d4d05023e751a02f8c7a348dcc299dae4e6b2eb015331a"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "07.ru.no",
+      "pair": "07.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "07.kk.yes",
+      "pair": "07.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "tablet"
+        ],
+        "sourced": true,
+        "result_sha256": "85fe3eab60b08e74465c76f40b9739ffa5f69eb00c80ee9340fc87d52ff3d45d"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "07.kk.no",
+      "pair": "07.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "08.ru.yes",
+      "pair": "08.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "43c97e974724837d7420b9e3146f5f8f8d2b27425104cc716b814cabb1d0af95"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "08.ru.no",
+      "pair": "08.ru",
+      "lang": "ru",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "08.kk.yes",
+      "pair": "08.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "41eb44fb459cda4a3ce1cfcf2a02acd4d3e409d212c3033d667996acd57000be"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "08.kk.no",
+      "pair": "08.kk",
+      "lang": "kk",
+      "family": "property",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "09.ru.yes",
+      "pair": "09.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "east"
+        ],
+        "sourced": true,
+        "result_sha256": "36ec9fdd2fa20be385ce9159d7f3ac3b3d5ad65f81eb717b0e27e5fc45589732"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "09.ru.no",
+      "pair": "09.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [
+        "268"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "09.kk.yes",
+      "pair": "09.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "east"
+        ],
+        "sourced": true,
+        "result_sha256": "95cc94b91d524895a3afbe51727044aab5b39fd8ba43250b932500460bfb0798"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "09.kk.no",
+      "pair": "09.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [
+        "268"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "10.ru.yes",
+      "pair": "10.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "west"
+        ],
+        "sourced": true,
+        "result_sha256": "396fe7afa4699a52c7d6376851ff19cbfe3a206cf8ee6ac92bc0d3a1e0e32958"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "10.ru.no",
+      "pair": "10.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [
+        "691"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "10.kk.yes",
+      "pair": "10.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "west"
+        ],
+        "sourced": true,
+        "result_sha256": "aef17e228d6ebf0ddabcd2e3c275fe1fdebd365a772c0f89da107ce5f9dab543"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "10.kk.no",
+      "pair": "10.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [
+        "691"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "11.ru.yes",
+      "pair": "11.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "east"
+        ],
+        "sourced": true,
+        "result_sha256": "36ec9fdd2fa20be385ce9159d7f3ac3b3d5ad65f81eb717b0e27e5fc45589732"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "11.ru.no",
+      "pair": "11.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [
+        "287"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "11.kk.yes",
+      "pair": "11.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "east"
+        ],
+        "sourced": true,
+        "result_sha256": "95cc94b91d524895a3afbe51727044aab5b39fd8ba43250b932500460bfb0798"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "11.kk.no",
+      "pair": "11.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [
+        "287"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "12.ru.yes",
+      "pair": "12.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "west"
+        ],
+        "sourced": true,
+        "result_sha256": "396fe7afa4699a52c7d6376851ff19cbfe3a206cf8ee6ac92bc0d3a1e0e32958"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "12.ru.no",
+      "pair": "12.ru",
+      "lang": "ru",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [
+        "6190"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "12.kk.yes",
+      "pair": "12.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "west"
+        ],
+        "sourced": true,
+        "result_sha256": "aef17e228d6ebf0ddabcd2e3c275fe1fdebd365a772c0f89da107ce5f9dab543"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "12.kk.no",
+      "pair": "12.kk",
+      "lang": "kk",
+      "family": "number",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [
+        "6190"
+      ],
+      "numeric": false,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "13.ru.yes",
+      "pair": "13.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "13.ru.no",
+      "pair": "13.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "13.kk.yes",
+      "pair": "13.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "13.kk.no",
+      "pair": "13.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "14.ru.yes",
+      "pair": "14.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "77ff27401933afc309ef78f0592f56a2972d7b9f318f35bb113b91317b1c4238"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "14.ru.no",
+      "pair": "14.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "14.kk.yes",
+      "pair": "14.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "9a61d6b3f39d0ab9d9cd7a40b0a6ad5d77f40666e57647e05e134758d96ceb97"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "14.kk.no",
+      "pair": "14.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "9a61d6b3f39d0ab9d9cd7a40b0a6ad5d77f40666e57647e05e134758d96ceb97"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "15.ru.yes",
+      "pair": "15.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "43c97e974724837d7420b9e3146f5f8f8d2b27425104cc716b814cabb1d0af95"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "15.ru.no",
+      "pair": "15.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "43c97e974724837d7420b9e3146f5f8f8d2b27425104cc716b814cabb1d0af95"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "15.kk.yes",
+      "pair": "15.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "41eb44fb459cda4a3ce1cfcf2a02acd4d3e409d212c3033d667996acd57000be"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "15.kk.no",
+      "pair": "15.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "16.ru.yes",
+      "pair": "16.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "16.ru.no",
+      "pair": "16.ru",
+      "lang": "ru",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "16.kk.yes",
+      "pair": "16.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "16.kk.no",
+      "pair": "16.kk",
+      "lang": "kk",
+      "family": "prohibition",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "17.ru.yes",
+      "pair": "17.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "77ff27401933afc309ef78f0592f56a2972d7b9f318f35bb113b91317b1c4238"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "17.ru.no",
+      "pair": "17.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "77ff27401933afc309ef78f0592f56a2972d7b9f318f35bb113b91317b1c4238"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "17.kk.yes",
+      "pair": "17.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "9a61d6b3f39d0ab9d9cd7a40b0a6ad5d77f40666e57647e05e134758d96ceb97"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "17.kk.no",
+      "pair": "17.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "9a61d6b3f39d0ab9d9cd7a40b0a6ad5d77f40666e57647e05e134758d96ceb97"
+      },
+      "numbers": [
+        "286"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "18.ru.yes",
+      "pair": "18.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "18.ru.no",
+      "pair": "18.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "18.kk.yes",
+      "pair": "18.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "18.kk.no",
+      "pair": "18.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "19.ru.yes",
+      "pair": "19.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "19.ru.no",
+      "pair": "19.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "19.kk.yes",
+      "pair": "19.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "19.kk.no",
+      "pair": "19.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "20.ru.yes",
+      "pair": "20.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "station",
+        "keys": [
+          "west"
+        ],
+        "sourced": true,
+        "result_sha256": "396fe7afa4699a52c7d6376851ff19cbfe3a206cf8ee6ac92bc0d3a1e0e32958"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "20.ru.no",
+      "pair": "20.ru",
+      "lang": "ru",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "77ff27401933afc309ef78f0592f56a2972d7b9f318f35bb113b91317b1c4238"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "20.kk.yes",
+      "pair": "20.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "9a61d6b3f39d0ab9d9cd7a40b0a6ad5d77f40666e57647e05e134758d96ceb97"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "20.kk.no",
+      "pair": "20.kk",
+      "lang": "kk",
+      "family": "replacement",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "9a61d6b3f39d0ab9d9cd7a40b0a6ad5d77f40666e57647e05e134758d96ceb97"
+      },
+      "numbers": [
+        "619"
+      ],
+      "numeric": true,
+      "decisions": {
+        "action": true,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "21.ru.yes",
+      "pair": "21.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "law",
+        "keys": [
+          "1.1..body.1"
+        ],
+        "sourced": true,
+        "result_sha256": "5e42cd8df492ac506beba868b09594e293e599b3da9a2a1a3f1d25be205118a4"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "21.ru.no",
+      "pair": "21.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "21.kk.yes",
+      "pair": "21.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "law",
+        "keys": [
+          "1.1..body.1"
+        ],
+        "sourced": true,
+        "result_sha256": "46dbff2e17f0c0ed76b13b39623224f409e223e871f409536d93d1b213db486c"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "21.kk.no",
+      "pair": "21.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "22.ru.yes",
+      "pair": "22.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "faq",
+        "keys": [
+          "cart"
+        ],
+        "sourced": true,
+        "result_sha256": "43c97e974724837d7420b9e3146f5f8f8d2b27425104cc716b814cabb1d0af95"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "22.ru.no",
+      "pair": "22.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "22.kk.yes",
+      "pair": "22.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "22.kk.no",
+      "pair": "22.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "23.ru.yes",
+      "pair": "23.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "law",
+        "keys": [
+          "1.1..body.1"
+        ],
+        "sourced": true,
+        "result_sha256": "839e7d87d8f85af2f14debe6cc515f285026802b1f2a3d53807e4b941d10f699"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": true,
+        "engine_number": true,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "23.ru.no",
+      "pair": "23.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "23.kk.yes",
+      "pair": "23.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "23.kk.no",
+      "pair": "23.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "24.ru.yes",
+      "pair": "24.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "24.ru.no",
+      "pair": "24.ru",
+      "lang": "ru",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "cce06050fc6916a34f72cc6924a410a73b0dd616947a9de6e0ff2d5cc94e8ff7"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "24.kk.yes",
+      "pair": "24.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": true,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    },
+    {
+      "id": "24.kk.no",
+      "pair": "24.kk",
+      "lang": "kk",
+      "family": "unknown",
+      "positive": false,
+      "engine": {
+        "routed": true,
+        "kind": "refuse",
+        "keys": [],
+        "sourced": false,
+        "result_sha256": "0948c090c6f3d5cea86e45fd009e02f0e1ccb0ea4ed1d40cfd4bc184a845336e"
+      },
+      "numbers": [],
+      "numeric": true,
+      "decisions": {
+        "action": false,
+        "slots": false,
+        "slots_number": false,
+        "action_slots_number": false,
+        "engine": false,
+        "engine_number": false,
+        "engine_slots_number": false
+      }
+    }
+  ]
+}

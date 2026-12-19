@@ -1,0 +1,40 @@
+{
+  "post_hoc": true,
+  "application": false,
+  "inputs": {
+    "kk-voice-checks.json": "7784427a2d017e3788b4ff882e67eaeb251d16d7bb38556af19aac931c58bada",
+    "kk-vosk-dialogue.json": "47baa3c6910fdd6969dba5770653cec3bfddf479e0599070fddf839292f0d7a4"
+  },
+  "comparisons": {
+    "mandatory": {
+      "n": 4,
+      "changes": []
+    },
+    "controls": {
+      "n": 43,
+      "changes": [
+        {
+          "id": "app-voice-dev/kk-08.wav",
+          "small": {
+            "lang": "kk",
+            "text": "көмек",
+            "confidence": 0.660288,
+            "engine": "vosk",
+            "uncertain_number": false
+          },
+          "large": {
+            "lang": "kk",
+            "text": "кімет",
+            "confidence": 0.417245,
+            "engine": "vosk",
+            "uncertain_number": false
+          }
+        }
+      ]
+    },
+    "dialogue": {
+      "n": 134,
+      "changes": []
+    }
+  }
+}

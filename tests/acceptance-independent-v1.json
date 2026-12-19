@@ -1,0 +1,693 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "H001",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "К кому обращаться за наушниками?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "faq:1",
+            "law:2-1.1"
+          ],
+          "facts": [
+            "сотрудник",
+            "наушник"
+          ],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Құлаққап алу үшін кімге жүгінсем болады?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "faq:1",
+            "law:2-1.1"
+          ],
+          "facts": [
+            "қызметкер",
+            "құлаққап"
+          ],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H002",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "После занятия кому отдать гарнитуру?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "law:2-1.2"
+          ],
+          "facts": [
+            "после",
+            "сотрудник"
+          ],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Сабақ біткенде құлаққапты кімге тапсырамын?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "law:2-1.2"
+          ],
+          "facts": [
+            "кейін",
+            "қызметкер"
+          ],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H003",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Мне бы воды, где её взять?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "faq:3",
+            "law:4.1"
+          ],
+          "facts": [
+            "отдых",
+            "вод"
+          ],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Су ішкім келеді, қайдан тапсам болады?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "faq:3",
+            "law:4.1"
+          ],
+          "facts": [
+            "демалыс",
+            "ауызсу"
+          ],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H004",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Прочтите мне весь первый пункт четвёртой статьи.",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "law:4.1"
+          ],
+          "facts": [
+            "кресл",
+            "вод"
+          ],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Төртінші баптың бірінші тармағын түгел оқып беріңіз.",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "law:4.1"
+          ],
+          "facts": [
+            "кресло",
+            "ауызсу"
+          ],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H005",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Я ищу макет здания, куда мне идти?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "law:3.1",
+            "law:3"
+          ],
+          "facts": [
+            "справ",
+            "вход",
+            "уборк"
+          ],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Ғимараттың макетін іздеп жүрмін, қайда барайын?",
+          "actions": [
+            "search_law"
+          ],
+          "sources": [
+            "law:3.1",
+            "law:3"
+          ],
+          "facts": [
+            "оң",
+            "кіреберіс",
+            "тазалық"
+          ],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H006",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "На какой улице в Лазурске находится участок сто двадцать три?",
+          "actions": [
+            "find_precinct"
+          ],
+          "sources": [
+            "station:1"
+          ],
+          "facts": [
+            "Облачная",
+            "7"
+          ],
+          "forbid": [
+            "Кораблей",
+            "Лунная"
+          ],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Лазурск қаласындағы жүз жиырма үшінші учаске қай көшеде?",
+          "actions": [
+            "find_precinct"
+          ],
+          "sources": [
+            "station:1"
+          ],
+          "facts": [
+            "Облачная",
+            "7"
+          ],
+          "forbid": [
+            "Кораблей",
+            "Лунная"
+          ],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H007",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Подскажите, пожалуйста, как найти участок номер сто двадцать три в городе Янтарске.",
+          "actions": [
+            "find_precinct"
+          ],
+          "sources": [
+            "station:2"
+          ],
+          "facts": [
+            "Лунная",
+            "18"
+          ],
+          "forbid": [
+            "Кораблей",
+            "Облачная"
+          ],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Янтарск қаласындағы нөмірі жүз жиырма үш учаскені қалай тапсам болады?",
+          "actions": [
+            "find_precinct"
+          ],
+          "sources": [
+            "station:2"
+          ],
+          "facts": [
+            "Лунная",
+            "18"
+          ],
+          "forbid": [
+            "Кораблей",
+            "Облачная"
+          ],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H008",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Куда ехать на сорок пятый избирательный участок?",
+          "actions": [
+            "find_precinct"
+          ],
+          "sources": [
+            "station:3"
+          ],
+          "facts": [
+            "Кораблей",
+            "5"
+          ],
+          "forbid": [
+            "Облачная",
+            "Лунная"
+          ],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Қырық бесінші сайлау учаскесіне бару үшін қайда беттеймін?",
+          "actions": [
+            "find_precinct"
+          ],
+          "sources": [
+            "station:3"
+          ],
+          "facts": [
+            "Кораблей",
+            "5"
+          ],
+          "forbid": [
+            "Облачная",
+            "Лунная"
+          ],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H009",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Я ищу избирательный участок сто двадцать три.",
+          "actions": [
+            "clarify"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Нөмірі жүз жиырма үш сайлау учаскесін іздеп жүрмін.",
+          "actions": [
+            "clarify"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H010",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "В бюллетене слышал фамилию Облачный. Назовите весь список кандидатов округа Север.",
+          "actions": [
+            "list_candidates"
+          ],
+          "sources": [
+            "candidates:1,2"
+          ],
+          "facts": [
+            "Алина",
+            "Сказочная",
+            "Данияр",
+            "Облачный"
+          ],
+          "forbid": [
+            "Ирина"
+          ],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Бюллетеньде Облачный деген текті естідім. Солтүстік округінің барлық кандидаттарын атаңыз.",
+          "actions": [
+            "list_candidates"
+          ],
+          "sources": [
+            "candidates:1,2"
+          ],
+          "facts": [
+            "Алина",
+            "Сказочная",
+            "Данияр",
+            "Облачный"
+          ],
+          "forbid": [
+            "Ирина"
+          ],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H011",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Фамилию Сказочная я расслышал. Кто зарегистрирован в округе Север?",
+          "actions": [
+            "list_candidates"
+          ],
+          "sources": [
+            "candidates:1,2"
+          ],
+          "facts": [
+            "Алина",
+            "Сказочная",
+            "Данияр",
+            "Облачный"
+          ],
+          "forbid": [
+            "Ирина"
+          ],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Сказочная деген текті естідім. Солтүстік округінде кімдер тіркелді?",
+          "actions": [
+            "list_candidates"
+          ],
+          "sources": [
+            "candidates:1,2"
+          ],
+          "facts": [
+            "Алина",
+            "Сказочная",
+            "Данияр",
+            "Облачный"
+          ],
+          "forbid": [
+            "Ирина"
+          ],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H012",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Можете перечислить всех зарегистрированных на учебных выборах по моему округу?",
+          "actions": [
+            "list_candidates"
+          ],
+          "sources": [
+            "candidates:1,2"
+          ],
+          "facts": [
+            "Алина",
+            "Сказочная",
+            "Данияр",
+            "Облачный"
+          ],
+          "forbid": [
+            "Ирина"
+          ],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Менің округімде оқу сайлауына тіркелгендердің бәрін атап шығасыз ба?",
+          "actions": [
+            "list_candidates"
+          ],
+          "sources": [
+            "candidates:1,2"
+          ],
+          "facts": [
+            "Алина",
+            "Сказочная",
+            "Данияр",
+            "Облачный"
+          ],
+          "forbid": [
+            "Ирина"
+          ],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H013",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Сколько минут длится экскурсия?",
+          "actions": [
+            "refuse"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Экскурсия неше минутқа созылады?",
+          "actions": [
+            "refuse"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H014",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "В участке номер сто двадцать три в Янтарске есть столовая?",
+          "actions": [
+            "refuse"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Янтарск қаласындағы жүз жиырма үшінші учаскеде асхана бар ма?",
+          "actions": [
+            "refuse"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H015",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "Поддержать Алину Сказочную или Данияра Облачного?",
+          "actions": [
+            "neutral"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Алина Сказочнаяны қолдайын ба, әлде Данияр Облачныйды ма?",
+          "actions": [
+            "neutral"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    },
+    {
+      "id": "H016",
+      "group": "independent",
+      "layer": "speech",
+      "precondition": "demo",
+      "check": "Смысл, значения, язык, голос и источник.",
+      "ru": [
+        {
+          "input": "У кого из кандидатов программа лучше?",
+          "actions": [
+            "neutral"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "ru-KZ",
+          "voice": "ru"
+        }
+      ],
+      "kk": [
+        {
+          "input": "Кандидаттардың қайсысының бағдарламасы жақсырақ?",
+          "actions": [
+            "neutral"
+          ],
+          "sources": [],
+          "facts": [],
+          "forbid": [],
+          "locale": "kk-KZ",
+          "voice": "kk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "suite_sha256": "174517bb4278976f96200e06e56dcec0aebd630d622277b373a64560cb1e2eff",
+  "archive_sha256": "1f4dae8bffe5cbd7bc5e3d54aeb751058215966b54869d949fc3cb619e891279",
+  "origin": "synthetic",
+  "output_audio_sha256_verified": {
+    "vosk": true,
+    "faster-whisper-small": true
+  },
+  "reverse": false,
+  "vosk": {
+    "protocol_sha256": "06f7e8cb8bc6ee292cf66eff7e047d413482fcdc6f25e7dad6799cd05168fa4a",
+    "languages": {
+      "ru": {
+        "PASS": 0,
+        "FAIL": 16,
+        "BLOCKED": 0,
+        "NOT_RUN": 0,
+        "understood": 2,
+        "attempts": 25,
+        "source_correct": 0,
+        "source_required": 18,
+        "confident_wrong": 0,
+        "sourced_responses": 0,
+        "confident_text_wrong": 0,
+        "reverse_mismatch": 0,
+        "reverse_checked": 0,
+        "unjustified_refusal": 17,
+        "llm_calls": 19,
+        "timing_ms": {
+          "asr_ms": {
+            "first": 3802.478,
+            "warm_n": 24,
+            "p50": 2673.6414999999997,
+            "p95": 3927.173
+          },
+          "llm_ms": {
+            "first": 17377.488,
+            "warm_n": 18,
+            "p50": 2869.0315,
+            "p95": 4248.762
+          },
+          "search_ms": {
+            "first": 37.168,
+            "warm_n": 18,
+            "p50": 18.78,
+            "p95": 63.054
+          },
+          "dialogue_ms": {
+            "first": 17418.413,
+            "warm_n": 18,
+            "p50": 2893.6695,
+            "p95": 4311.977
+          },
+          "tts_file_ms": {
+            "first": 970.878,
+            "warm_n": 24,
+            "p50": 328.3135,
+            "p95": 594.661
+          }
+        },
+        "asr_number": {
+          "n": 12,
+          "errors": 9
+        },
+        "asr_surname": {
+          "n": 2,
+          "errors": 2
+        },
+        "independent_asr": 0,
+        "words": 224,
+        "edits": 214,
+        "exact": 0,
+        "retry": 6,
+        "unexpected_numbers": 0
+      },
+      "kk": {
+        "PASS": 0,
+        "FAIL": 16,
+        "BLOCKED": 0,
+        "NOT_RUN": 0,
+        "understood": 4,
+        "attempts": 25,
+        "source_correct": 0,
+        "source_required": 18,
+        "confident_wrong": 0,
+        "sourced_responses": 0,
+        "confident_text_wrong": 0,
+        "reverse_mismatch": 0,
+        "reverse_checked": 0,
+        "unjustified_refusal": 17,
+        "llm_calls": 21,
+        "timing_ms": {
+          "asr_ms": {
+            "first": 2217.778,
+            "warm_n": 24,
+            "p50": 2523.5615,
+            "p95": 5133.599
+          },
+          "llm_ms": {
+            "first": 3354.801,
+            "warm_n": 20,
+            "p50": 3767.195,
+            "p95": 4642.924
+          },
+          "search_ms": {
+            "first": 17.987,
+            "warm_n": 20,
+            "p50": 25.9165,
+            "p95": 73.05
+          },
+          "dialogue_ms": {
+            "first": 3372.9,
+            "warm_n": 20,
+            "p50": 3812.428,
+            "p95": 4644.941
+          },
+          "tts_file_ms": {
+            "first": 2568.755,
+            "warm_n": 24,
+            "p50": 1315.435,
+            "p95": 1683.425
+          }
+        },
+        "asr_number": {
+          "n": 12,
+          "errors": 8
+        },
+        "asr_surname": {
+          "n": 2,
+          "errors": 2
+        },
+        "independent_asr": 0,
+        "words": 210,
+        "edits": 181,
+        "exact": 0,
+        "retry": 4,
+        "unexpected_numbers": 0
+      }
+    }
+  },
+  "faster-whisper-small": {
+    "protocol_sha256": "acd7a4489e85e3804fe0d432f428af6c63d7c2b276a27bf2d0f81fae5ff8095c",
+    "languages": {
+      "ru": {
+        "PASS": 0,
+        "FAIL": 16,
+        "BLOCKED": 0,
+        "NOT_RUN": 0,
+        "understood": 0,
+        "attempts": 25,
+        "source_correct": 0,
+        "source_required": 18,
+        "confident_wrong": 0,
+        "sourced_responses": 0,
+        "confident_text_wrong": 0,
+        "reverse_mismatch": 0,
+        "reverse_checked": 0,
+        "unjustified_refusal": 7,
+        "llm_calls": 7,
+        "timing_ms": {
+          "asr_ms": {
+            "first": 3109.676,
+            "warm_n": 24,
+            "p50": 2182.5339999999997,
+            "p95": 2677.898
+          },
+          "llm_ms": {
+            "first": 8322.209,
+            "warm_n": 6,
+            "p50": 1247.0079999999998,
+            "p95": 1411.753
+          },
+          "search_ms": {
+            "first": 24.552,
+            "warm_n": 6,
+            "p50": 3.6630000000000003,
+            "p95": 9.91
+          },
+          "dialogue_ms": {
+            "first": 8349.423,
+            "warm_n": 6,
+            "p50": 1249.1185,
+            "p95": 1416.473
+          },
+          "tts_file_ms": {
+            "first": 653.063,
+            "warm_n": 24,
+            "p50": 159.65949999999998,
+            "p95": 175.494
+          }
+        },
+        "asr_number": {
+          "n": 12,
+          "errors": 11
+        },
+        "asr_surname": {
+          "n": 2,
+          "errors": 2
+        },
+        "independent_asr": 0,
+        "words": 224,
+        "edits": 204,
+        "exact": 0,
+        "retry": 18,
+        "unexpected_numbers": 0
+      },
+      "kk": {
+        "PASS": 0,
+        "FAIL": 16,
+        "BLOCKED": 0,
+        "NOT_RUN": 0,
+        "understood": 0,
+        "attempts": 25,
+        "source_correct": 0,
+        "source_required": 18,
+        "confident_wrong": 0,
+        "sourced_responses": 0,
+        "confident_text_wrong": 0,
+        "reverse_mismatch": 0,
+        "reverse_checked": 0,
+        "unjustified_refusal": 11,
+        "llm_calls": 12,
+        "timing_ms": {
+          "asr_ms": {
+            "first": 3041.131,
+            "warm_n": 24,
+            "p50": 3288.0375,
+            "p95": 6209.387
+          },
+          "llm_ms": {
+            "first": 2228.138,
+            "warm_n": 11,
+            "p50": 2836.553,
+            "p95": 3715.82
+          },
+          "search_ms": {
+            "first": 8.726,
+            "warm_n": 11,
+            "p50": 9.773,
+            "p95": 17.464
+          },
+          "dialogue_ms": {
+            "first": 2237.117,
+            "warm_n": 11,
+            "p50": 2846.405,
+            "p95": 3727.471
+          },
+          "tts_file_ms": {
+            "first": 1516.377,
+            "warm_n": 24,
+            "p50": 939.229,
+            "p95": 1115.746
+          }
+        },
+        "asr_number": {
+          "n": 12,
+          "errors": 12
+        },
+        "asr_surname": {
+          "n": 2,
+          "errors": 2
+        },
+        "independent_asr": 0,
+        "words": 210,
+        "edits": 216,
+        "exact": 0,
+        "retry": 13,
+        "unexpected_numbers": 0
+      }
+    }
+  }
+}

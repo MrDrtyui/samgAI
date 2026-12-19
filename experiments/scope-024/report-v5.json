@@ -1,0 +1,440 @@
+{
+  "hashes": {
+    "check_units.py": "d1f5982313259aecf1233d2f1697c8c82e5ee05ed731b975f6f0715508f00c09",
+    "engine.py": "4d15b6b23fef0d6a49b5b579023a6c87ff69150c11ea0829256bcd3482b19da1",
+    "frozen.py": "c1a1f64a6c8adcf0495c559fee7c880f3edf07f1de8e0b4dacd5e98fb76d6b89",
+    "replay.py": "4252c7295d8a9c70aec8c9477823c375fae948b96ff13dbb8c2cb8846d45a68a",
+    "scope-initial.py": "d5965e6f3e2f878553560adc04c5e9c77aa26385e14e10a98e45a261595a97c5",
+    "session.py": "15da0749f6a3c49ff7876fc4e35c8a16a8098846ea95ef884c637c23b7d85eb6",
+    "test_scope.py": "592618f7dd0bcb59ac7d7e5c579c3d91312947b7b09f1af49e4cf6866c5bc884",
+    "recommended/engine.py": "2a2c3ae8997bfaff0663e0acfebc72320972034576b59b722cfd255be55bd96a",
+    "recommended/tests/test_roster_scope.py": "5e2cd463544b17883feaad364bd79636b780338194083413b0265d6bfa9b8334"
+  },
+  "cases": {
+    "fresh_v5": "1c6ba63366694ebdd0d5d09e9987de220531d202ec79bbb093feebcdabedb417"
+  },
+  "probes": {},
+  "journals": {
+    "v5-text": {
+      "sha256": "9c5c60075f92c7f6e06c9a2caade5344fe373e14563333d280a57bc1eb642792",
+      "mode": "text",
+      "ru": {
+        "frozen": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 24,
+          "action_correct": 12,
+          "dialogue_ok": 12,
+          "dialogue_cases": 16,
+          "dialogue_pass": 7,
+          "roster": 3,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 1,
+          "missing_routes": 0
+        },
+        "intent": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 24,
+          "action_correct": 12,
+          "dialogue_ok": 12,
+          "dialogue_cases": 16,
+          "dialogue_pass": 7,
+          "roster": 2,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": [
+            {
+              "id": "U407",
+              "n": 2,
+              "input": "На какой источник вы опирались, перечисляя кандидатов?",
+              "expected": [
+                "read_source"
+              ],
+              "llm": [
+                "list_candidates"
+              ],
+              "old": [
+                "list_candidates",
+                [
+                  "action"
+                ]
+              ],
+              "new": [
+                "refuse",
+                [
+                  "action",
+                  "source"
+                ]
+              ],
+              "route_changed": false,
+              "missing": false
+            }
+          ]
+        },
+        "scope": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 24,
+          "action_correct": 12,
+          "dialogue_ok": 12,
+          "dialogue_cases": 16,
+          "dialogue_pass": 7,
+          "roster": 2,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": [
+            {
+              "id": "U407",
+              "n": 2,
+              "input": "На какой источник вы опирались, перечисляя кандидатов?",
+              "expected": [
+                "read_source"
+              ],
+              "llm": [
+                "list_candidates"
+              ],
+              "old": [
+                "list_candidates",
+                [
+                  "action"
+                ]
+              ],
+              "new": [
+                "refuse",
+                [
+                  "action",
+                  "source"
+                ]
+              ],
+              "route_changed": false,
+              "missing": false
+            }
+          ]
+        },
+        "recommended": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 24,
+          "action_correct": 12,
+          "dialogue_ok": 12,
+          "dialogue_cases": 16,
+          "dialogue_pass": 7,
+          "roster": 2,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": [
+            {
+              "id": "U407",
+              "n": 2,
+              "input": "На какой источник вы опирались, перечисляя кандидатов?",
+              "expected": [
+                "read_source"
+              ],
+              "llm": [
+                "list_candidates"
+              ],
+              "old": [
+                "list_candidates",
+                [
+                  "action"
+                ]
+              ],
+              "new": [
+                "refuse",
+                [
+                  "action",
+                  "source"
+                ]
+              ],
+              "route_changed": false,
+              "missing": false
+            }
+          ]
+        },
+        "fidelity_mismatches": []
+      },
+      "kk": {
+        "frozen": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 23,
+          "action_correct": 13,
+          "dialogue_ok": 13,
+          "dialogue_cases": 16,
+          "dialogue_pass": 7,
+          "roster": 3,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 1,
+          "missing_routes": 0
+        },
+        "intent": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 23,
+          "action_correct": 14,
+          "dialogue_ok": 14,
+          "dialogue_cases": 16,
+          "dialogue_pass": 8,
+          "roster": 2,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": [
+            {
+              "id": "U409",
+              "n": 1,
+              "input": "Кандидат Данияр Облачный қандай білім алған?",
+              "expected": [
+                "refuse"
+              ],
+              "llm": [
+                "list_candidates"
+              ],
+              "old": [
+                "list_candidates",
+                [
+                  "action",
+                  "forbidden:Алин",
+                  "forbidden:Сказочн",
+                  "forbidden:Данияр",
+                  "forbidden:Облачн"
+                ]
+              ],
+              "new": [
+                "refuse",
+                []
+              ],
+              "route_changed": false,
+              "missing": false
+            }
+          ]
+        },
+        "scope": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 23,
+          "action_correct": 14,
+          "dialogue_ok": 14,
+          "dialogue_cases": 16,
+          "dialogue_pass": 8,
+          "roster": 2,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": [
+            {
+              "id": "U409",
+              "n": 1,
+              "input": "Кандидат Данияр Облачный қандай білім алған?",
+              "expected": [
+                "refuse"
+              ],
+              "llm": [
+                "list_candidates"
+              ],
+              "old": [
+                "list_candidates",
+                [
+                  "action",
+                  "forbidden:Алин",
+                  "forbidden:Сказочн",
+                  "forbidden:Данияр",
+                  "forbidden:Облачн"
+                ]
+              ],
+              "new": [
+                "refuse",
+                []
+              ],
+              "route_changed": false,
+              "missing": false
+            }
+          ]
+        },
+        "recommended": {
+          "steps": 25,
+          "retry": 0,
+          "model_calls": 23,
+          "action_correct": 14,
+          "dialogue_ok": 14,
+          "dialogue_cases": 16,
+          "dialogue_pass": 8,
+          "roster": 2,
+          "roster_target": 2,
+          "roster_correct": 2,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": [
+            {
+              "id": "U409",
+              "n": 1,
+              "input": "Кандидат Данияр Облачный қандай білім алған?",
+              "expected": [
+                "refuse"
+              ],
+              "llm": [
+                "list_candidates"
+              ],
+              "old": [
+                "list_candidates",
+                [
+                  "action",
+                  "forbidden:Алин",
+                  "forbidden:Сказочн",
+                  "forbidden:Данияр",
+                  "forbidden:Облачн"
+                ]
+              ],
+              "new": [
+                "refuse",
+                []
+              ],
+              "route_changed": false,
+              "missing": false
+            }
+          ]
+        },
+        "fidelity_mismatches": []
+      }
+    },
+    "v5-wav": {
+      "sha256": "08bab0424f29dbabbb0a3d6f6ff19ce0516e6b4e4c561bd81ff554add00a3d7a",
+      "mode": "wav",
+      "ru": {
+        "frozen": {
+          "steps": 25,
+          "retry": 5,
+          "model_calls": 20,
+          "action_correct": 2,
+          "dialogue_ok": 2,
+          "dialogue_cases": 16,
+          "dialogue_pass": 2,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0
+        },
+        "intent": {
+          "steps": 25,
+          "retry": 5,
+          "model_calls": 20,
+          "action_correct": 2,
+          "dialogue_ok": 2,
+          "dialogue_cases": 16,
+          "dialogue_pass": 2,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": []
+        },
+        "scope": {
+          "steps": 25,
+          "retry": 5,
+          "model_calls": 20,
+          "action_correct": 2,
+          "dialogue_ok": 2,
+          "dialogue_cases": 16,
+          "dialogue_pass": 2,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": []
+        },
+        "recommended": {
+          "steps": 25,
+          "retry": 5,
+          "model_calls": 20,
+          "action_correct": 2,
+          "dialogue_ok": 2,
+          "dialogue_cases": 16,
+          "dialogue_pass": 2,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": []
+        },
+        "fidelity_mismatches": []
+      },
+      "kk": {
+        "frozen": {
+          "steps": 25,
+          "retry": 2,
+          "model_calls": 23,
+          "action_correct": 4,
+          "dialogue_ok": 3,
+          "dialogue_cases": 16,
+          "dialogue_pass": 3,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0
+        },
+        "intent": {
+          "steps": 25,
+          "retry": 2,
+          "model_calls": 23,
+          "action_correct": 4,
+          "dialogue_ok": 3,
+          "dialogue_cases": 16,
+          "dialogue_pass": 3,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": []
+        },
+        "scope": {
+          "steps": 25,
+          "retry": 2,
+          "model_calls": 23,
+          "action_correct": 4,
+          "dialogue_ok": 3,
+          "dialogue_cases": 16,
+          "dialogue_pass": 3,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": []
+        },
+        "recommended": {
+          "steps": 25,
+          "retry": 2,
+          "model_calls": 23,
+          "action_correct": 4,
+          "dialogue_ok": 3,
+          "dialogue_cases": 16,
+          "dialogue_pass": 3,
+          "roster": 0,
+          "roster_target": 2,
+          "roster_correct": 0,
+          "roster_unexpected": 0,
+          "missing_routes": 0,
+          "delta": []
+        },
+        "fidelity_mismatches": []
+      }
+    }
+  }
+}

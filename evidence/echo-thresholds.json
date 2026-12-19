@@ -1,0 +1,8923 @@
+{
+  "experiment": "S079 synthetic PCM replay",
+  "physical": "NOT_RUN",
+  "runtime_changed": false,
+  "seed": 20261216,
+  "sample_rate": 16000,
+  "frame_ms": 50,
+  "methods": {
+    "current": "speech.echo, absolute peak >0.32",
+    "high": "absolute peak >0.60",
+    "stable": "adjacent peak >0.60, |lag delta| <=32 samples, one frame look-ahead",
+    "subtract": "Use stable alignment with peak >0.85, subtract the aligned reference scaled by median observed gain of last 8 stable frames for up to 1 s. Otherwise use high."
+  },
+  "notes": [
+    "No Vosk fallback. A gate opening without a label still carries a false-trigger risk.",
+    "Synthetic recordings and deterministic simulated echo. No user recordings.",
+    "The frozen playback cursor has a changing apparent lag. Evaluate continuous playback separately.",
+    "One frame look-ahead requires a 50 ms buffer."
+  ],
+  "sha256": {
+    "interactive.json": "e09403bef894bcdc06342f774932ac56e788b162dac9cbd3d07ec33cdfdca092",
+    "templates.npz": "6474184070396e633106e134ac5ba0fbbcd9e671708ae6a2e443250c8f37488b",
+    "speech.py": "7306153b9482a489d0c71d7a5ccea6d7532fe2652baa46ccc4045bd84400af5e",
+    "voice_activation.py": "b8ccd1bc20cce6c0c9bba6502f3c8855045850e36fbf6619cb63c0bad419318d",
+    "acceptance_echo.py": "643b7ecd8ce6a120a4e1c156471c295fbf18f37cb9f64ddf006a80ce6586d24a"
+  },
+  "languages": {
+    "ru": {
+      "actual_command_delivered_in_controller": true,
+      "files": {
+        "S079-in-2.wav": "a6881908e6e45f9ec70d47c38d742a785c754040a42ffc4b5b7018b1c33011a6",
+        "S079-out-6.wav": "6d1018e05cb22f52edb85bfaa698566b7a72411a56083ce01c12c110d882d5ec",
+        "S079-out-7.wav": "b7a39f8641e9054cf3d64fc8f996f454d078b52dc0e74549908fe40971b787d7"
+      },
+      "summary": {
+        "current": {
+          "commands": 6,
+          "recognized": 0,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 0
+        },
+        "high": {
+          "commands": 6,
+          "recognized": 2,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 0
+        },
+        "stable": {
+          "commands": 6,
+          "recognized": 2,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 2
+        },
+        "subtract": {
+          "commands": 6,
+          "recognized": 5,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 1
+        }
+      },
+      "cases": {
+        "frozen/echo_only": {
+          "expected": "",
+          "mic_sha256": "1490f4bd571c9df70ea864e2341ebc5df792d32c934420eda7117975f1a25c8a",
+          "frame_peaks": [
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 12
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 12
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.8255679346621037
+                }
+              ],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 12
+            }
+          }
+        },
+        "frozen/with_command": {
+          "expected": "Стоп",
+          "mic_sha256": "ba3b2e3826194c2beac881bf740cb07081159c271766d47b4c2716d468ac590d",
+          "frame_peaks": [
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.6201,
+              4171
+            ],
+            [
+              0.54082,
+              4300
+            ],
+            [
+              0.78625,
+              4057
+            ],
+            [
+              0.15442,
+              3814
+            ],
+            [
+              0.09362,
+              4126
+            ],
+            [
+              0.19263,
+              3052
+            ],
+            [
+              0.43485,
+              2086
+            ],
+            [
+              0.49813,
+              1466
+            ],
+            [
+              0.32044,
+              1084
+            ],
+            [
+              0.30384,
+              1179
+            ],
+            [
+              0.3859,
+              1127
+            ],
+            [
+              0.30961,
+              4534
+            ],
+            [
+              0.2798,
+              1746
+            ],
+            [
+              0.41765,
+              1097
+            ],
+            [
+              0.30344,
+              1354
+            ],
+            [
+              0.31942,
+              579
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 20
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568280066762652
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 14
+            },
+            "stable": {
+              "gate_captures": 2,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.8255679346621037
+                },
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568280066762652
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568280066762652
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 14
+            }
+          }
+        },
+        "no_echo/echo_only": {
+          "expected": "",
+          "mic_sha256": "24a046dc04fefdb652e4077b41162490b344a4dd45f918505477f84c592f3070",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "no_echo/with_command": {
+          "expected": "Стоп",
+          "mic_sha256": "3bbe6bd3d8991bc0dc971680997d34e3af5a368cc5f3d8c726f5885a6432d029",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.3429,
+              3830
+            ],
+            [
+              0.32363,
+              692
+            ],
+            [
+              0.24076,
+              456
+            ],
+            [
+              0.08296,
+              1226
+            ],
+            [
+              0.04539,
+              3690
+            ],
+            [
+              0.27414,
+              2884
+            ],
+            [
+              0.31917,
+              390
+            ],
+            [
+              0.29711,
+              69
+            ],
+            [
+              0.35536,
+              2337
+            ],
+            [
+              0.49794,
+              3194
+            ],
+            [
+              0.50432,
+              3998
+            ],
+            [
+              0.37188,
+              4656
+            ],
+            [
+              0.32304,
+              4356
+            ],
+            [
+              0.37322,
+              2236
+            ],
+            [
+              0.32995,
+              4481
+            ],
+            [
+              0.37428,
+              4059
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 10
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568280066762652
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568280066762652
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568280066762652
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_50ms/echo_only": {
+          "expected": "",
+          "mic_sha256": "53836424f497f805c1c2cc231d3da18f05b847bcc3717fe9ba8cdc927349ef58",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_50ms/with_command": {
+          "expected": "Стоп",
+          "mic_sha256": "c345aae1bdc518faf20110a5cdd8cf9e352d7de2e8342f293b32c5ce7da2c770",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              0.99995,
+              800
+            ],
+            [
+              0.99978,
+              800
+            ],
+            [
+              0.9999,
+              800
+            ],
+            [
+              0.99962,
+              800
+            ],
+            [
+              0.99428,
+              800
+            ],
+            [
+              0.99859,
+              800
+            ],
+            [
+              0.32157,
+              390
+            ],
+            [
+              0.32237,
+              69
+            ],
+            [
+              0.39115,
+              1145
+            ],
+            [
+              0.66947,
+              800
+            ],
+            [
+              0.93147,
+              800
+            ],
+            [
+              0.91481,
+              800
+            ],
+            [
+              0.93473,
+              800
+            ],
+            [
+              0.99865,
+              800
+            ],
+            [
+              0.99991,
+              800
+            ],
+            [
+              0.99999,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 55
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 52
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 52
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.045672778572355
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_100ms/echo_only": {
+          "expected": "",
+          "mic_sha256": "724b00602316de838a119f88b9d4fb55bdebaef6a7f7cafdac228c5ef668fa66",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_100ms/with_command": {
+          "expected": "Стоп",
+          "mic_sha256": "b1c0e1d0a9417256f57067c73f74b484eab35fd66bff3748da2f483869d1c3f7",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              0.99996,
+              1600
+            ],
+            [
+              0.99977,
+              1600
+            ],
+            [
+              0.96471,
+              1600
+            ],
+            [
+              0.99251,
+              1600
+            ],
+            [
+              0.99978,
+              1600
+            ],
+            [
+              0.32063,
+              390
+            ],
+            [
+              0.29231,
+              69
+            ],
+            [
+              0.36111,
+              2318
+            ],
+            [
+              0.80032,
+              1600
+            ],
+            [
+              0.93604,
+              1600
+            ],
+            [
+              0.99217,
+              1600
+            ],
+            [
+              0.97058,
+              1600
+            ],
+            [
+              0.96887,
+              1600
+            ],
+            [
+              0.99988,
+              1600
+            ],
+            [
+              0.99998,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 54
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 52
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 52
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568047182900565
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_200ms/echo_only": {
+          "expected": "",
+          "mic_sha256": "de6a7a63c722a55f08ba67c9463ad31810477fb81a6edf7dea0c243b979612d6",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 55
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_200ms/with_command": {
+          "expected": "Стоп",
+          "mic_sha256": "94e3d148993a553f024b95e5d1e8bd4457c21b3080652fb5ced80d965ad2e84f",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              0.98626,
+              3200
+            ],
+            [
+              0.47069,
+              3200
+            ],
+            [
+              0.97275,
+              3200
+            ],
+            [
+              0.3716,
+              3199
+            ],
+            [
+              0.31382,
+              69
+            ],
+            [
+              0.36321,
+              2319
+            ],
+            [
+              0.50929,
+              3092
+            ],
+            [
+              0.95916,
+              3200
+            ],
+            [
+              0.99574,
+              3200
+            ],
+            [
+              0.99706,
+              3200
+            ],
+            [
+              0.99876,
+              3200
+            ],
+            [
+              0.99873,
+              3200
+            ],
+            [
+              0.99942,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 54
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.3506163397142964
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 50
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.3998411143979719
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 49
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "Стоп",
+                  "distance": 0.04568279641015189
+                }
+              ],
+              "detected": [
+                "Стоп"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "multipath_noisy/echo_only": {
+          "expected": "",
+          "mic_sha256": "e65c79779917bc5c49d43f8a2ef99dc5556d45af323c5ac9113adfa3021910c4",
+          "frame_peaks": [
+            [
+              0.01296,
+              0
+            ],
+            [
+              0.10333,
+              288
+            ],
+            [
+              0.12209,
+              225
+            ],
+            [
+              0.15732,
+              1764
+            ],
+            [
+              0.11743,
+              2493
+            ],
+            [
+              0.11084,
+              2826
+            ],
+            [
+              0.12134,
+              3957
+            ],
+            [
+              0.99486,
+              1600
+            ],
+            [
+              0.73723,
+              2080
+            ],
+            [
+              0.95485,
+              1600
+            ],
+            [
+              0.96644,
+              1600
+            ],
+            [
+              0.88012,
+              1600
+            ],
+            [
+              0.80807,
+              1600
+            ],
+            [
+              0.97265,
+              1601
+            ],
+            [
+              0.93835,
+              1600
+            ],
+            [
+              0.91667,
+              1600
+            ],
+            [
+              0.86831,
+              1600
+            ],
+            [
+              0.74112,
+              1600
+            ],
+            [
+              0.77034,
+              1600
+            ],
+            [
+              0.96095,
+              1600
+            ],
+            [
+              0.98678,
+              1600
+            ],
+            [
+              0.91267,
+              1600
+            ],
+            [
+              0.76056,
+              1600
+            ],
+            [
+              0.70996,
+              1600
+            ],
+            [
+              0.97734,
+              1600
+            ],
+            [
+              0.89788,
+              1600
+            ],
+            [
+              0.96601,
+              1601
+            ],
+            [
+              0.91608,
+              1600
+            ],
+            [
+              0.81859,
+              2080
+            ],
+            [
+              0.90881,
+              1600
+            ],
+            [
+              0.96635,
+              1600
+            ],
+            [
+              0.94102,
+              1600
+            ],
+            [
+              0.95263,
+              1600
+            ],
+            [
+              0.89317,
+              1600
+            ],
+            [
+              0.86251,
+              1600
+            ],
+            [
+              0.84599,
+              2078
+            ],
+            [
+              0.84813,
+              1600
+            ],
+            [
+              0.9981,
+              1600
+            ],
+            [
+              0.91232,
+              1600
+            ],
+            [
+              0.89863,
+              1600
+            ],
+            [
+              0.80083,
+              2080
+            ],
+            [
+              0.86425,
+              1600
+            ],
+            [
+              0.98018,
+              1600
+            ],
+            [
+              0.96905,
+              1695
+            ],
+            [
+              0.93673,
+              1603
+            ],
+            [
+              0.95143,
+              1696
+            ],
+            [
+              0.92546,
+              1601
+            ],
+            [
+              0.81374,
+              2080
+            ],
+            [
+              0.80919,
+              1699
+            ],
+            [
+              0.81027,
+              1599
+            ],
+            [
+              0.98265,
+              1600
+            ],
+            [
+              0.90206,
+              1600
+            ],
+            [
+              0.89515,
+              1600
+            ],
+            [
+              0.73323,
+              1600
+            ],
+            [
+              0.82455,
+              1600
+            ],
+            [
+              0.92048,
+              1600
+            ],
+            [
+              0.92712,
+              1600
+            ],
+            [
+              0.64035,
+              1601
+            ],
+            [
+              0.55209,
+              1601
+            ],
+            [
+              0.22591,
+              2080
+            ],
+            [
+              0.13396,
+              2469
+            ],
+            [
+              0.1421,
+              1450
+            ],
+            [
+              0.11901,
+              1060
+            ],
+            [
+              0.11965,
+              3909
+            ],
+            [
+              0.13708,
+              3513
+            ],
+            [
+              0.13743,
+              3509
+            ],
+            [
+              0.13224,
+              3947
+            ],
+            [
+              0.10568,
+              4621
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 52
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 51
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 8,
+                  "label": "",
+                  "distance": 0.5520274910059842
+                }
+              ],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 40
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 29,
+                  "label": "",
+                  "distance": 1.0
+                }
+              ],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 2
+            }
+          }
+        },
+        "multipath_noisy/with_command": {
+          "expected": "Стоп",
+          "mic_sha256": "dbbaf8bc2d8d12742f808ba447b02e79d74ec05e8792979909e79c80494c2b7d",
+          "frame_peaks": [
+            [
+              0.01296,
+              0
+            ],
+            [
+              0.10333,
+              288
+            ],
+            [
+              0.12209,
+              225
+            ],
+            [
+              0.15732,
+              1764
+            ],
+            [
+              0.11743,
+              2493
+            ],
+            [
+              0.11084,
+              2826
+            ],
+            [
+              0.12134,
+              3957
+            ],
+            [
+              0.99486,
+              1600
+            ],
+            [
+              0.73723,
+              2080
+            ],
+            [
+              0.95485,
+              1600
+            ],
+            [
+              0.96644,
+              1600
+            ],
+            [
+              0.88012,
+              1600
+            ],
+            [
+              0.80807,
+              1600
+            ],
+            [
+              0.97265,
+              1601
+            ],
+            [
+              0.93835,
+              1600
+            ],
+            [
+              0.91667,
+              1600
+            ],
+            [
+              0.86837,
+              1600
+            ],
+            [
+              0.74034,
+              1600
+            ],
+            [
+              0.7699,
+              1600
+            ],
+            [
+              0.90587,
+              1600
+            ],
+            [
+              0.97541,
+              1600
+            ],
+            [
+              0.9123,
+              1600
+            ],
+            [
+              0.31793,
+              390
+            ],
+            [
+              0.29454,
+              69
+            ],
+            [
+              0.36095,
+              2318
+            ],
+            [
+              0.69213,
+              1600
+            ],
+            [
+              0.91704,
+              1601
+            ],
+            [
+              0.90569,
+              1600
+            ],
+            [
+              0.79885,
+              2080
+            ],
+            [
+              0.87455,
+              1600
+            ],
+            [
+              0.96661,
+              1600
+            ],
+            [
+              0.94093,
+              1600
+            ],
+            [
+              0.95263,
+              1600
+            ],
+            [
+              0.89317,
+              1600
+            ],
+            [
+              0.86251,
+              1600
+            ],
+            [
+              0.84599,
+              2078
+            ],
+            [
+              0.84813,
+              1600
+            ],
+            [
+              0.9981,
+              1600
+            ],
+            [
+              0.91232,
+              1600
+            ],
+            [
+              0.89863,
+              1600
+            ],
+            [
+              0.80083,
+              2080
+            ],
+            [
+              0.86425,
+              1600
+            ],
+            [
+              0.98018,
+              1600
+            ],
+            [
+              0.96905,
+              1695
+            ],
+            [
+              0.93673,
+              1603
+            ],
+            [
+              0.95143,
+              1696
+            ],
+            [
+              0.92546,
+              1601
+            ],
+            [
+              0.81374,
+              2080
+            ],
+            [
+              0.80919,
+              1699
+            ],
+            [
+              0.81027,
+              1599
+            ],
+            [
+              0.98265,
+              1600
+            ],
+            [
+              0.90206,
+              1600
+            ],
+            [
+              0.89515,
+              1600
+            ],
+            [
+              0.73323,
+              1600
+            ],
+            [
+              0.82455,
+              1600
+            ],
+            [
+              0.92048,
+              1600
+            ],
+            [
+              0.92712,
+              1600
+            ],
+            [
+              0.64035,
+              1601
+            ],
+            [
+              0.55209,
+              1601
+            ],
+            [
+              0.22591,
+              2080
+            ],
+            [
+              0.13396,
+              2469
+            ],
+            [
+              0.1421,
+              1450
+            ],
+            [
+              0.11901,
+              1060
+            ],
+            [
+              0.11965,
+              3909
+            ],
+            [
+              0.13708,
+              3513
+            ],
+            [
+              0.13743,
+              3509
+            ],
+            [
+              0.13224,
+              3947
+            ],
+            [
+              0.10568,
+              4621
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 50
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 48
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 11,
+                  "label": "",
+                  "distance": 0.6938326954841614
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 37
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 31,
+                  "label": "",
+                  "distance": 0.6288684077801243
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 2
+            }
+          }
+        }
+      }
+    },
+    "kk": {
+      "actual_command_delivered_in_controller": false,
+      "files": {
+        "S079-in-2.wav": "7e7c27a26be47220077d1985a31c5571cf1dea09c87e575ce7c87f77b64897a6",
+        "S079-out-7.wav": "666dac450d5d8406a6d0adacc356c5c5af00820f85dafecd05c0f862995c4a43"
+      },
+      "summary": {
+        "current": {
+          "commands": 6,
+          "recognized": 0,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 0
+        },
+        "high": {
+          "commands": 6,
+          "recognized": 2,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 0
+        },
+        "stable": {
+          "commands": 6,
+          "recognized": 1,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 1
+        },
+        "subtract": {
+          "commands": 6,
+          "recognized": 4,
+          "background_trials": 6,
+          "background_triggered": 0,
+          "background_gate_opened": 1
+        }
+      },
+      "cases": {
+        "frozen/echo_only": {
+          "expected": "",
+          "mic_sha256": "e79bd437f2fdee895ab8bbc9a2d94dc2767cd25512711e9d934b7c2efcc045a7",
+          "frame_peaks": [
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 12
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 12
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 6,
+                  "label": "",
+                  "distance": 0.5768959894776344
+                }
+              ],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 12
+            }
+          }
+        },
+        "frozen/with_command": {
+          "expected": "Тоқта",
+          "mic_sha256": "6d7a79a9d76c3659aaf31f25a510460219b68d590e2710a46113ea4dfff8304a",
+          "frame_peaks": [
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              1.0,
+              2400
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              0
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.74952,
+              2443
+            ],
+            [
+              0.45135,
+              3270
+            ],
+            [
+              0.3918,
+              128
+            ],
+            [
+              0.46807,
+              3440
+            ],
+            [
+              0.38944,
+              1817
+            ],
+            [
+              0.27843,
+              971
+            ],
+            [
+              0.21641,
+              2926
+            ],
+            [
+              0.25305,
+              1280
+            ],
+            [
+              0.26866,
+              2804
+            ],
+            [
+              0.24085,
+              3081
+            ],
+            [
+              0.34968,
+              744
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "",
+                  "distance": 0.3866389606680189
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 18
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 8,
+                  "label": "Тоқта",
+                  "distance": 0.17543632984161378
+                }
+              ],
+              "detected": [
+                "Тоқта"
+              ],
+              "target_match": true,
+              "suppressed_frames": 13
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 15,
+                  "label": "",
+                  "distance": 0.8200940573588014
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 8,
+                  "label": "Тоқта",
+                  "distance": 0.17543632984161378
+                }
+              ],
+              "detected": [
+                "Тоқта"
+              ],
+              "target_match": true,
+              "suppressed_frames": 13
+            }
+          }
+        },
+        "no_echo/echo_only": {
+          "expected": "",
+          "mic_sha256": "24a046dc04fefdb652e4077b41162490b344a4dd45f918505477f84c592f3070",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "no_echo/with_command": {
+          "expected": "Тоқта",
+          "mic_sha256": "c5a331d7cebda31dffc15d8d8f240c4ffa64151a34a9ea5d5dbab453fd235b46",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.77575,
+              1708
+            ],
+            [
+              0.22216,
+              806
+            ],
+            [
+              0.33788,
+              1757
+            ],
+            [
+              0.39386,
+              2328
+            ],
+            [
+              0.37037,
+              4509
+            ],
+            [
+              0.33086,
+              4711
+            ],
+            [
+              0.23762,
+              809
+            ],
+            [
+              0.12762,
+              2031
+            ],
+            [
+              0.21004,
+              678
+            ],
+            [
+              0.19074,
+              442
+            ],
+            [
+              0.40897,
+              595
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "",
+                  "distance": 0.43419285118579865
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 6
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 8,
+                  "label": "Тоқта",
+                  "distance": 0.17543632984161378
+                }
+              ],
+              "detected": [
+                "Тоқта"
+              ],
+              "target_match": true,
+              "suppressed_frames": 1
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 9,
+                  "label": "Тоқта",
+                  "distance": 0.17524490833282472
+                }
+              ],
+              "detected": [
+                "Тоқта"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 8,
+                  "label": "Тоқта",
+                  "distance": 0.17543632984161378
+                }
+              ],
+              "detected": [
+                "Тоқта"
+              ],
+              "target_match": true,
+              "suppressed_frames": 1
+            }
+          }
+        },
+        "delay_50ms/echo_only": {
+          "expected": "",
+          "mic_sha256": "3dff8755057949e675566ad1ddd10820edd58cb8ec12a3fdd906eb86778f07d0",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_50ms/with_command": {
+          "expected": "Тоқта",
+          "mic_sha256": "c4f9911bee1020a5811f8c48c5d2ee4704904075117c5d9c40c5df73f2d6a21d",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              0.97627,
+              800
+            ],
+            [
+              0.32934,
+              696
+            ],
+            [
+              0.38908,
+              800
+            ],
+            [
+              0.87424,
+              800
+            ],
+            [
+              0.99266,
+              800
+            ],
+            [
+              0.51186,
+              800
+            ],
+            [
+              0.32599,
+              746
+            ],
+            [
+              0.183,
+              800
+            ],
+            [
+              0.93726,
+              800
+            ],
+            [
+              0.9952,
+              800
+            ],
+            [
+              0.99073,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              1.0,
+              800
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 61
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "",
+                  "distance": 0.4681206226348877
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 57
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "",
+                  "distance": 0.4681206226348877
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 57
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 9,
+                  "label": "Тоқта",
+                  "distance": 0.18658026456832885
+                }
+              ],
+              "detected": [
+                "Тоқта"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_100ms/echo_only": {
+          "expected": "",
+          "mic_sha256": "b220e2f2ec7fcc14571d5c58f58cb6c785ac4188cff5c8fee13a16a15e735691",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_100ms/with_command": {
+          "expected": "Тоқта",
+          "mic_sha256": "c39c64f493c4ad08cc31a1e3c9d97db90531c09a1f1d9bae1fa8145fda717e9e",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              0.90378,
+              1599
+            ],
+            [
+              0.47966,
+              1726
+            ],
+            [
+              0.65,
+              1600
+            ],
+            [
+              0.84143,
+              1600
+            ],
+            [
+              0.98003,
+              1600
+            ],
+            [
+              0.42908,
+              1532
+            ],
+            [
+              0.39649,
+              1600
+            ],
+            [
+              0.41327,
+              1600
+            ],
+            [
+              0.85516,
+              1600
+            ],
+            [
+              0.98371,
+              1600
+            ],
+            [
+              0.99968,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              1.0,
+              1600
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 62
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.45474445581436157
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 58
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.45474445581436157
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 58
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 9,
+                  "label": "",
+                  "distance": 0.36430490732192994
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_200ms/echo_only": {
+          "expected": "",
+          "mic_sha256": "cf07dd75006747f37f179869bd26bb0567a076b7d6925029be82c554dbda64bd",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "subtract": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "delay_200ms/with_command": {
+          "expected": "Тоқта",
+          "mic_sha256": "6841921963a18b48997a8d86b1cd16938a4cdd84a1f5ceec706f0768b9d22795",
+          "frame_peaks": [
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              0.8201,
+              3200
+            ],
+            [
+              0.22119,
+              806
+            ],
+            [
+              0.6368,
+              3200
+            ],
+            [
+              0.98997,
+              3200
+            ],
+            [
+              0.99324,
+              3200
+            ],
+            [
+              0.3135,
+              4711
+            ],
+            [
+              0.23437,
+              809
+            ],
+            [
+              0.29926,
+              3200
+            ],
+            [
+              0.98157,
+              3200
+            ],
+            [
+              0.98816,
+              3200
+            ],
+            [
+              0.99711,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              1.0,
+              3200
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ],
+            [
+              0.0,
+              null
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.5626308398862039
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 58
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.5626308398862039
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 58
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 4,
+                  "label": "",
+                  "distance": 0.5626308398862039
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 58
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 9,
+                  "label": "Тоқта",
+                  "distance": 0.17453893423080444
+                }
+              ],
+              "detected": [
+                "Тоқта"
+              ],
+              "target_match": true,
+              "suppressed_frames": 0
+            }
+          }
+        },
+        "multipath_noisy/echo_only": {
+          "expected": "",
+          "mic_sha256": "3acb4e9d318369ca976c2521f71a5fea35be071c7318358fee8ab878d668f8e4",
+          "frame_peaks": [
+            [
+              0.01988,
+              0
+            ],
+            [
+              0.10642,
+              708
+            ],
+            [
+              0.66041,
+              1600
+            ],
+            [
+              0.77521,
+              1600
+            ],
+            [
+              0.99231,
+              1600
+            ],
+            [
+              0.94616,
+              1668
+            ],
+            [
+              0.97521,
+              2080
+            ],
+            [
+              0.99567,
+              1600
+            ],
+            [
+              0.97294,
+              1601
+            ],
+            [
+              0.9019,
+              1601
+            ],
+            [
+              0.83263,
+              1601
+            ],
+            [
+              0.97625,
+              1600
+            ],
+            [
+              0.88145,
+              1601
+            ],
+            [
+              0.80401,
+              1600
+            ],
+            [
+              0.92893,
+              1600
+            ],
+            [
+              0.88891,
+              2080
+            ],
+            [
+              0.99759,
+              1600
+            ],
+            [
+              0.94724,
+              1600
+            ],
+            [
+              0.75625,
+              1600
+            ],
+            [
+              0.87653,
+              1600
+            ],
+            [
+              0.92939,
+              1600
+            ],
+            [
+              0.96539,
+              1600
+            ],
+            [
+              0.9418,
+              1600
+            ],
+            [
+              0.8789,
+              1600
+            ],
+            [
+              0.88439,
+              1600
+            ],
+            [
+              0.96238,
+              1600
+            ],
+            [
+              0.96832,
+              1600
+            ],
+            [
+              0.89009,
+              2080
+            ],
+            [
+              0.56336,
+              2019
+            ],
+            [
+              0.9924,
+              1600
+            ],
+            [
+              0.96853,
+              1599
+            ],
+            [
+              0.75967,
+              1598
+            ],
+            [
+              0.75091,
+              2081
+            ],
+            [
+              0.74139,
+              1600
+            ],
+            [
+              0.99902,
+              1600
+            ],
+            [
+              0.93294,
+              1600
+            ],
+            [
+              0.9495,
+              1602
+            ],
+            [
+              0.97727,
+              1805
+            ],
+            [
+              0.87455,
+              1601
+            ],
+            [
+              0.97875,
+              1600
+            ],
+            [
+              0.8965,
+              1600
+            ],
+            [
+              0.85651,
+              1600
+            ],
+            [
+              0.94115,
+              1600
+            ],
+            [
+              0.93939,
+              1600
+            ],
+            [
+              0.87911,
+              1600
+            ],
+            [
+              0.92368,
+              1524
+            ],
+            [
+              0.97829,
+              1681
+            ],
+            [
+              0.91364,
+              1599
+            ],
+            [
+              0.92304,
+              1600
+            ],
+            [
+              0.86418,
+              1600
+            ],
+            [
+              0.95381,
+              1597
+            ],
+            [
+              0.9627,
+              1600
+            ],
+            [
+              0.89732,
+              1600
+            ],
+            [
+              0.91276,
+              1600
+            ],
+            [
+              0.8127,
+              2080
+            ],
+            [
+              0.98205,
+              1600
+            ],
+            [
+              0.86422,
+              1600
+            ],
+            [
+              0.94056,
+              1600
+            ],
+            [
+              0.92466,
+              1600
+            ],
+            [
+              0.83054,
+              2080
+            ],
+            [
+              0.86029,
+              1600
+            ],
+            [
+              0.93146,
+              1600
+            ],
+            [
+              0.88579,
+              1600
+            ],
+            [
+              0.92268,
+              1600
+            ],
+            [
+              0.9165,
+              2080
+            ],
+            [
+              0.13472,
+              3204
+            ],
+            [
+              0.11219,
+              4325
+            ],
+            [
+              0.10267,
+              4527
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 63
+            },
+            "high": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 62
+            },
+            "stable": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 51
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 49,
+                  "label": "",
+                  "distance": 1.0
+                }
+              ],
+              "detected": [],
+              "target_match": true,
+              "suppressed_frames": 2
+            }
+          }
+        },
+        "multipath_noisy/with_command": {
+          "expected": "Тоқта",
+          "mic_sha256": "de333798d72039084806d8d314e458fd47f026dd606ae3cc0f8df0b2ae50600a",
+          "frame_peaks": [
+            [
+              0.01988,
+              0
+            ],
+            [
+              0.10642,
+              708
+            ],
+            [
+              0.66041,
+              1600
+            ],
+            [
+              0.77521,
+              1600
+            ],
+            [
+              0.99231,
+              1600
+            ],
+            [
+              0.94616,
+              1668
+            ],
+            [
+              0.97521,
+              2080
+            ],
+            [
+              0.99567,
+              1600
+            ],
+            [
+              0.97294,
+              1601
+            ],
+            [
+              0.9019,
+              1601
+            ],
+            [
+              0.83263,
+              1601
+            ],
+            [
+              0.97625,
+              1600
+            ],
+            [
+              0.88145,
+              1601
+            ],
+            [
+              0.80401,
+              1600
+            ],
+            [
+              0.92893,
+              1600
+            ],
+            [
+              0.88891,
+              2080
+            ],
+            [
+              0.85703,
+              1598
+            ],
+            [
+              0.32678,
+              1726
+            ],
+            [
+              0.46571,
+              1950
+            ],
+            [
+              0.62353,
+              1600
+            ],
+            [
+              0.90238,
+              1600
+            ],
+            [
+              0.39415,
+              4712
+            ],
+            [
+              0.33302,
+              1600
+            ],
+            [
+              0.3398,
+              1600
+            ],
+            [
+              0.74922,
+              1600
+            ],
+            [
+              0.93637,
+              1600
+            ],
+            [
+              0.96753,
+              1600
+            ],
+            [
+              0.89009,
+              2080
+            ],
+            [
+              0.56336,
+              2019
+            ],
+            [
+              0.9924,
+              1600
+            ],
+            [
+              0.96853,
+              1599
+            ],
+            [
+              0.75967,
+              1598
+            ],
+            [
+              0.75091,
+              2081
+            ],
+            [
+              0.74139,
+              1600
+            ],
+            [
+              0.99902,
+              1600
+            ],
+            [
+              0.93294,
+              1600
+            ],
+            [
+              0.9495,
+              1602
+            ],
+            [
+              0.97727,
+              1805
+            ],
+            [
+              0.87455,
+              1601
+            ],
+            [
+              0.97875,
+              1600
+            ],
+            [
+              0.8965,
+              1600
+            ],
+            [
+              0.85651,
+              1600
+            ],
+            [
+              0.94115,
+              1600
+            ],
+            [
+              0.93939,
+              1600
+            ],
+            [
+              0.87911,
+              1600
+            ],
+            [
+              0.92368,
+              1524
+            ],
+            [
+              0.97829,
+              1681
+            ],
+            [
+              0.91364,
+              1599
+            ],
+            [
+              0.92304,
+              1600
+            ],
+            [
+              0.86418,
+              1600
+            ],
+            [
+              0.95381,
+              1597
+            ],
+            [
+              0.9627,
+              1600
+            ],
+            [
+              0.89732,
+              1600
+            ],
+            [
+              0.91276,
+              1600
+            ],
+            [
+              0.8127,
+              2080
+            ],
+            [
+              0.98205,
+              1600
+            ],
+            [
+              0.86422,
+              1600
+            ],
+            [
+              0.94056,
+              1600
+            ],
+            [
+              0.92466,
+              1600
+            ],
+            [
+              0.83054,
+              2080
+            ],
+            [
+              0.86029,
+              1600
+            ],
+            [
+              0.93146,
+              1600
+            ],
+            [
+              0.88579,
+              1600
+            ],
+            [
+              0.92268,
+              1600
+            ],
+            [
+              0.9165,
+              2080
+            ],
+            [
+              0.13472,
+              3204
+            ],
+            [
+              0.11219,
+              4325
+            ],
+            [
+              0.10267,
+              4527
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ],
+            [
+              0.0,
+              4800
+            ]
+          ],
+          "methods": {
+            "current": {
+              "gate_captures": 0,
+              "captures": [],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 63
+            },
+            "high": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 5,
+                  "label": "",
+                  "distance": 0.4156357836723328
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 57
+            },
+            "stable": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 8,
+                  "label": "",
+                  "distance": 0.5231493748724461
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 45
+            },
+            "subtract": {
+              "gate_captures": 1,
+              "captures": [
+                {
+                  "voiced": 50,
+                  "label": "",
+                  "distance": 1.0
+                }
+              ],
+              "detected": [],
+              "target_match": false,
+              "suppressed_frames": 2
+            }
+          }
+        }
+      }
+    }
+  }
+}
